@@ -1,0 +1,67 @@
+## Overview
+**Trust** supports automation for all [22 jobs](https://github.com/cyritegamestudios/trust/wiki/Trusts), allowing you to easily multi-box 6 (or even more) characters with a single add-on. Get help or request a feature in the [Cyrite Game Studios Discord](https://discord.gg/CfPxDy759J).
+
+## Getting Started
+### One-time Setup
+1. Follow the instructions in [Getting Started](https://github.com/cyritegamestudios/trust/wiki/Getting-Started) to download and install the latest [version](https://github.com/cyritegamestudios/trust/releases) of [**Trust**](https://github.com/cyritegamestudios/trust).
+2. Run the following commands on **all of your characters**:
+  * `// lua r trust` to load **Trust**
+  * `// trust set IpcMode All` (enables [IPC](https://github.com/cyritegamestudios/trust/wiki/IpcMode))
+  * (optional) `// trust set AutoEnableMode Off` (if you want **Trust** to start `Off` when loading the add-on)
+  * `// trust save` (saves the settings above)
+
+### When loading **Trust**
+1. Run the following commands **only on your main**:
+  * (optional) `// trust follow me` to make all nearby party members follow you
+  * (optional) `// trust sendall trust assist me` to make all nearby party members assist you
+  * (optional) `// trust sendall start` to enable **Trust** on all characters
+  
+
+## Commands
+Below are commonly used multi-boxing commands (see [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands) for all commands):
+
+| Command                           | Action                                                             |
+|-----------------------------------|--------------------------------------------------------------------|
+| `// trust assist party_member_name` | Assists the specified party member, e.g. `// trust assist Nibbler`. |
+| `// trust follow me` | Makes all other players follow this player ([IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode) must be set to `All` or `Receive` on the receiver). |
+| `// trust follow stopall` | Stops following on all other players. |
+| `// trust follow party_member_name` | Follows the specified party member, e.g. `// trust follow Nibbler`. |
+| `// trust follow clear` | Stop following the party member currently being followed. |
+| `// trust follow distance` | Follows at the specified distance in yalms, e.g. `// trust follow 6`. |
+| `// trust sendall trust stop` | Sets Trust to `Off` on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
+| `// trust sendall trust start` | Sets Trust to `On` on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
+| `// trust sendall trust toggle` | Toggles Trust on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
+| `// trust sendall windower_command` | Executes any [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands) on all IPC enabled players, e.g. `// trust sendall trust set AutoEngageMode Auto` (see [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)).  |
+
+## Migrating to Trust
+If you are a multi-boxer, you are likely already using several add-ons and custom scripts for things like healing, following, singing, rolling, etc. **Trust** consolidates all of this functionality into a single addon-on, allowing you to use fewer add-ons.
+
+| Add-on                           | Trust replacement                                                             |
+|-----------------------------------|--------------------------------------------------------------------|
+| EasyFarm | See [Trust](https://github.com/cyritegamestudios/trust/wiki). |
+| FastFollow | See [Follower](https://github.com/cyritegamestudios/trust/wiki/Follower). |
+| Singer | See [Singer](https://github.com/cyritegamestudios/trust/wiki/Singer). |
+| Healbot, Cure Please | See [Healer](https://github.com/cyritegamestudios/trust/wiki/Healer), [StatusRemover](https://github.com/cyritegamestudios/trust/wiki/StatusRemover). |
+| Rollbot, Roller | See [Roller](https://github.com/cyritegamestudios/trust/wiki/Roller). |
+| AutoRA | See [Shooter](https://github.com/cyritegamestudios/trust/wiki/Shooter). |
+| AutoWS, autoSC | See [Skillchainer](https://github.com/cyritegamestudios/trust/wiki/Skillchainer). |
+| autoMB | See [Nuker](https://github.com/cyritegamestudios/trust/wiki/Nuker), [MagicBurster](https://github.com/cyritegamestudios/trust/wiki/MagicBurster). |
+| attackwithme | See [Attacker](https://github.com/cyritegamestudios/trust/wiki/Attacker). |
+| AutoPUP | See [Puppetmaster](https://github.com/cyritegamestudios/trust/wiki/Puppetmaster). |
+
+## Tips
+Below are some common multi-box scenarios and how to accomplish them with **Trust**:
+### Battle
+Automatically assist a party member, engage and switch targets when the party member switches targets.
+1. `// trust assist party_member_name`
+2. `// trust set AutoEngageMode Mirror` (`// trust sendall trust set AutoEngageMode Mirror` to update for all **Trusts**)
+3. (optional) `// trust save` (to update the default value of `AutoEngageMode` in the settings file)
+
+### Combat Positioning
+Automatically assist a party member, only approach when the party member approaches and stand where the party member is standing in battle. Use this in situations like Dynamis, Omen or Sheol C where you want to avoid running into a pack of mobs inadvertently.
+1. `// trust assist party_member_name`
+3. `// trust set CombatMode Mirror` (`// trust sendall trust set CombatMode Mirror` to update for all **Trusts**)
+3. (optional) `// trust save` (to update the default value of `AutoEngageMode` in the settings file)
+
+## Resources
+It's highly recommended you read up on configuring your Trust with [Job Settings](https://github.com/cyritegamestudios/trust/wiki/Job-Settings) and [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes).
