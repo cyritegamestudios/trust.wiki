@@ -1,0 +1,28 @@
+## Overview
+Roles define how Trusts behave inside and outside of battle. For example, a WHM Trust is focused on healing whereas a WAR Trust is focused on dealing damage. Trusts use a composition pattern, where the behavior of a Trust is defined by the sum of its Roles. While the list of Roles available to a job are immutable, they can be customized by adjusting the values of the Role's [Modes](https://github.com/cyritegamestudios/trust#modes-2) and [Settings](https://github.com/cyritegamestudios/trust/wiki/Settings).
+
+## Roles
+* [**Attacker**](https://github.com/cyritegamestudios/trust/wiki/Attacker)
+* [**Barspeller**](https://github.com/cyritegamestudios/trust/wiki/Barspeller)
+* [**BloodPacter**](https://github.com/cyritegamestudios/trust/wiki/BloodPacter)
+* [**Buffer**](https://github.com/cyritegamestudios/trust/wiki/Buffer)
+* [**CombatMode**](https://github.com/cyritegamestudios/trust/wiki/CombatMode)
+* [**Debuffer**](https://github.com/cyritegamestudios/trust/wiki/Debuffer)
+* [**Dispeler**](https://github.com/cyritegamestudios/trust/wiki/Dispeler)
+* [**Eater**](https://github.com/cyritegamestudios/trust/wiki/Eater)
+* [**Evader**](https://github.com/cyritegamestudios/trust/wiki/Evader)
+* [**Follower**](https://github.com/cyritegamestudios/trust/wiki/Follower)
+* [**Healer**](https://github.com/cyritegamestudios/trust/wiki/Healer)
+* [**MagicBurster**](https://github.com/cyritegamestudios/trust/wiki/MagicBurster)
+* [**Nuker**](https://github.com/cyritegamestudios/trust/wiki/Nuker)
+* [**Puller**](https://github.com/cyritegamestudios/trust/wiki/Puller)
+* [**Raiser**](https://github.com/cyritegamestudios/trust/wiki/Raiser)
+* [**Roller**](https://github.com/cyritegamestudios/trust/wiki/Roller)
+* [**Shooter**](https://github.com/cyritegamestudios/trust/wiki/Shooter)
+* [**Singer**](https://github.com/cyritegamestudios/trust/wiki/Singer)
+* [**Skillchainer**](https://github.com/cyritegamestudios/trust/wiki/Skillchainer)
+* [**Sleeper**](https://github.com/cyritegamestudios/trust/wiki/Sleeper)
+* [**StatusRemover**](https://github.com/cyritegamestudios/trust/wiki/StatusRemover)
+* [**Tank**](https://github.com/cyritegamestudios/trust/wiki/Tank)
+* [**Targeter**](https://github.com/cyritegamestudios/trust/wiki/Targeter)
+* [**Truster**](https://github.com/cyritegamestudios/trust/wiki/Truster)

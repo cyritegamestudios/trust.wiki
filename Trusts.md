@@ -1,0 +1,26 @@
+## Overview
+Similar to an [Alter Ego](https://www.bg-wiki.com/ffxi/Category:Trust), the Trust add-on automates a playable character, effectively turning them into an alter ego themselves. Each of the 22 jobs has its own built-in logic that defines its behavior, from healing to participating in skill chains or magic bursts. While they are designed to work out of the box, this behavior can be customized by adjusting the values of the Trust's [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes) and [Settings](https://github.com/cyritegamestudios/trust/wiki/Settings).
+
+## Jobs
+* [**Bard**](https://github.com/cyritegamestudios/trust/wiki/Bard)
+* [**Beastmaster**](https://github.com/cyritegamestudios/trust/wiki/Beastmaster)
+* [**Black Mage**](https://github.com/cyritegamestudios/trust/wiki/Black-Mage)
+* [**Blue Mage**](https://github.com/cyritegamestudios/trust/wiki/Blue-Mage)
+* [**Corsair**](https://github.com/cyritegamestudios/trust/wiki/Corsair)
+* [**Dancer**](https://github.com/cyritegamestudios/trust/wiki/Dancer)
+* [**Dark Knight**](https://github.com/cyritegamestudios/trust/wiki/Dark-Knight)
+* [**Dragoon**](https://github.com/cyritegamestudios/trust/wiki/Dragoon)
+* [**Geomancer**](https://github.com/cyritegamestudios/trust/wiki/Geomancer)
+* [**Monk**](https://github.com/cyritegamestudios/trust/wiki/Monk)
+* [**Ninja**](https://github.com/cyritegamestudios/trust/wiki/Ninja)
+* [**Paladin**](https://github.com/cyritegamestudios/trust/wiki/Paladin)
+* [**Puppetmaster**](https://github.com/cyritegamestudios/trust/wiki/Puppetmaster)
+* [**Ranger**](https://github.com/cyritegamestudios/trust/wiki/Ranger)
+* [**Red Mage**](https://github.com/cyritegamestudios/trust/wiki/Red-Mage)
+* [**Rune Fencer**](https://github.com/cyritegamestudios/trust/wiki/Rune-Fencer)
+* [**Samurai**](https://github.com/cyritegamestudios/trust/wiki/Samurai)
+* [**Scholar**](https://github.com/cyritegamestudios/trust/wiki/Scholar)
+* [**Summoner**](https://github.com/cyritegamestudios/trust/wiki/Summoner)
+* [**Thief**](https://github.com/cyritegamestudios/trust/wiki/Thief)
+* [**Warrior**](https://github.com/cyritegamestudios/trust/wiki/Warrior)
+* [**White Mage**](https://github.com/cyritegamestudios/trust/wiki/White-Mage)
