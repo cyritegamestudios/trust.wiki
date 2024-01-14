@@ -34,7 +34,7 @@ Below are commonly used multi-boxing commands (see [Commands](https://github.com
 | `// trust sendall windower_command` | Executes any [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands) on all IPC enabled players, e.g. `// trust sendall trust set AutoEngageMode Auto` (see [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)).  |
 
 ## Migrating to Trust
-If you are a multi-boxer, you are likely already using several add-ons and custom scripts for things like healing, following, singing, rolling, etc. **Trust** consolidates all of this functionality into a single addon-on, allowing you to use fewer add-ons.
+If you are a multi-boxer, you are likely already using several add-ons and custom scripts for things like healing, following, singing, rolling, etc. **Trust** consolidates all of this functionality into a single addon-on, allowing you to use fewer add-ons. Below are the add-ons that you **no longer need to use**:
 
 | Add-on                           | Trust replacement                                                             |
 |-----------------------------------|--------------------------------------------------------------------|
