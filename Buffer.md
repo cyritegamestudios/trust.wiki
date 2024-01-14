@@ -11,10 +11,10 @@ A **Buffer** will maintain a list of buffs on both itself and its party members 
 These include buffs that can be applied using a [**Job Ability**](https://www.bg-wiki.com/ffxi/Category:Job_Ability), e.g. `Berserk`, `Aggressor`, `Light Arts` or `Composure`.
 
 ### Self Buffs (Spells)
-These include buffs that can be applied to the **Buffer** using [**Enhancing Magic**](https://www.bg-wiki.com/ffxi/Category:Enhancing_Magic), [**Blue Magic**](https://www.bg-wiki.com/ffxi/Category:Blue_Magic), [**Black Magic**](https://www.bg-wiki.com/ffxi/Category:Black_Magic) or [**Ninjutsu**](https://www.bg-wiki.com/ffxi/Category:Ninjutsu#Buff_Ninjutsu). For [**Summoning Magic**](https://www.bg-wiki.com/ffxi/Category:Summoning_Magic), see **SMN**.
+These include buffs that can be applied to the **Buffer** using [**Enhancing Magic**](https://www.bg-wiki.com/ffxi/Category:Enhancing_Magic), [**Blue Magic**](https://www.bg-wiki.com/ffxi/Category:Blue_Magic), [**Black Magic**](https://www.bg-wiki.com/ffxi/Category:Black_Magic) or [**Ninjutsu**](https://www.bg-wiki.com/ffxi/Category:Ninjutsu#Buff_Ninjutsu). For [**Summoning Magic**](https://www.bg-wiki.com/ffxi/Category:Summoning_Magic), see [**SMN**](https://github.com/cyritegamestudios/trust/wiki/Summoner).
 
 ### Party Buffs (Spells)
-These include buffs that can be applied to party members using [**Enhancing Magic**](https://www.bg-wiki.com/ffxi/Category:Enhancing_Magic), [**Blue Magic**](https://www.bg-wiki.com/ffxi/Category:Blue_Magic), [**Black Magic**](https://www.bg-wiki.com/ffxi/Category:Black_Magic) or [**Ninjutsu**](https://www.bg-wiki.com/ffxi/Category:Ninjutsu#Buff_Ninjutsu). For [**Summoning Magic**](https://www.bg-wiki.com/ffxi/Category:Summoning_Magic), see **SMN**.
+These include buffs that can be applied to party members using [**Enhancing Magic**](https://www.bg-wiki.com/ffxi/Category:Enhancing_Magic), [**Blue Magic**](https://www.bg-wiki.com/ffxi/Category:Blue_Magic), [**Black Magic**](https://www.bg-wiki.com/ffxi/Category:Black_Magic) or [**Ninjutsu**](https://www.bg-wiki.com/ffxi/Category:Ninjutsu#Buff_Ninjutsu). For [**Summoning Magic**](https://www.bg-wiki.com/ffxi/Category:Summoning_Magic), see [**SMN**](https://github.com/cyritegamestudios/trust/wiki/Summoner).
 
 ## Settings
 Example settings from [addons/Trust/data/RDM.lua](https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/RDM.lua):
