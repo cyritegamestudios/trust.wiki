@@ -8,7 +8,12 @@ See [`AutoSkillchainMode`](https://github.com/cyritegamestudios/trust/wiki/AutoS
 By default, a **Skillchainer** will prioritize making 3-step Light and Darkness skillchains, automatically choosing the appropriate **Weapon Skill**, **Blood Pact** or **Spell** to use at each step. You can customize which skillchain a **Skillchainer** makes in the menu under **Settings → Weaponskills → Modes → Skillchain → Properties**  or by modifying [`SkillchainPropertyMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainPropertyMode) directly. If you are unfamiliar with [Skillchains](https://www.bg-wiki.com/ffxi/Category:Skillchain) or weapon skill properties, it is strongly recommended that you [read up on it](https://www.bg-wiki.com/ffxi/Category:Skillchain) first.
 
 ### Skillchaining
-When `AutoSkillchainMode` is set to `Auto`, a **Skillchainer** will attempt to create and participate in skillchains with party members.
+When `AutoSkillchainMode` is set to `Auto`, a **Skillchainer** will attempt to create and participate in skillchains with party members. For each step of the skillchain, you can instruct your Trust to:
+  * Automatically determine which weapon skill to use (**recommended**)
+  * Use a specific weapon skill
+  * Skip a step to let a party member perform a weapon skill
+
+**Tip: it is rarely necessary to specify all steps of the skillchain. Try overriding as few steps as possible to get the desired skillchain. For example, to force a 4-step Radiance on Warrior you only need to set the first weapon skill to Full Break or Steel Cyclone and it will do the rest.**
 
 ### Spamming
 When `AutoSkillchainMode` is set to `Spam`, a **Skillchainer** will instead spam a single weapon skill. By default, it will choose a weapon skill on its own, however you can spam a specific weapon skill using `// trust sc spam WeaponSkillName`, e.g. `// trust sc spam Savage Blade`. Use this in situations where party members are not making skillchains (e.g. spamming Savage Blade).
