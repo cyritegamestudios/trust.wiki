@@ -1,15 +1,8 @@
 ## Overview
-A **Skillchainer** will automatically initiate or participate in skillchains with party members, similar to the [Skillchains](https://github.com/Ivaar/Skillchains/tree/master) Windower addon-on with the added benefit of automatically using weapon skills.
+A **Skillchainer** will automatically initiate or participate in skillchains with party members.
 
 ## Modes
-See [`AutoSkillchainMode`](https://github.com/cyritegamestudios/trust/wiki/AutoSkillchainMode), [`SkillchainDelayMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainDelayMode), [`SkillchainPartnerMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainPartnerMode) and [`SkillchainPriorityMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainPriorityMode)
-
-| Mode                   | Values                  | Description                                                                                                                                                                                                        |
-|------------------------|-------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| AutoSkillchainMode     | Off, Auto, Cleave, Spam | Automatically performs skillchains. If `Cleave`, will spam AOE weaopn skills. If `Spam`, will spam a single weapon skill instead of making skillchains.                                                            |
-| SkillchainPriorityMode | Off, Prefer, Strict     | If `Prefer`, will perform weapon skills specified in `preferws` in the job settings file when possible. If `Strict`, will only perform those weapon skills.                                                        |
-| SkillchainPartnerMode | Off, Auto, Open, Close     | If `Auto`, will let party members engaged in combat with the highest tp go first. If `Open`, will only open a skillchain. If `Close`, will only close a skillchain.                                                         |
-| AutoAftermathMode | Off, Auto     | If `Auto`, will automatically maintain aftermath                                                         |
+See [`AutoSkillchainMode`](https://github.com/cyritegamestudios/trust/wiki/AutoSkillchainMode), [`SkillchainDelayMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainDelayMode), [`AutoAftermathMode`](https://github.com/cyritegamestudios/trust/wiki/AutoAftermathMode)
 
 ## How it works
 A **Skillchainer** will automatically create or participate in skillchains using the weapon skills defined in the [job settings](https://github.com/cyritegamestudios/trust#job-settings) when `AutoSkillchainMode` is not set to `Off`. If you are unfamiliar with [Skillchains](https://www.bg-wiki.com/ffxi/Category:Skillchain) or weapon skill properties, it is strongly recommended that you [read up on it](https://www.bg-wiki.com/ffxi/Category:Skillchain) first. You can also use a [skillchain calculator](https://flippantry.com/skillchain/) to better understand which weapon skills skillchain with each other.
