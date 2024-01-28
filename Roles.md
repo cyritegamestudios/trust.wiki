@@ -2,6 +2,7 @@
 Roles define how Trusts behave inside and outside of battle. For example, a WHM Trust is focused on healing whereas a WAR Trust is focused on dealing damage. Trusts use a composition pattern, where the behavior of a Trust is defined by the sum of its Roles. While the list of Roles available to a job are immutable, they can be customized by adjusting the values of the Role's [Modes](https://github.com/cyritegamestudios/trust#modes-2) and [Settings](https://github.com/cyritegamestudios/trust/wiki/Settings).
 
 ## Roles
+* [**Aftermather**](https://github.com/cyritegamestudios/trust/wiki/Aftermather)
 * [**Attacker**](https://github.com/cyritegamestudios/trust/wiki/Attacker)
 * [**Barspeller**](https://github.com/cyritegamestudios/trust/wiki/Barspeller)
 * [**BloodPacter**](https://github.com/cyritegamestudios/trust/wiki/BloodPacter)
