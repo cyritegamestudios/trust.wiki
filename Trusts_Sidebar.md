@@ -42,8 +42,6 @@
   - [FlankMode](https://github.com/cyritegamestudios/trust/wiki/FlankMode)
   - [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)
   - [MagicBurstTargetMode](https://github.com/cyritegamestudios/trust/wiki/MagicBurstTargetMode)
-  - [SkillchainPartnerMode](https://github.com/cyritegamestudios/trust/wiki/SkillchainPartnerMode)
-  - [SkillchainPriorityMode](https://github.com/cyritegamestudios/trust/wiki/SkillchainPriorityMode)
 * [**Trusts**](https://github.com/cyritegamestudios/trust/wiki/Trusts)
     * [Bard](https://github.com/cyritegamestudios/trust/wiki/Bard)
     * [Beastmaster](https://github.com/cyritegamestudios/trust/wiki/Beastmaster)
