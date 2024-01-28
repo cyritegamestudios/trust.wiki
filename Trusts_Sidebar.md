@@ -68,6 +68,7 @@
     * [Warrior](https://github.com/cyritegamestudios/trust/wiki/Warrior)
     * [White Mage](https://github.com/cyritegamestudios/trust/wiki/White-Mage)
 * [**Roles**](https://github.com/cyritegamestudios/trust/wiki/Roles)
+    * [Aftermather](https://github.com/cyritegamestudios/trust/wiki/Aftermather)
     * [Attacker](https://github.com/cyritegamestudios/trust/wiki/Attacker)
     * [Barspeller](https://github.com/cyritegamestudios/trust/wiki/Barspeller)
     * [BloodPacter](https://github.com/cyritegamestudios/trust/wiki/BloodPacter)
