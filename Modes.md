@@ -51,5 +51,3 @@ See [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands#windower
 - [FlankMode](https://github.com/cyritegamestudios/trust/wiki/FlankMode)
 - [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)
 - [MagicBurstTargetMode](https://github.com/cyritegamestudios/trust/wiki/MagicBurstTargetMode)
-- [SkillchainPartnerMode](https://github.com/cyritegamestudios/trust/wiki/SkillchainPartnerMode)
-- [SkillchainPriorityMode](https://github.com/cyritegamestudios/trust/wiki/SkillchainPriorityMode)
