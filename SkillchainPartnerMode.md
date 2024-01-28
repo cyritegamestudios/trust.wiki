@@ -1,4 +1,6 @@
-## Overview
+# **Deprecated in v8.5.0+**
+
+## Overview 
 Make solo skillchains or skillchain with party members.
 
 ## Values
