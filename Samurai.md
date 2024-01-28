@@ -2,7 +2,7 @@
 In addition to [common Trust behavior](https://github.com/cyritegamestudios/trust/wiki/Samurai#roles), a **Samurai** Trust also: 
 * Buffs itself with [Hasso](https://www.bg-wiki.com/ffxi/Hasso)
 * Uses [Meditate](https://www.bg-wiki.com/ffxi/Meditate)
-* Uses [Sekkanoki](https://www.bg-wiki.com/ffxi/Sekkanoki) if TP > 1000
+* Uses [Sekkanoki](https://www.bg-wiki.com/ffxi/Sekkanoki) if TP > 1500
 * Uses [Sengikori](https://www.bg-wiki.com/ffxi/Sengikori) before weapon skills
 
 ## Settings
