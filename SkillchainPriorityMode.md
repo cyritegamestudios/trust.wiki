@@ -1,3 +1,5 @@
+# **Deprecated in v8.5.0+**
+
 ## Overview
 Prioritize or exclusively use certain weapon skills when creating or participating in skillchains.
 
