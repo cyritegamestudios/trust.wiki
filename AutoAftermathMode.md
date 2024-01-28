@@ -10,4 +10,4 @@ Maintain Aftermath. Currently, this only works for **Mythic** weapons.
 | `2000`     | Maintain Aftermath: Lv.2  |
 
 ## Roles
-[Skillchainer](https://github.com/cyritegamestudios/trust/wiki/Skillchainer)
+[Aftermather](https://github.com/cyritegamestudios/trust/wiki/Aftermather)
