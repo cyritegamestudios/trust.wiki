@@ -1,11 +1,13 @@
 ## Overview
-Maintain aftermath. **Note** that this currently only works for **Mythic** weapons.
+Maintain Aftermath. Currently, this only works for **Mythic** weapons.
 
 ## Values
 | Value                  | Description                                                                                                                                                                                                        |
 |------------------------|-------------------------|
-| `Off`     | Do not get aftermath before creating or participating in skillchains | 
-| `Auto`     | Prioritize getting aftermath over creating or participating in skillchains  |
+| `Off`     | Do not attempt to get Aftermath up | 
+| `Auto`     | Maintain Aftermath: Lv.3  |
+| `1000`     | Maintain Aftermath: Lv.1  |
+| `2000`     | Maintain Aftermath: Lv.2  |
 
 ## Roles
 [Skillchainer](https://github.com/cyritegamestudios/trust/wiki/Skillchainer)
