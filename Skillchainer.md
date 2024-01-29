@@ -27,7 +27,7 @@ You can edit weapon skill settings using the UI under **Settings → Weaponskill
 ![image](https://github.com/cyritegamestudios/trust/assets/123847593/9f494607-fb22-49b8-aaa1-eea5ad5b07ea)
 
 ### Creating Skillchains
-While the default settings are sufficient for most scenarios, you can build custom skillchains using the UI under **Settings → Weaponskills → Skillchains**. 
+While the default settings are sufficient for most cases, you can build custom skillchains using the UI under **Settings → Weaponskills → Skillchains**. 
 
 ![image](https://github.com/cyritegamestudios/trust/assets/123847593/9061b4a8-d159-4fc9-8d24-d27bc9535178)
 
