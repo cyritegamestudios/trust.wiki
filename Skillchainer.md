@@ -52,28 +52,27 @@ You can blacklist specific weapon skills using the UI under **Settings → Weapo
 | `// trust sc save` | Saves all changes to skillchain settings to file. |
 
 ## Jobs
-* BLM
-* BLU
-* BRD
-* BST
-* COR
-* DNC
-* DRG
-* DRK
-* GEO
-* MNK
-* NIN
-* PLD
-* PUP
-* RDM
-* RNG
-* RUN
-* SAM
-* SCH
-* SMN
-* THF
-* WAR
-* [WHM](https://github.com/cyritegamestudios/trust/wiki/WHM)
+* [BLM](https://github.com/cyritegamestudios/trust/wiki/Black-Mage)
+* [BLU](https://github.com/cyritegamestudios/trust/wiki/Blue-Mage)
+* [BRD](https://github.com/cyritegamestudios/trust/wiki/Bard)
+* [BST](https://github.com/cyritegamestudios/trust/wiki/Beastmaster)
+* [COR](https://github.com/cyritegamestudios/trust/wiki/Corsair)
+* [DNC](https://github.com/cyritegamestudios/trust/wiki/Dancer)
+* [DRK](https://github.com/cyritegamestudios/trust/wiki/Dark-Knight)
+* [GEO](https://github.com/cyritegamestudios/trust/wiki/Geomancer)
+* [MNK](https://github.com/cyritegamestudios/trust/wiki/Monk)
+* [NIN](https://github.com/cyritegamestudios/trust/wiki/Ninja)
+* [PLD](https://github.com/cyritegamestudios/trust/wiki/Paladin)
+* [PUP](https://github.com/cyritegamestudios/trust/wiki/Puppetmaster)
+* [RDM](https://github.com/cyritegamestudios/trust/wiki/Red-Mage)
+* [RNG](https://github.com/cyritegamestudios/trust/wiki/Ranger)
+* [RUN](https://github.com/cyritegamestudios/trust/wiki/Rune-Fencer)
+* [SAM](https://github.com/cyritegamestudios/trust/wiki/Samurai)
+* [SCH](https://github.com/cyritegamestudios/trust/wiki/Scholar)
+* [SMN](https://github.com/cyritegamestudios/trust/wiki/Summoner)
+* [THF](https://github.com/cyritegamestudios/trust/wiki/Thief)
+* [WAR](https://github.com/cyritegamestudios/trust/wiki/Warrior)
+* [WHM](https://github.com/cyritegamestudios/trust/wiki/White-Mage)
 
 ## Explore the code
 * https://github.com/cyritegamestudios/trust/blob/main/addons/libs/cylibs/trust/roles/skillchainer.lua
