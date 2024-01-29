@@ -1,5 +1,6 @@
 ## Overview
 The **Dragoon** Trust is still under development. In addition to [common Trust behavior](https://github.com/cyritegamestudios/trust/wiki/Dragoon#roles), a **Dragoon** Trust also: 
+* Uses [Call Wyvern](https://www.bg-wiki.com/ffxi/Call_Wyvern) when available
 * Uses [Super Jump](https://www.bg-wiki.com/ffxi/Super_Jump) when the Trust's HP is below 50%
 * Uses [High Jump](https://www.bg-wiki.com/ffxi/High_Jump), [Spirit Jump](https://www.bg-wiki.com/ffxi/Spirit_Jump) and [Soul Jump](https://www.bg-wiki.com/ffxi/Soul_Jump) when the target's HP is below 50%
 
