@@ -22,11 +22,20 @@ When `AutoSkillchainMode` is set to `Spam`, a **Skillchainer** will instead spam
 When `AutoSkillchainMode` is set to `Cleave`, a **Skillchainer** will instead automatically spam whichever AOE weapon skill it has access to on the current equipped weapon. Use this in situations where you want to cleave mobs with weapon skills like [Fell Cleave](https://www.bg-wiki.com/ffxi/Fell_Cleave) in Omen.
  
 ## Settings
-You can edit Skillchain settings using the UI under **Settings → Weaponskills → Skillchains**.
-
+You can edit weapon skill settings using the UI under **Settings → Weaponskills**.
+ 
 ![image](https://github.com/cyritegamestudios/trust/assets/123847593/9f494607-fb22-49b8-aaa1-eea5ad5b07ea)
 
+### Creating Skillchains
+While the default settings are sufficient for most scenarios, you can build custom skillchains using the UI under **Settings → Weaponskills → Skillchains**. 
+
 ![image](https://github.com/cyritegamestudios/trust/assets/123847593/9061b4a8-d159-4fc9-8d24-d27bc9535178)
+
+### Blacklisting
+You can blacklist specific weapon skills using the UI under **Settings → Weaponskills → Abilities → Combat Skill → Blacklist**. The **Skillchainer** will avoid using these weapon skills when automatically making skillchains. AOE weapon skills do not need to be blacklisted--they will never be used unless `AutoSkillchainMode` is set to `Cleave`.
+
+![image](https://github.com/cyritegamestudios/trust/assets/123847593/a8c77a5a-a09c-44f6-a1b3-432d34c233ca)
+
 
 ## Commands
 | Command                           | Action                                                             |
