@@ -2,7 +2,7 @@
 A **Skillchainer** will automatically initiate or participate in skillchains with party members.
 
 ## Modes
-See [`AutoSkillchainMode`](https://github.com/cyritegamestudios/trust/wiki/AutoSkillchainMode), [`SkillchainPropertyMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainPropertyMode), [`SkillchainDelayMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainDelayMode), [`AutoAftermathMode`](https://github.com/cyritegamestudios/trust/wiki/AutoAftermathMode)
+See [`AutoSkillchainMode`](https://github.com/cyritegamestudios/trust/wiki/AutoSkillchainMode), [`SkillchainPropertyMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainPropertyMode), [`SkillchainDelayMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainDelayMode), [`SkillchainAssistantMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainAssistantMode), [`AutoAftermathMode`](https://github.com/cyritegamestudios/trust/wiki/AutoAftermathMode)
 
 ## How it works
 By default, a **Skillchainer** will prioritize making 3-step Light and Darkness skillchains, automatically choosing the appropriate **Weapon Skill**, **Blood Pact** or **Spell** to use at each step. You can customize which skillchain a **Skillchainer** makes in the menu under **Settings → Weaponskills → Modes → Skillchain → Properties**  or by modifying [`SkillchainPropertyMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainPropertyMode) directly. If you are unfamiliar with [Skillchains](https://www.bg-wiki.com/ffxi/Category:Skillchain) or weapon skill properties, it is strongly recommended that you [read up on it](https://www.bg-wiki.com/ffxi/Category:Skillchain) first.
