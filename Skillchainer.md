@@ -1,5 +1,5 @@
 ## Overview
-A **Skillchainer** will automatically initiate or participate in skillchains with party members.
+A **Skillchainer** will automatically initiate or participate in skillchains with party members. Mutually exclusive with [Spammer](https://github.com/cyritegamestudios/trust/wiki/Spammer) and [Cleaver](https://github.com/cyritegamestudios/trust/wiki/Cleaver).
 
 ## Modes
 See [`AutoSkillchainMode`](https://github.com/cyritegamestudios/trust/wiki/AutoSkillchainMode), [`SkillchainPropertyMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainPropertyMode), [`SkillchainDelayMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainDelayMode), [`SkillchainAssistantMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainAssistantMode), [`AutoAftermathMode`](https://github.com/cyritegamestudios/trust/wiki/AutoAftermathMode)
@@ -14,12 +14,6 @@ When `AutoSkillchainMode` is set to `Auto`, a **Skillchainer** will attempt to c
   * Skip a step to let a party member perform a weapon skill
 
 **Tip: it is rarely necessary to specify all steps of the skillchain. Try overriding as few steps as possible to get the desired skillchain. For example, to force a 4-step Radiance on Warrior you only need to set the first weapon skill to Full Break or Steel Cyclone and it will do the rest.**
-
-### Spamming
-When `AutoSkillchainMode` is set to `Spam`, a **Skillchainer** will instead spam a single weapon skill. By default, it will choose a weapon skill on its own, however you can spam a specific weapon skill using `// trust sc spam WeaponSkillName`, e.g. `// trust sc spam Savage Blade`. Use this in situations where party members are not making skillchains (e.g. spamming Savage Blade).
-
-### Cleaving
-When `AutoSkillchainMode` is set to `Cleave`, a **Skillchainer** will instead automatically spam whichever AOE weapon skill it has access to on the current equipped weapon. Use this in situations where you want to cleave mobs with weapon skills like [Fell Cleave](https://www.bg-wiki.com/ffxi/Fell_Cleave) in Omen.
  
 ## Settings
 You can edit weapon skill settings using the UI under **Settings → Weaponskills**.
