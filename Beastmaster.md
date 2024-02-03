@@ -9,7 +9,7 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/BST.lua
+https://github.com/cyritegamestudios/trust/blob/main/data/BST.lua
 
 To override the default settings, edit the settings file created at `addons/Trust/data/BST_PlayerName.lua`.
 
