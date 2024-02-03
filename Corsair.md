@@ -6,7 +6,7 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Dispels enemy buffs with [Dark Shot](https://www.bg-wiki.com/ffxi/Quick_Draw)
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/COR.lua
+https://github.com/cyritegamestudios/trust/blob/main/data/COR.lua
 
 To override the default settings, edit the settings file created at `addons/Trust/data/COR_PlayerName.lua`.
 
