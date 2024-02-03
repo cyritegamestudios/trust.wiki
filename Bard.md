@@ -22,7 +22,7 @@ Fill out `info.ExtraSongInstrument` and `info.ExtraSongs`. For example, `info.Ex
 
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/BRD.lua
+https://github.com/cyritegamestudios/trust/blob/main/data/BRD.lua
 
 To override the default settings, edit the settings file created at `addons/Trust/data/BRD_PlayerName.lua`.
 
