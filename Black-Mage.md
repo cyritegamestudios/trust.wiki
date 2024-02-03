@@ -8,7 +8,7 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Uses [Mana Wall](https://www.bg-wiki.com/ffxi/Mana_Wall)
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/BLM.lua
+https://github.com/cyritegamestudios/trust/blob/main/data/BLM.lua
 
 To override the default settings, edit the settings file created at `addons/Trust/data/BLM_PlayerName.lua`.
 
