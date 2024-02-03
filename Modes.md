@@ -11,7 +11,7 @@ the `battle_targets` list in settings.xml.
 Modes can now be configured through the menu by clicking on your job name on the HUD (e.g. RDM, DRK, BLU).  
 ![ui_1](https://github.com/cyritegamestudios/trust/assets/123847593/70d9e3c5-9a5d-4d1e-b815-ac4d24662407)  
  
-Click on a mode to cycle between the values.  
+Press enter or click on a mode to cycle between the values.  
 ![menu_2 2](https://github.com/cyritegamestudios/trust/assets/123847593/18c15caa-b88e-4534-80a6-64684916c065)
 
 ## Commands
