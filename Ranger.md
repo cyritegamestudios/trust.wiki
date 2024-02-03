@@ -4,7 +4,7 @@ The **Ranger** Trust is still under development. In addition to [common Trust be
 * Pulls with ranged attack
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/RNG.lua
+https://github.com/cyritegamestudios/trust/blob/main/data/RNG.lua
 
 To override the default settings, edit the settings file created at `addons/Trust/data/RNG_PlayerName.lua`.
 
