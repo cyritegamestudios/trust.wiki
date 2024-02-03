@@ -10,7 +10,7 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Uses [Myrkr](https://www.bg-wiki.com/ffxi/Myrkr) when MP is below 40% (tip: use an add-on that allows you to weapon skill without being engaged)
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/SMN.lua
+https://github.com/cyritegamestudios/trust/blob/main/data/SMN.lua
 
 To override the default settings, edit the settings file created at `addons/Trust/data/SMN_PlayerName.lua`.
 
