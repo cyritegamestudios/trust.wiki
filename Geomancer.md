@@ -9,7 +9,7 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Magic bursts after a skillchain with the highest tier nuke possible (see [MagicBurster](https://github.com/cyritegamestudios/trust/wiki/MagicBurster))
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/GEO.lua
+https://github.com/cyritegamestudios/trust/blob/main/data/GEO.lua
 
 To override the default settings, edit the settings file created at `addons/Trust/data/GEO_PlayerName.lua`.
 
