@@ -21,7 +21,7 @@ https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/PUP.lua
 
 To override the default settings, edit the settings file created at `addons/Trust/data/PUP_PlayerName.lua`.
 
-Example settings from [addons/Trust/data/PUP.lua](https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/PUP.lua) (truncated):
+Example settings from [addons/Trust/data/PUP.lua](https://github.com/cyritegamestudios/trust/blob/main/data/PUP.lua) (truncated):
 
 ```
 DefaultManeuvers = {
