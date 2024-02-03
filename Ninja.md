@@ -3,7 +3,7 @@ The **Ninja** Trust is still under development. In addition to [common Trust beh
 * Buffs itself with **Utsusemi: Ni**
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/NIN.lua
+https://github.com/cyritegamestudios/trust/blob/main/data/NIN.lua
 
 To override the default settings, edit the settings file created at `addons/Trust/data/NIN_PlayerName.lua`.
 
