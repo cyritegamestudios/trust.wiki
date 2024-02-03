@@ -7,7 +7,7 @@ The **Rune Fencer** Trust is still under development. In addition to [common Tru
 * Pulls with [Flash](https://www.bg-wiki.com/ffxi/Flash) (see [**Puller**](https://github.com/cyritegamestudios/trust/wiki/Puller))
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/RUN.lua
+https://github.com/cyritegamestudios/trust/blob/main/data/RUN.lua
 
 To override the default settings, edit the settings file created at `addons/Trust/data/RUN_PlayerName.lua`.
 
