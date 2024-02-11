@@ -24,6 +24,8 @@ N/A
 * [**Eater**](https://github.com/cyritegamestudios/trust/wiki/Eater)
 * [**Evader**](https://github.com/cyritegamestudios/trust/wiki/Evader)
 * [**Follower**](https://github.com/cyritegamestudios/trust/wiki/Follower)
+* [**MagicBurster**](https://github.com/cyritegamestudios/trust/wiki/MagicBurster)
+* [**Nuker**](https://github.com/cyritegamestudios/trust/wiki/Nuker)
 * [**Skillchainer**](https://github.com/cyritegamestudios/trust/wiki/Skillchainer)
 * [**Targeter**](https://github.com/cyritegamestudios/trust/wiki/Targeter)
 * [**Truster**](https://github.com/cyritegamestudios/trust/wiki/Truster)
