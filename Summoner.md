@@ -19,7 +19,6 @@ N/A
 
 ## Roles
 * [**Attacker**](https://github.com/cyritegamestudios/trust/wiki/Attacker)
-* [**BloodPacter**](https://github.com/cyritegamestudios/trust/wiki/BloodPacter)
 * [**CombatMode**](https://github.com/cyritegamestudios/trust/wiki/CombatMode)
 * [**Eater**](https://github.com/cyritegamestudios/trust/wiki/Eater)
 * [**Evader**](https://github.com/cyritegamestudios/trust/wiki/Evader)
