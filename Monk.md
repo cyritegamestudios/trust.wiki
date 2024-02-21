@@ -6,7 +6,7 @@ The **Monk** Trust is still under development. In addition to [common Trust beha
 ## Settings
 https://github.com/cyritegamestudios/trust/blob/main/data/MNK.lua
 
-To override the default settings, edit the settings file created at `addons/Trust/data/MNK_PlayerName.lua`.
+Edit the default settings using the UI under **Settings** (recommended) or edit the settings file directly at `addons/Trust/data/MNK_PlayerName.lua`.
 
 ## Commands
 N/A
