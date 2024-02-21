@@ -24,7 +24,7 @@ Fill out `info.ExtraSongInstrument` and `info.ExtraSongs`. For example, `info.Ex
 ## Settings
 https://github.com/cyritegamestudios/trust/blob/main/data/BRD.lua
 
-Edit the default settings using the UI under **Settings → Songs** (recommended) or edit the settings file directly at `addons/Trust/data/BRD_PlayerName.lua`.
+Edit the default settings using the UI under **Settings** (recommended) or edit the settings file directly at `addons/Trust/data/BRD_PlayerName.lua`.
 
 
 ## Commands
