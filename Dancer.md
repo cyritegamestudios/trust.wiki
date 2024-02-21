@@ -9,7 +9,7 @@ The **Dancer** Trust is still under development. In addition to [common Trust be
 ## Settings
 https://github.com/cyritegamestudios/trust/blob/main/data/DNC.lua
 
-To override the default settings, edit the settings file created at `addons/Trust/data/DNC_PlayerName.lua`.
+Edit the default settings using the UI under **Settings** (recommended) or edit the settings file directly at `addons/Trust/data/DNC_PlayerName.lua`.
 
 ## Commands
 N/A
