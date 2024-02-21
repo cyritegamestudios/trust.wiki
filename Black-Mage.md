@@ -10,7 +10,8 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 ## Settings
 https://github.com/cyritegamestudios/trust/blob/main/data/BLM.lua
 
-To override the default settings, edit the settings file created at `addons/Trust/data/BLM_PlayerName.lua`.
+Edit the default settings using the UI under **Settings** (recommended) or edit the settings file directly at `addons/Trust/data/BLM_PlayerName.lua`.
+
 
 ## Commands
 | Command                                       | Description                                               
