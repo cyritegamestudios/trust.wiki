@@ -69,4 +69,4 @@ You can blacklist specific weapon skills using the UI under **Settings → Weapo
 * [WHM](https://github.com/cyritegamestudios/trust/wiki/White-Mage)
 
 ## Explore the code
-* https://github.com/cyritegamestudios/trust/blob/main/addons/libs/cylibs/trust/roles/skillchainer.lua
+* https://github.com/cyritegamestudios/trust/blob/main/cylibs/trust/roles/skillchainer.lua
