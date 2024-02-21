@@ -8,7 +8,7 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 ## Settings
 https://github.com/cyritegamestudios/trust/blob/main/data/COR.lua
 
-Edit the default settings using the UI under **Settings → Rolls** (recommended) or edit the settings file directly at `addons/Trust/data/COR_PlayerName.lua`.
+Edit the default settings using the UI under **Settings** (recommended) or edit the settings file directly at `addons/Trust/data/COR_PlayerName.lua`.
 
 
 ## Commands
