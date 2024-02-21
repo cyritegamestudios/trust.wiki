@@ -7,7 +7,7 @@ The **Dragoon** Trust is still under development. In addition to [common Trust b
 ## Settings
 https://github.com/cyritegamestudios/trust/blob/main/data/DRG.lua
 
-To override the default settings, edit the settings file created at `addons/Trust/data/DRG_PlayerName.lua`.
+Edit the default settings using the UI under **Settings** (recommended) or edit the settings file directly at `addons/Trust/data/DRG_PlayerName.lua`.
 
 ## Commands
 N/A
