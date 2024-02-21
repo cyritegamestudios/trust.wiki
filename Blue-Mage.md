@@ -7,7 +7,7 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 ## Settings
 https://github.com/cyritegamestudios/trust/blob/main/data/BLU.lua
 
-To override the default settings, edit the settings file created at `addons/Trust/data/BLU_PlayerName.lua`.
+Edit the default settings using the UI under **Settings** (recommended) or edit the settings file directly at `addons/Trust/data/BLU_PlayerName.lua`.
 
 ## Commands
 N/A
