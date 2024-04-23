@@ -41,4 +41,4 @@ N/A
 * [WHM](https://github.com/cyritegamestudios/trust/wiki/WHM)
 
 ## Explore the code
-* https://github.com/cyritegamestudios/trust/blob/main/addons/libs/cylibs/trust/roles/nuker.lua
+* https://github.com/cyritegamestudios/trust/blob/main/addons/trust/cylibs/roles/nuker.lua
