@@ -23,6 +23,7 @@ Below are commonly used multi-boxing commands (see [Commands](https://github.com
 | Command                           | Action                                                             |
 |-----------------------------------|--------------------------------------------------------------------|
 | `// trust assist party_member_name` | Assists the specified party member, e.g. `// trust assist Nibbler`. |
+| `// trust assist me` | Makes all other players assist this player ([IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode) must be set to `All` or `Receive` on the receiver). |
 | `// trust follow me` | Makes all other players follow this player ([IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode) must be set to `All` or `Receive` on the receiver). |
 | `// trust follow stopall` | Stops following on all other players. |
 | `// trust follow party_member_name` | Follows the specified party member, e.g. `// trust follow Nibbler`. |
