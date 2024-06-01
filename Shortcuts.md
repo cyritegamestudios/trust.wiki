@@ -23,7 +23,7 @@
 | Command                | Action                                                            |
 |------------------------|-------------------------------------------------------------------|
 | `// trust pull auto`     | Short for `// trust set AutoPullMode` `Auto` or `Off`             |
-| `// trust pull multi`    | Short for `// trust set AutoPullMode` `Multi` or `Off`            |
-| `// trust pull target`   | Short for `// trust set AutoPullMode` `Target` or `Off`           |
+| `// trust pull party`    | Short for `// trust set AutoPullMode` `Party` or `Off`            |
+| `// trust pull all`   | Short for `// trust set AutoPullMode` `All` or `Off`           |
 | `// trust engage auto`   | Short for `// trust set AutoEngageMode` `Always` or `Off`         |
 | `// trust engage assist` | Short for `// trust set AutoEngageMode` `Assist` or `Off`         |
