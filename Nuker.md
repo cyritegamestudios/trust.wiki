@@ -14,7 +14,7 @@ When `AutoNukeMode` is set to `Auto`, a **Nuker** will automatically free nuke u
 A **Nuker** will attempt to conserve its mana pool and only nuke when its mana exceeds a minimum value that varies by job. Currently, this threshold cannot be configured. It is recommended to use `AutoNukeMode` in conjunction with [Occult Acumen](https://www.bg-wiki.com/ffxi/Occult_Acumen) and [Myrkr](https://www.bg-wiki.com/ffxi/Myrkr) to ensure the **Nuker** does not run out of mana.
 
 ## Settings
-You can edit which nukes are used to magic burst and free nuke, which elements to avoid and more using the Trust UI under **Settings → Nukes**.
+You can edit which nukes are used to magic burst and free nuke, which elements to avoid and more using the Trust UI under **Settings → Nukes**. 
 ![image](https://github.com/cyritegamestudios/trust/assets/123847593/303587aa-1e52-48f6-ab04-022171609985)
 
 ## Jobs
