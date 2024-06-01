@@ -15,6 +15,7 @@ A **Nuker** will attempt to conserve its mana pool and only nuke when its mana e
 
 ## Settings
 You can edit which nukes are used to magic burst and free nuke, which elements to avoid and more using the Trust UI under **Settings → Nukes**. 
+ 
 ![image](https://github.com/cyritegamestudios/trust/assets/123847593/303587aa-1e52-48f6-ab04-022171609985)
 
 ## Jobs
