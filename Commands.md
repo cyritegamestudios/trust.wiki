@@ -2,8 +2,6 @@
 Windower add-on commands let you perform actions like starting and stopping Trust. Some of these commands can also be performed using the UI. **For a list of all commands, use `// trust commands`.**
 
 ## General
-### Menus
-![ui_1](https://github.com/cyritegamestudios/trust/assets/123847593/3adc79d0-cb10-40bd-9d33-5b97edd1abd4)
 
 ### Windower Commands
 
