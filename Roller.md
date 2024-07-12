@@ -8,7 +8,7 @@ See [`AutoRollMode`](https://github.com/cyritegamestudios/trust/wiki/AutoRollMod
 A **Roller** will buff the party with one or more [Phantom Rolls](https://www.bg-wiki.com/ffxi/Category:Phantom_Roll) when `AutoRollMode` is set to `Auto` or `Manual`. This works similarly to [Rollbot](https://github.com/DanielHazzard/FFXI-Rollbot-v2), except integrated into Trust. Currently, rolling when Corsair is set as the sub job is not supported.
 
 ### Automatic rolls
-When `AutoRollMode` is set to `Auto`, the **Roller** will automatically apply the rolls specified in [`addons/Trust/data/COR.lua`](https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/COR.lua). These can be changed by overriding the [job settings](https://github.com/cyritegamestudios/trust#job-settings). If a different roll is applied manually, the **Roller** will automatically override it when the cooldown for Phantom Roll is up.
+When `AutoRollMode` is set to `Auto`, the **Roller** will automatically apply the rolls specified in the Trust menu under **Settings → Rolls**. If a different roll is applied manually, the **Roller** will automatically override it when the cooldown for Phantom Roll is up.
 
 ### Manual rolls
 When `AutoRollMode` is set to `Manual`, the **Roller** will ignore the job settings and instead only [Double-Up](https://www.bg-wiki.com/ffxi/Double-Up) on any roll initiated manually. Use this when you want to change rolls frequently but don't want to manually Double-Up.
