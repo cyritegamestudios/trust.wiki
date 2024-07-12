@@ -1,6 +1,7 @@
 ## Overview
 The **Ninja** Trust is still under development. In addition to [common Trust behavior](https://github.com/cyritegamestudios/trust/wiki/Ninja#roles), a **Ninja** Trust also:
-* Buffs itself with **Utsusemi: Ni**
+* Buffs itself with **Utsusemi: Ichi** and **Utsusemi: Ni**
+* Buffs itself with **Utsusemi: San** when Ninja is set to the main job
 
 ## Settings
 https://github.com/cyritegamestudios/trust/blob/main/data/NIN.lua
