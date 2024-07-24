@@ -5,7 +5,7 @@ The **Gambiter** role allows you to customize your Trust's behavior even further
 See [`AutoGambitMode`](https://github.com/cyritegamestudios/trust/wiki/AutoGambitMode)
 
 ## How it works
-Gambits are a targeted "if X, then Y" conditional statement. Each Gambit on the list is evaluated in order and the first Gambit that has a met, actionable condition will be executed. There are 4 parts to a Gambit, 1) the **Ability Target**, 2) the **Ability** that should be performed by/on the target, 3) the **Conditions Target** and 4) the **Conditions** to check against the target.
+Gambits are a targeted "if X, then Y" conditional statement. Each Gambit on the list is evaluated in order and the first Gambit that has a met, actionable condition will be executed. There are 4 parts to a Gambit: 1) the **Ability Target**, 2) the **Ability** that should be performed by/on the target, 3) the **Conditions Target** and 4) the **Conditions** to check against the target.
 
 ### Ability Target
 There are 3 types of targets--**Self** (the player), **Ally** (party members) and **Enemy**. The list of abilities will change depending upon which type of target is selected. For example, Paralyze can only be performed on an **Enemy** target while **Cure IV** can be performed on a **Self** or **Ally** target.
