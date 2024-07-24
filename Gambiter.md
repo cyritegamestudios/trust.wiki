@@ -20,6 +20,10 @@ Conditions will be checked against the Conditions Target. For instance, if the G
 Conditions can check against the state of the game, for example the TP of an ally or the remaining HP of an enemy. Mix and match conditions to see what you can do! See [Conditions](https://github.com/cyritegamestudios/trust/wiki/Conditions) for more information.
 
 ## Example
+Use **Full Break** when the enemy is not afflicted with **Defense Down**:
+ 
+![image](https://github.com/user-attachments/assets/46e351d4-f8d3-4ab7-b1da-a464176ba103)
+
 
 ## Settings
 Gambits can be created or edited in the menu under **Settings → Gambits → Custom**. Default job-specific Gambits can be toggled On and Off in the menu under **Settings → Gambits → Job Name** but cannot be removed.
