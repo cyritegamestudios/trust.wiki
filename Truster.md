@@ -8,11 +8,7 @@ See [`AutoTrustsMode`](https://github.com/cyritegamestudios/trust/wiki/AutoTrust
 A **Truster** automatically summons Alter Egos specified in `battle.trusts` of `addons/Trust/data/settings.xml`. It will summon Alter Egos in order until the party has 6 members. Note that if you are in an alliance, in a zone where Alter Egos are not allowed, or have not learned the appropriate Trust magic it may impede a **Truster's** ability to function properly.
 
 ## Settings
-Example settings from `addons/Trust/data/settings.xml`:
-
-```
-L{'Monberaux','Sylvie (UC)','Koru-Moru','Qultada','Brygid'}
-```
+Alter Egos can be configured using the menu under **Settings → Alter Egos**.
 
 ## Jobs
 * BLM
