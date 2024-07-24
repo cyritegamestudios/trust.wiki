@@ -14,6 +14,7 @@ Roles define how Trusts behave inside and outside of battle. For example, a WHM 
 * [**Eater**](https://github.com/cyritegamestudios/trust/wiki/Eater)
 * [**Evader**](https://github.com/cyritegamestudios/trust/wiki/Evader)
 * [**Follower**](https://github.com/cyritegamestudios/trust/wiki/Follower)
+* [**Gambiter**](https://github.com/cyritegamestudios/trust/wiki/Gambiter)
 * [**Healer**](https://github.com/cyritegamestudios/trust/wiki/Healer)
 * [**MagicBurster**](https://github.com/cyritegamestudios/trust/wiki/MagicBurster)
 * [**Nuker**](https://github.com/cyritegamestudios/trust/wiki/Nuker)
