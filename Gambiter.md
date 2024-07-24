@@ -1,5 +1,5 @@
 ## Overview
-The **Gambiter** role allows you to customize your Trust's behavior even further. Inspired by Final Fantasy XII's [Gambit](https://finalfantasy.fandom.com/wiki/Gambits) system, **Gambiter** let's you perform actions in response to certain conditions.
+The **Gambiter** role allows you to customize your Trust's behavior even further. Inspired by Final Fantasy XII's [Gambit](https://finalfantasy.fandom.com/wiki/Gambits) system, **Gambiter** lets you perform actions in response to certain conditions. **Gambits are only available in Trust version 10.0.0+.**
 
 ## Modes
 See [`AutoGambitMode`](https://github.com/cyritegamestudios/trust/wiki/AutoGambitMode)
