@@ -31,6 +31,7 @@ See [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands#windower
 - [AutoFaceMobMode](https://github.com/cyritegamestudios/trust/wiki/AutoFaceMobMode)
 - [AutoFollowMode](https://github.com/cyritegamestudios/trust/wiki/AutoFollowMode)
 - [AutoFoodMode](https://github.com/cyritegamestudios/trust/wiki/AutoFoodMode)
+- [AutoGambitMode](https://github.com/cyritegamestudios/trust/wiki/AutoGambitMode)
 - [AutoHealMode](https://github.com/cyritegamestudios/trust/wiki/AutoHealMode)
 - [AutoMagicBurstMode](https://github.com/cyritegamestudios/trust/wiki/AutoMagicBurstMode)
 - [AutoNitroMode](https://github.com/cyritegamestudios/trust/wiki/AutoNitroMode)
