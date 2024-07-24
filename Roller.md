@@ -5,7 +5,7 @@ A **Roller** will automatically use [Phantom Roll](https://www.bg-wiki.com/ffxi/
 See [`AutoRollMode`](https://github.com/cyritegamestudios/trust/wiki/AutoRollMode)
 
 ## How it works
-A **Roller** will buff the party with one or more [Phantom Rolls](https://www.bg-wiki.com/ffxi/Category:Phantom_Roll) when `AutoRollMode` is set to `Auto` or `Manual`. This works similarly to [Rollbot](https://github.com/DanielHazzard/FFXI-Rollbot-v2), except integrated into Trust. Currently, rolling when Corsair is set as the sub job is not supported.
+A **Roller** will buff the party with one or more [Phantom Rolls](https://www.bg-wiki.com/ffxi/Category:Phantom_Roll) when `AutoRollMode` is set to `Auto`, `Safe` or `Manual`. This works similarly to [Rollbot](https://github.com/DanielHazzard/FFXI-Rollbot-v2), except integrated into Trust. Currently, rolling when Corsair is set as the sub job is not supported.
 
 ### Automatic rolls
 When `AutoRollMode` is set to `Auto`, the **Roller** will automatically apply the rolls specified in the Trust menu under **Settings → Rolls**. If a different roll is applied manually, the **Roller** will automatically override it when the cooldown for Phantom Roll is up.
