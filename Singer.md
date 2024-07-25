@@ -39,6 +39,7 @@ A list of songs to sing after the songs listed in `Songs` have been sung. Should
 | job_names | `job_util.all_jobs()`, `job_util.melee_jobs()`, `L{JobShort1, JobShort2,..., JobShortN}` | The song will **only** be sung on these jobs | `L{'COR', 'RNG'}` or `job_util.all_jobs()` |                          
 
 ### Other
+
 General song settings can be configured using the UI under **Settings → Songs → Config**.
 ![image](https://github.com/user-attachments/assets/9e0def21-08e0-413c-8cbc-682bf43c873b)
    
