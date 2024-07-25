@@ -25,6 +25,11 @@ While the default settings are sufficient for most cases, you can build custom s
 
 ![image](https://github.com/cyritegamestudios/trust/assets/123847593/9061b4a8-d159-4fc9-8d24-d27bc9535178)
 
+### Finding Skillchains
+You can also search for skillchains for yourself or with party members using the UI under **Settings → Weaponskills → Skillchains → Find**.
+
+![image](https://github.com/user-attachments/assets/176fdd32-3d10-4664-8941-93f5c2887e73)
+
 ### Blacklisting
 You can blacklist specific weapon skills using the UI under **Settings → Weaponskills → Abilities → Combat Skill → Blacklist**. The **Skillchainer** will avoid using these weapon skills when automatically making skillchains. AOE weapon skills do not need to be blacklisted--they will never be used unless `AutoSkillchainMode` is set to `Cleave`.
 
