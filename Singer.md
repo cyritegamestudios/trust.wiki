@@ -26,36 +26,9 @@ A **Singer** keeps track of which songs have been sung using the chat logs (e.g.
 A **Singer** can sing additional songs after the main songs have been sung using [Pianissimo](https://www.bg-wiki.com/ffxi/Pianissimo). These are specified in [PartyBuffs](https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/BRD.lua#L5) section of the [job settings for BRD](https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/BRD.lua). Songs specified here should **always** have Pianissimo listed as a job ability. If [`AutoPianissimoMode`](https://github.com/cyritegamestudios/trust/wiki/AutoPianissimoMode) is set to `Merged`, the singer may re-sing some of the original songs if they get overwritten by Pianissimo songs.
 
 ## Settings
-Example settings from [addons/Trust/data/BRD.lua](https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/BRD.lua):
-
-```
-PartyBuffs = L{
-  Spell.new("Mage's Ballad III", L{"Pianissimo"}, L{"BLM", "WHM", "GEO", "SCH"}, nil, L{}),
-  Spell.new("Sage Etude", L{"Pianissimo"}, L{"BLM"}, nil, L{})
-},
-Songs = L{
-  Spell.new("Honor March", L{"Marcato"}, nil, nil, L{}),
-  Spell.new("Valor Minuet V", L{}, nil, nil, L{}),
-  Spell.new("Valor Minuet IV", L{}, nil, nil, L{}),
-  Spell.new("Blade Madrigal", L{}, nil, nil, L{}),
-  Spell.new("Valor Minuet III", L{}, nil, nil, L{})
-},
-DummySongs = L{
-  Spell.new("Scop's Operetta", L{}, nil, nil, L{}),
-  Spell.new("Goblin Gavotte", L{}, nil, nil, L{}),
-  Spell.new("Sheepfoe Mambo", L{}, nil, nil, L{}),
-},
-NumSongs = 4,
-SongDuration = 240,
-SongDelay = 6
-```    
-### Songs
-A list of songs to sing. A new song can be created with the syntax `Spell.new(song_name, job_abilities)`.
-
-| Parameter                                       | Values | Description | Example                                              
-|-------------------------------------------------|--------|-------------------------------------------------------|--------|
-| song_name    | Any song name in `res/spells.lua` | Name of the song | `Valor Minuet IV` or `Blade Madrigal` |
-| job_abilities | `L{Marcato}`, `L{'Pianissimo'} or `L{}` | List of job ability names to be used before singing the song | `Marcato` or `Pianissimo` |
+Songs can be edited using the UI under **Settings → Songs**.
+ 
+![image](https://github.com/user-attachments/assets/fbc5b917-2787-49c0-8887-dc73a4d71624)
 
 ### Party buffs
 A list of songs to sing after the songs listed in `Songs` have been sung. Should always include [Pianissimo](https://www.bg-wiki.com/ffxi/Pianissimo). A new song can be created with the syntax `Spell.new(song_name, L{'Pianissimo'}, job_names)`.
@@ -66,10 +39,8 @@ A list of songs to sing after the songs listed in `Songs` have been sung. Should
 | job_names | `job_util.all_jobs()`, `job_util.melee_jobs()`, `L{JobShort1, JobShort2,..., JobShortN}` | The song will **only** be sung on these jobs | `L{'COR', 'RNG'}` or `job_util.all_jobs()` |                          
 
 ### Other
-| Parameter                                       | Values | Description | Example                                              
-|-------------------------------------------------|--------|-------------------------------------------------------|--------|
-| SongDuration    | Number of seconds | Song duration *without* Nightingale & Troubadour active | 240 (4 minutes) |
-| SongDelay| Number of seconds | Seconds it takes to cast a song *without* Nightingale & Troubadour active | 6 (seconds) |     
+![image](https://github.com/user-attachments/assets/9e0def21-08e0-413c-8cbc-682bf43c873b)
+   
 
 ## Jobs
 * ~~BLM~~
