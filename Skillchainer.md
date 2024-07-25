@@ -18,7 +18,7 @@ When `AutoSkillchainMode` is set to `Auto`, a **Skillchainer** will attempt to c
 ## Settings
 You can edit weapon skill settings using the UI under **Settings → Weaponskills**.
  
-![image](https://github.com/cyritegamestudios/trust/assets/123847593/9f494607-fb22-49b8-aaa1-eea5ad5b07ea)
+![image](https://github.com/user-attachments/assets/25ff0353-45b4-495d-8b4e-776d43ebd95e)
 
 ### Creating Skillchains
 While the default settings are sufficient for most cases, you can build custom skillchains using the UI under **Settings → Weaponskills → Skillchains**. 
