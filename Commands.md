@@ -24,7 +24,7 @@ See [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands#roles), 
 See [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes).  
 
 ### Menus
-![menu_2 2](https://github.com/cyritegamestudios/trust/assets/123847593/bb9b9b0b-bf7d-4557-9e1b-df7c891b2d5f)
+![image](https://github.com/user-attachments/assets/dd62282d-3424-4a34-9842-d33bd2049cb5)
 
 ### Windower Commands  
 
