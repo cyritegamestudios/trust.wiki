@@ -5,7 +5,7 @@ How to install and run the Trust add-on in Windower 4.
 You will need the latest version of [Trust](https://github.com/cyritegamestudios/trust) in order to use Trust.
 
 ### Recommended
-1. Download and launch the Trust [installer](https://github.com/cyritegamestudios/trust/blob/main/Setup). If you running Trust v10.0.6+, the installer should be in your `addons/trust/Setup` folder already. **Please move it to your Desktop. If you run the installer from within the Trust folder it will not work.**
+1. Download and launch the Trust [installer](https://github.com/cyritegamestudios/trust/blob/main/Setup). If you running Trust v10.0.8+, the installer should be in your `addons/trust/Setup` folder already. **Please move it to your Desktop. If you run the installer from within the Trust folder it will not work.**
 2. If a Windows security popup appears, click "More Info" and "Run Anyway".
 3. Follow the instructions in the installer.
 4. To update, launch the installer again and click "Check for Updates".
