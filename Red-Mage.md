@@ -16,9 +16,7 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Magic bursts after a skillchain with the highest tier nuke possible (see [MagicBurster](https://github.com/cyritegamestudios/trust/wiki/MagicBurster))
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/data/RDM.lua
-
-To override the default settings, edit the settings file created at `addons/Trust/data/RDM_PlayerName.lua`.
+To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
 ## Commands
 N/A
