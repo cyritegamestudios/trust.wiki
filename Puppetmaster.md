@@ -17,9 +17,7 @@ Before using the **Puppetmaster** Trust:
 2. (Optional) Edit the maneuvers for each Automaton **Head**/**Frame** combination for `OverdriveManeuvers`
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/PUP.lua
-
-To override the default settings, edit the settings file created at `addons/Trust/data/PUP_PlayerName.lua`.
+To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
 Example settings from [addons/Trust/data/PUP.lua](https://github.com/cyritegamestudios/trust/blob/main/data/PUP.lua) (truncated):
 
