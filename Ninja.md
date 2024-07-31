@@ -3,6 +3,7 @@ The **Ninja** Trust is still under development. In addition to [common Trust beh
 * Buffs itself with **Utsusemi: Ichi** and **Utsusemi: Ni**
 * Buffs itself with **Utsusemi: San** when Ninja is set to the main job
 * Uses **Kakka: Ichi** and **Myoshu: Ichi**
+* Magic bursts with Ni and San elemental Ninjutsu
 
 ## Settings
 To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
