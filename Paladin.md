@@ -8,9 +8,7 @@ The **Paladin** Trust is still under development. In addition to [common Trust b
 * Raises fallen party members (see [**Raiser**](https://github.com/cyritegamestudios/trust/wiki/Raiser))
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/data/PLD.lua
-
-To override the default settings, edit the settings file created at `addons/Trust/data/PLD_PlayerName.lua`.
+To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
 ## Commands
 N/A
