@@ -6,9 +6,7 @@ The **Warrior** Trust is still under development. In addition to [common Trust b
 * Automatically uses [Provoke](https://www.bg-wiki.com/ffxi/Provoke) to keep hate when `AutoTankMode` is set to `Auto`
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/data/WAR.lua
-
-To override the default settings, edit the settings file created at `addons/Trust/data/WAR_PlayerName.lua`.
+To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
 ## Commands
 N/A
