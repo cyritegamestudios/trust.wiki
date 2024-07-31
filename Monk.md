@@ -4,9 +4,7 @@ The **Monk** Trust is still under development. In addition to [common Trust beha
 * Buffs itself with **Impetus**, **Footwork** and **Mantra**
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/data/MNK.lua
-
-Edit the default settings using the UI under **Settings** (recommended) or edit the settings file directly at `addons/Trust/data/MNK_PlayerName.lua`.
+To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
 ## Commands
 N/A
