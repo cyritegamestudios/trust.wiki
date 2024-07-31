@@ -7,9 +7,7 @@ The **Dancer** Trust is still under development. In addition to [common Trust be
 * If enough [Finishing Moves](https://www.bg-wiki.com/ffxi/Finishing_Move) are present, uses [Building Flourish](https://www.bg-wiki.com/ffxi/Building_Flourish) and [Climactic Flourish](https://www.bg-wiki.com/ffxi/Climactic_Flourish) before Rudra's Storm
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/data/DNC.lua
-
-Edit the default settings using the UI under **Settings** (recommended) or edit the settings file directly at `addons/Trust/data/DNC_PlayerName.lua`.
+To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
 ## Commands
 N/A
