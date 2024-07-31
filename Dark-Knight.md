@@ -10,9 +10,7 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Uses [Dread Spikes](https://www.bg-wiki.com/ffxi/Dread_Spikes) if **Max HP Boost** is active
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/data/DRK.lua
-
-Edit the default settings using the UI under **Settings** (recommended) or edit the settings file directly at `addons/Trust/data/DRK_PlayerName.lua`.
+To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
 ## Commands
 N/A
