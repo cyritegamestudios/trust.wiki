@@ -5,9 +5,7 @@ The **Dragoon** Trust is still under development. In addition to [common Trust b
 * Uses [High Jump](https://www.bg-wiki.com/ffxi/High_Jump), [Spirit Jump](https://www.bg-wiki.com/ffxi/Spirit_Jump) and [Soul Jump](https://www.bg-wiki.com/ffxi/Soul_Jump) when the target's HP is below 50%
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/data/DRG.lua
-
-Edit the default settings using the UI under **Settings** (recommended) or edit the settings file directly at `addons/Trust/data/DRG_PlayerName.lua`.
+To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
 ## Commands
 N/A
