@@ -11,21 +11,7 @@ A **Debuffer** applies the debuffs specified in the [job settings](https://githu
 When `AutoSilenceMode` is set to `Auto`, a **Debuffer** will automatically attempt to cast [Silence](https://www.bg-wiki.com/ffxi/Silence) on the target **after** it finishes casting a spell. If resisted, it will not try again until the next spell is cast.
 
 ## Settings
-Example settings from [`addons/Trust/data/RDM.lua`](https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/RDM.lua#L35):
-
-```
-Debuff.new('Distract')
-```
-
-### Debuffs
-A list of debuffs to apply. A Debuff will automatically determine the highest tier spell that can be cast to apply the debuff, e.g. `Debuff('Distract')` will cast [Distract](https://www.bg-wiki.com/ffxi/Distract) if the **Debuffer** has Red Mage set as the **sub job** but [Distract III](https://www.bg-wiki.com/ffxi/Distract_III) if the **Debuffer** has Red Mage set as the **main job**. A new debuff can be created with the syntax `Debuff.new(spell_name, job_abilities)`.
-
-
-| Parameter                                       | Values | Description | Example                                              
-|-------------------------------------------------|--------|-------------------------------------------------------|--------|
-| spell_name    | Any spell name in `res/spells.lua` | Name of the lowest tier of the spell that applies the debuff | `Distract` or `Dia` |
-| job_abilities | `L{JobAbilityName1, JobAbilityName2,..., JobAbilityNameN}` or `L{}` (see [Job Abilities](https://www.bg-wiki.com/ffxi/Category:Job_Ability)) | List of job ability names to be used before casting this spell | `L{'Focalization'}` or `L{}` (none) |                                  
-
+Debuffs can be added, edited or removing using the menu under **Settings → Debuffs**.
 
 ## Jobs
 * BLM
@@ -52,5 +38,5 @@ A list of debuffs to apply. A Debuff will automatically determine the highest ti
 * [WHM](https://github.com/cyritegamestudios/trust/wiki/WHM)
 
 ## Explore the code
-* https://github.com/cyritegamestudios/trust/blob/main/addons/libs/cylibs/trust/roles/debuffer.lua
-* https://github.com/cyritegamestudios/trust/blob/main/addons/libs/cylibs/battle/spells/debuff.lua
+* https://github.com/cyritegamestudios/trust/blob/main/cylibs/trust/roles/debuffer.lua
+* https://github.com/cyritegamestudios/trust/blob/main/cylibs/battle/spells/debuff.lua
