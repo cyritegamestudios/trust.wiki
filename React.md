@@ -20,7 +20,7 @@ Because **Reactions** leverage **Gambits**, it can accommodate a wide variety of
 | Run back after Dancing Fullers    | Enemy: Finishes Ability Dancing Fullers → Enemy: Run To    | Enemy          | Run To   | Finishes ability Dancing Fullers | Enemy |
 
 ## Settings
-Reactions can be created or edited in the menu under **Settings → Reactions**.
+Reactions can be created or edited in the menu under **Settings → Gambits → Reactions**.
 
 ## Jobs
 * [BLM](https://github.com/cyritegamestudios/trust/wiki/Black-Mage)
