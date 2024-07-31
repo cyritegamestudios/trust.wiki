@@ -3,9 +3,7 @@ The **Thief** Trust is still under development. In addition to [common Trust beh
 * Dispels enemy buffs with [Aura Steal](https://www.bg-wiki.com/ffxi/Aura_Steal)
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/data/THF.lua
-
-To override the default settings, edit the settings file created at `addons/Trust/data/THF_PlayerName.lua`.
+To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
 ## Commands
 N/A
