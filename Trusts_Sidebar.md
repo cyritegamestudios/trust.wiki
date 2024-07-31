@@ -7,7 +7,7 @@
   * [Multi-Boxing](https://github.com/cyritegamestudios/trust/wiki/Multi-Boxing)
 * [**Settings**](https://github.com/cyritegamestudios/trust/wiki/Settings)
     * [**Job Settings**](https://github.com/cyritegamestudios/trust/wiki/Job-Settings)
-    * [**Gambits**](https://github.com/cyritegamestudios/trust/wiki/Gambits)
+    * [**Gambits**](https://github.com/cyritegamestudios/trust/wiki/Gambiter)
     * [**Conditions**](https://github.com/cyritegamestudios/trust/wiki/Conditions)
 * [**Modes**](https://github.com/cyritegamestudios/trust/wiki/Modes)
   - [AutoAftermathMode](https://github.com/cyritegamestudios/trust/wiki/AutoAftermathMode)
