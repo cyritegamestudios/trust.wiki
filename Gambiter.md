@@ -8,7 +8,7 @@ See [`AutoGambitMode`](https://github.com/cyritegamestudios/trust/wiki/AutoGambi
 Gambits are a targeted "if X, then Y" conditional statement. Each Gambit on the list is evaluated in order and the first Gambit that has a met, actionable condition will be executed. There are 4 parts to a Gambit: 1) the **Ability Target**, 2) the **Ability** that should be performed by/on the target, 3) the **Conditions Target** and 4) the **Conditions** to check against the conditions target.
 
 ### Ability Target
-There are 3 types of targets--**Self** (the player), **Ally** (party members) and **Enemy**. The list of abilities that may be chosen will change depending upon which type of target is selected. For example, Paralyze can only be performed on an **Enemy** target while **Cure IV** can be performed on a **Self** or **Ally** target.
+There are 3 types of targets--**Self** (the player), **Ally** (party members) and **Enemy**. The list of abilities that may be chosen will change depending upon which type of target is selected. For example, Paralyze can only be performed on an **Enemy** target while **Haste** can be performed on a **Self** or **Ally** target.
 
 ### Ability
 An Ability is a spell, job ability, pet command, or action that can be performed by/on the Ability Target. For **Ally**, since there are multiple potential targets, the ability will be performed on the first party member that meet's the Gambit's conditions.
