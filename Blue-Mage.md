@@ -5,9 +5,7 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Pulls with [Glutinous Dart](https://www.bg-wiki.com/ffxi/Glutinous-Dart) (see [**Puller**](https://github.com/cyritegamestudios/trust/wiki/Puller))
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/data/BLU.lua
-
-Edit the default settings using the UI under **Settings** (recommended) or edit the settings file directly at `addons/Trust/data/BLU_PlayerName.lua`.
+To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
 ## Commands
 N/A
