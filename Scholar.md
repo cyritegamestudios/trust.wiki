@@ -25,9 +25,7 @@ Before using the **Scholar** Trust:
 1. Change the `StrategemCooldown` field in `addons/Trust/data/SCH_PlayerName.lua` to reflect your stratagem cooldown based on gear, job points, etc.
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/data/SCH.lua
-
-To override the default settings, edit the settings file created at `addons/Trust/data/SCH_PlayerName.lua`.
+To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
 ## Commands
 | Command                                       | Description                                               
