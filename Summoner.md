@@ -10,9 +10,7 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Uses [Myrkr](https://www.bg-wiki.com/ffxi/Myrkr) when MP is below 40% (tip: use an add-on that allows you to weapon skill without being engaged)
 
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/data/SMN.lua
-
-Edit the default settings using the UI under **Settings → Blood Pacts** (recommended) or edit the settings file directly at `addons/Trust/data/SMN_PlayerName.lua`.
+To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
 ## Commands
 N/A
