@@ -20,11 +20,8 @@ In your GearSwap file, for each dummy song specified in your [job settings](http
 ### Option 2 (Selendrile's GearSwap)
 Fill out `info.ExtraSongInstrument` and `info.ExtraSongs`. For example, `info.ExtraSongInstrument = Daurdabla` and `info.ExtraSongs = 2`.
 
-
 ## Settings
-https://github.com/cyritegamestudios/trust/blob/main/data/BRD.lua
-
-Edit the default settings using the UI under **Settings** (recommended) or edit the settings file directly at `addons/Trust/data/BRD_PlayerName.lua`.
+To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
 
 ## Commands
