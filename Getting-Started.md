@@ -9,6 +9,7 @@ You will need the latest version of [Trust](https://github.com/cyritegamestudios
 2. If a Windows security popup appears, click "More Info" and "Run Anyway".
 3. Follow the instructions in the installer.
 4. To update, launch the installer again.
+5. If you'd like to get early access to updates, click the dropdown in the top right and select **Alpha**.
 
 ![image](https://github.com/user-attachments/assets/06b59159-b92e-483e-8f3e-7d9b5c32026d)
 
