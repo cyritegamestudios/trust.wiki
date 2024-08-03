@@ -10,7 +10,7 @@ You will need the latest version of [Trust](https://github.com/cyritegamestudios
 3. Follow the instructions in the installer.
 4. To update, launch the installer again.
 
-![image](https://github.com/user-attachments/assets/e9c228e2-422f-450a-a5e2-447e2abce078)
+![image](https://github.com/user-attachments/assets/06b59159-b92e-483e-8f3e-7d9b5c32026d)
 
 
 ### Manual
