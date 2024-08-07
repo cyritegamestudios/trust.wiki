@@ -28,7 +28,7 @@ To find out more about the different capabilities of a Trust, check out [Trusts]
 | AutoWS | See [Skillchainer](https://github.com/cyritegamestudios/trust/wiki/Skillchainer). |
 | autoMB | See [Nuker](https://github.com/cyritegamestudios/trust/wiki/Nuker). |
 | attackwithme | See [Attacker](https://github.com/cyritegamestudios/trust/wiki/Attacker). |
-| AutoPUP | See [Puppetmaster](https://github.com/cyritegamestudios/trust/wiki/Puppetmaster). |
+| AutoPUP, AutoControl | See [Puppetmaster](https://github.com/cyritegamestudios/trust/wiki/Puppetmaster). |
 
 --------------------------------------------------------------------------------
 
