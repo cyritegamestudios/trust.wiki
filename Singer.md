@@ -69,7 +69,7 @@ General song settings can be configured using the UI under **Settings → Songs 
 * ~~[WHM](https://github.com/cyritegamestudios/trust/wiki/WHM)~~
 
 ## Explore the code
-* https://github.com/cyritegamestudios/trust/blob/main/addons/libs/cylibs/trust/roles/singer.lua
-* https://github.com/cyritegamestudios/trust/blob/main/addons/libs/cylibs/battle/song_tracker.lua
-* https://github.com/cyritegamestudios/trust/blob/main/addons/libs/cylibs/battle/songs/song_record.lua
-* https://github.com/cyritegamestudios/trust/blob/main/addons/libs/cylibs/util/job_util.lua
+* https://github.com/cyritegamestudios/trust/blob/main/cylibs/trust/roles/singer.lua
+* https://github.com/cyritegamestudios/trust/blob/main/cylibs/battle/song_tracker.lua
+* https://github.com/cyritegamestudios/trust/blob/main/cylibs/battle/songs/song_record.lua
+* https://github.com/cyritegamestudios/trust/blob/main/cylibs/util/job_util.lua
