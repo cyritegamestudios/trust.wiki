@@ -36,5 +36,14 @@ Trust also requires the following addons, which can be installed through [Window
 2. Run `// lua r trust` and you're ready to get started!
 3. _**You can configure your Trust through the menu by pressing down Control and the Numpad+ buttons.**_
 
+## Japanese Clients
+If you are running the Japanese client, additional setup may be required.
+
+1. **If you are running GearSwap in Japanese** you will need to set **Use client language for actions** to **ON** in the menu under **Config → Language** and click **Save**.
+
+![image](https://github.com/user-attachments/assets/9048cb76-6ec7-4ca0-a37f-2078c69185a5)
+
+
+
 ## Next
 Learn more about [Windower Commands](https://github.com/cyritegamestudios/trust/wiki/Commands) and configuring your Trust with [Job Settings](https://github.com/cyritegamestudios/trust/wiki/Job-Settings) and [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes).
