@@ -15,7 +15,7 @@ You will need the latest version of [Trust](https://github.com/cyritegamestudios
 
 
 ### Manual
-1. Download the latest release of [Trust](https://github.com/cyritegamestudios/trust/releases) from GitHub (trust.zip under `Assets` at the bottom of the release page).
+1. Download the latest release of [Trust](https://github.com/cyritegamestudios/trust/releases) from GitHub (`trust.zip` under `Assets` at the bottom of the release page).
 2. Unzip `trust.zip`, right click the `trust` folder, copy it and paste it into the `Windower/addons` folder. Note that this will *not* override your entire existing `trust` folder, only changed files.
 3. If you have downloaded multiple copies of `trust`, the name of your folder might be `trust (2)`, `trust (3)`, etc. Rename this folder to be **Trust** if needed.
 4. To update your version of Trust, repeat steps 1-3 above.
