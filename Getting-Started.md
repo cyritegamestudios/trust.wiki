@@ -21,7 +21,7 @@ You will need the latest version of [Trust](https://github.com/cyritegamestudios
 4. To update your version of Trust, repeat steps 1-3 above.
 
 ### Git
-1. Create a folder named `Trust` in your `Windower/addons` folder.
+1. Create a folder named `trust` in your `Windower/addons` folder.
 2. Run `git clone git@github.com:cyritegamestudios/trust.git .` in that folder.
 3. To update, do a `git pull`.
 
