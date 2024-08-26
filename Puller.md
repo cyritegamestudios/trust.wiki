@@ -2,7 +2,7 @@
 The **Puller** role is responsible for pulling mobs for the party to battle.
 
 ## Modes
-See [`AutoPullMode`](https://github.com/cyritegamestudios/trust/wiki/AutoPullMode)
+See [`AutoPullMode`](https://github.com/cyritegamestudios/trust/wiki/AutoPullMode), [`AutoCampMode`](https://github.com/cyritegamestudios/trust/wiki/AutoCampMode)
 
 ## How it works
 A **Puller** will pull mobs for the party to fight. In order to pull a mob, it must be added to the whitelist. When `AutoPullMode` is set to `Auto`, the **Puller** will pull a new target. If multiple Trusts have `AutoPullMode` set to `Auto`, each Trust will pull its own target. This way, you can pull and fight multiple mobs simultaneously. See [`AutoPullMode`](https://github.com/cyritegamestudios/trust/wiki/AutoPullMode) for a full list of pull modes and their behaviors.
