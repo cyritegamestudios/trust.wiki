@@ -17,7 +17,7 @@ The **main job** of the **Puller** determines which actions will be used to pull
 
 ![image](https://github.com/cyritegamestudios/trust/assets/123847593/3216a995-e2c6-4986-8845-3b9a6da5f5e1)
 
-### Setting up a Camp
+### Setting up a Camp (v10.5.3+)
 You can configure your **Puller** to return to camp after the battle is done by setting `AutoCampMode` to `Auto` and using the `// trust pull camp` command at the location you would like your **Puller** to return to. You can make other party members return to camp as well by setting `AutoFollowMode` to `Always` and using the `// trust follow PullerName` or `// trust assist PullerName` command.
 
 ### Alter Egos
