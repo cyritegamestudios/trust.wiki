@@ -22,6 +22,7 @@ See [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands#windower
 - [AutoAvoidAggroMode](https://github.com/cyritegamestudios/trust/wiki/AutoAvoidAggroMode)
 - [AutoBarspellMode](https://github.com/cyritegamestudios/trust/wiki/AutoBarspellMode)
 - [AutoBuffMode](https://github.com/cyritegamestudios/trust/wiki/AutoBuffMode)
+- [AutoCampMode](https://github.com/cyritegamestudios/trust/wiki/AutoCampMode)
 - [AutoClarionCallMode](https://github.com/cyritegamestudios/trust/wiki/AutoClarionCallMode)
 - [AutoCombatMode](https://github.com/cyritegamestudios/trust/wiki/AutoCombatMode)
 - [AutoDebuffMode](https://github.com/cyritegamestudios/trust/wiki/AutoDebuffMode)
