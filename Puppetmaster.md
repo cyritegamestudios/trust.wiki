@@ -17,49 +17,7 @@ Before using the **Puppetmaster** Trust:
 2. (Optional) Edit the maneuvers for each Automaton **Head**/**Frame** combination for `OverdriveManeuvers`
 
 ## Settings
-To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
-
-Example settings from [addons/Trust/data/PUP.lua](https://github.com/cyritegamestudios/trust/blob/main/data/PUP.lua) (truncated):
-
-```
-DefaultManeuvers = {
-    Melee = L{
-        {Name='Fire Maneuver', 	  Amount=1},
-        {Name='Light Maneuver',	  Amount=1},
-        {Name='Thunder Maneuver', Amount=0},
-        {Name='Wind Maneuveras',  Amount=0},
-        {Name='Water Maneuver',	  Amount=1},
-        {Name='Earth Maneuver',	  Amount=0},
-    },
-    ...
-    Nuke = L{
-        {Name='Ice Maneuver',	  Amount=3},
-        {Name='Dark Maneuver',	  Amount=0},
-        {Name='Water Maneuver',	  Amount=0},
-        {Name='Earth Maneuver',	  Amount=0},
-    },
-},
-OverdriveManeuvers = {
-    Melee = L{
-        {Name='Fire Maneuver',	  Amount=1},
-        {Name='Light Maneuver',	  Amount=1},
-        {Name='Thunder Maneuver', Amount=0},
-        {Name='Water Maneuver', Amount=1},
-        {Name='Earth Maneuver', Amount=0},
-    },
-    HybridRanged = L{
-        {Name='Fire Maneuver',	  Amount=1},
-        {Name='Light Maneuver',	  Amount=1},
-        {Name='Thunder Maneuver', Amount=1},
-        {Name='Wind Maneuver', Amount=0},
-    },
-    LightTank = L{
-        {Name='Fire Maneuver',	  Amount=1},
-        {Name='Light Maneuver',	  Amount=1},
-        {Name='Water Maneuver', Amount=1},
-    }
-}
-```
+To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu) under **Settings → Automaton**.
 
 ## Commands
 N/A
