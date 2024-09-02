@@ -5,7 +5,7 @@ Magic burst after skillchains using offensive magic.
 | Value                  | Description                                                                                                                                                                                                        |
 |------------------------|-------------------------|
 | `Off`     | Do not magic burst after skillchains | 
-| `Auto`     | Magic burst after skillchains using any element  |
+| `Auto`     | Magic burst with any element  |
 | `Earth`     | Only magic burst with earth spells  |  
 | `Lightning`     | Only magic burst with lightning spells  | 
 | `Water`     | Only magic burst with water spells  | 
