@@ -46,4 +46,4 @@ Reactions can be created or edited in the menu under **Settings → Gambits → 
 * [WHM](https://github.com/cyritegamestudios/trust/wiki/White-Mage)
 
 ## Explore the code
-* https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/cylibs/trust/roles/gambiter
+* https://github.com/cyritegamestudios/trust/blob/main/cylibs/trust/roles/gambiter.lua
