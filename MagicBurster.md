@@ -14,33 +14,9 @@ When `AutoMagicBurstMode` is set to `Auto`, a **MagicBurster** will automaticall
 A **MagicBurster** will attempt to conserve its mana pool and only nuke when its mana exceeds a minimum value that varies by job. Currently, this threshold cannot be configured. It is recommended to use `AutoMagicBurstMode` in conjunction with [Occult Acumen](https://www.bg-wiki.com/ffxi/Occult_Acumen) and [Myrkr](https://www.bg-wiki.com/ffxi/Myrkr) to ensure the **MagicBurster** does not run out of mana.
 
 ## Settings
-Example settings from [addons/Trust/data/BLM.lua](https://github.com/cyritegamestudios/trust/blob/main/data/BLM.lua#L38):
-
-```
-NukeSettings = {
-    Delay = 2,
-    MinManaPointsPercent = 20,
-    MinNumMobsToCleave = 2,
-    Spells = L{
-        Spell.new('Comet'),
-        Spell.new('Thunder VI'),
-        Spell.new('Blizzard VI'),
-        Spell.new('Fire VI'),
-    },
-    Blacklist = L{
-        'Water',
-        'Ice',
-    },
-}
+You can edit which nukes are used to magic burst, which elements to avoid and more using the Trust UI under **Settings → Nukes**. 
  
-```
-
-| Parameter                                       | Values | Description | Example                                              
-|-------------------------------------------------|--------|-------------------------------------------------------|--------|
-| Delay    | 2, 3, 4, etc. | Cooldown between magic bursts in seconds | 4 |
-| MinManaPointsPercent | 1 - 99 | Minimum mana points percentage a Trust must have to magic burst | 20 |
-| Spells | L{ spell1, spell2, ... } | List of spells to use when magic bursting in order of priority   | L{ Spell.new('Thunder VI') |
-| Blacklist | L{ element1, element2, ... } chosen from `Lightning`, `Earth`, `Wind`, `Ice`, `Fire`, `Water`, `Light`, `Darkness`  | A list of elements to avoid when magic bursting. Spell with these elements will not be used   | `L{ 'Ice', 'Fire' }` or `L{}` |
+![image](https://github.com/cyritegamestudios/trust/assets/123847593/303587aa-1e52-48f6-ab04-022171609985)
 
 ## Jobs
 * BLM
