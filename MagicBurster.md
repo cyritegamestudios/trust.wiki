@@ -7,7 +7,7 @@ See [`AutoMagicBurstMode`](https://github.com/cyritegamestudios/trust/wiki/AutoM
 ## How it works
 A **MagicBurster** automatically magic bursts after skillchains using offensive magical spells. When `AutoMagicBurstMode` is set to `Auto` and the **Magic Burster** has sufficient mana points remaining, it will cast the highest tier spell that is not on cooldown corresponding to the skillchain's element. You can magic burst only with a specific element by setting `AutoMagicBurstMode` to `Ice`, `Fire`, `Wind`, etc. It supports [Black Magic](https://www.bg-wiki.com/ffxi/Category:Black_Magic), [Divine Magic](https://www.bg-wiki.com/ffxi/Category:Divine_Magic) and [Enfeebling Magic](https://www.bg-wiki.com/ffxi/Category:Enfeebling_Magic). For [Summoning Magic](https://www.bg-wiki.com/ffxi/Category:Summoning_Magic), see [Summoner](https://github.com/cyritegamestudios/trust/wiki/Summoner).
 
-⭐ It is recommended to use [`AutoNukeMode`](https://github.com/cyritegamestudios/trust/wiki/AutoNukeMode) in conjunction with [Occult Acumen](https://www.bg-wiki.com/ffxi/Occult_Acumen) and [Myrkr](https://www.bg-wiki.com/ffxi/Myrkr) to ensure the **Nuker** does not run out of mana.
+⭐ It is recommended to use [`AutoMagicBurstMode`](https://github.com/cyritegamestudios/trust/wiki/AutoMagicBurstMode) in conjunction with [Occult Acumen](https://www.bg-wiki.com/ffxi/Occult_Acumen) and [Myrkr](https://www.bg-wiki.com/ffxi/Myrkr) to ensure the **Nuker** does not run out of mana.
 
 ## Settings
 You can edit which nukes are used to magic burst, which elements to avoid and more using the Trust UI under **Settings → Nukes**. 
