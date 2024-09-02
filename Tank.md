@@ -5,7 +5,7 @@ A **Tank** will automatically try to maintain hate on the party's current target
 See [`AutoTankMode`](https://github.com/cyritegamestudios/trust/wiki/AutoTankMode)
 
 ## How it works
-A **Tank** will use job ability and spells to keep hate on the party's current target when. When `AutoTankMode` is set to `Auto`, a new action will be used every 5 seconds. Currently, these actions are hard coded and cannot be customized.
+A **Tank** will use job ability and spells to keep hate on the party's current target when. When `AutoTankMode` is set to `Auto`, a new action will be used every 5 seconds. Currently, these actions are hard coded and cannot be removed, however you can add additional spells and abilities using [**Gambits**](https://github.com/cyritegamestudios/trust/wiki/Gambiter).
 
 ## Settings
 N/A
