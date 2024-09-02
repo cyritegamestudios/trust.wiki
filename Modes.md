@@ -1,21 +1,15 @@
 ## Overview
-Trusts uses Modes inspired by GearSwap to control Trust behavior. For example,
-`AutoPullMode` controls whether the Trust should pull mobs:
+Modes can be used to customize a Trust's behavior. For example, `AutoPullMode` controls whether the Trust should pull mobs and `AutoMagicBurstMode` controls whether the Trust should magic burst.
 
-`state.AutoPullMode = M{['description'] = 'Auto Pull Mode', 'Off', 'Auto'}`
+## How it works
+There are two ways to change Modes, through the menu and through commands:
 
-When set to `Auto`, the Trust will automatically start pulling mobs specified in
-the `battle_targets` list in settings.xml.
-
-## Menu (NEW!)
-Modes can now be configured through the menu by clicking on your job name on the HUD (e.g. RDM, DRK, BLU).  
-![ui_1](https://github.com/cyritegamestudios/trust/assets/123847593/70d9e3c5-9a5d-4d1e-b815-ac4d24662407)  
- 
-Press enter or click on a mode to cycle between the values.  
+### Menu 
+Most menus will have a **Modes** option that lets you configure Modes specific to that menu. You can view a list of all Modes in the menu under **Settings → Modes**. Press enter or click on a Mode to cycle between the values.  
 ![menu_2 2](https://github.com/cyritegamestudios/trust/assets/123847593/18c15caa-b88e-4534-80a6-64684916c065)
 
-## Commands
-See [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands#windower-commands-1).
+### Commands
+Begin typing `// trust set` or `// trust cycle` and autocomplete will show you a list of Modes that can be changed. See [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands#windower-commands-1) for more details.
 
 ## Modes
 - [AutoAftermathMode](https://github.com/cyritegamestudios/trust/wiki/AutoAftermathMode)
