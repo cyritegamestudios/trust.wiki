@@ -9,6 +9,17 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Summons the [Elemental Spirit](https://www.bg-wiki.com/ffxi/Category:Spirit_Pact) corresponding to the element of the current day and uses [Elemental Siphon](https://www.bg-wiki.com/ffxi/Elemental_Siphon) when MP < 20%
 * Uses [Myrkr](https://www.bg-wiki.com/ffxi/Myrkr) when MP is below 40% (tip: use an add-on that allows you to weapon skill without being engaged)
 
+## Blood Pact Rage
+A **Summoner** can use offensive blood pacts to deal damage to the enemy.
+
+### Physical
+Just like weapon skills, blood pacts can be used to make skillchains. By setting `AutoSkillchainMode` to `Auto`, a **Summoner** will automatically choose which blood pacts to use. Alternatively, you can use the skillchain editor to choose specific blood pacts for each step. Note that when using the skillchain editor, you **must** have an avatar out that can actually perform the blood pact.
+
+You can spam blood pacts by setting the default ability under **Settings → Weaponskills → Abilities → Blood Pacts** and setting `AutoSkillcainMode` to `Spam`, or alternatively using the `// trust sc spam blood_pact_name` command (e.g. `// trust sc spam Flaming Crush`).
+
+### Magical
+Blood pacts can also be used to magic burst skillchains. When `AutoMagicBurstMode` is set to `Auto`, your avatar will automatically choose a blood pact to magic burst with. **You must have all of the level 75 magical blood pacts, including merit blood pacts, for this to work properly.**
+
 ## Settings
 To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
