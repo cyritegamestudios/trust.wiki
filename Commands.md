@@ -9,7 +9,6 @@ Windower add-on commands let you perform actions like starting and stopping Trus
 |-----------------------------------|--------------------------------------------------------------------|
 | `// trust start`                    | Enables Trust.                                                     |
 | `// trust stop`                     | Disables Trust. The Trust will stop performing actions.            |
-| `// trust reload`                   | Reloads the addon and resets all loaded settings to the default.   |
 | `// trust assist party_member_name` | Assists the specified party member, e.g. `// trust assist Nibbler`. |
 | `// trust follow party_member_name` | Follows the specified party member, e.g. `// trust follow Nibbler`. |
 | `// trust follow distance` | Follows at the specified distance in yalms, e.g. `// trust follow 6`. |
