@@ -1,5 +1,5 @@
 # Overview
-Windower add-on commands let you perform actions like starting and stopping Trust. Some of these commands can also be performed using the UI. **For a list of all commands, use `// trust commands`.**
+Windower add-on commands let you perform actions like starting and stopping Trust. Some of these commands can also be performed using the UI. **For a list of all commands, use `// trust commands` or start typing `// trust`.**
 
 ## General
 
