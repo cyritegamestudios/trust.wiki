@@ -29,7 +29,7 @@ When in battle, the **Follower** will stop following if [CombatMode](https://git
 | `// trust follow stopall` | Stops following on all other players. |
 
 ## Settings
-Follow settings can be configured using the menu under **Settings → Following → Config**
+Follow settings can be configured using the menu under **Settings → Following → Config**.
 
 ## Jobs
 * BLM
