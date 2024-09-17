@@ -1,5 +1,5 @@
 ## Overview
-Job settings control job-specific behavior like which buffs or debuffs are used when the Trusts's main job and sub job. They can be found in the `Trust/data` folder (e.g. `RDM.lua`, `PUP.lua`, `WAR.lua`). See [Buffer](https://github.com/cyritegamestudios/trust/wiki/Buffer#settings) and [Debuffer](https://github.com/cyritegamestudios/trust/wiki/Debuffer#settings).
+Job settings control job-specific behavior like which buffs or debuffs are used when the Trusts's main job and sub job. They can be edited using the Trust [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
 ## Overrides
 When loading Trust, a settings file will automatically be created at `addons/Trust/data/job_name_short_PlayerName.lua` (e.g. `addons/Trust/data/SAM_Jerry.lua`). Job settings will now reference this file instead while
