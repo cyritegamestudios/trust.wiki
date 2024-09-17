@@ -52,16 +52,6 @@ See [Modes](https://github.com/cyritegamestudios/trust/wiki/Commands/#menus-1).
 ### Windower Commands 
 See [Settings](https://github.com/cyritegamestudios/trust/wiki/Settings).                                                                                           
 
-## Debugging
-### Menu
-![menu_2 5](https://github.com/cyritegamestudios/trust/assets/123847593/b0f49958-1515-4681-8168-cfc0ffd905a2)
-
-### Windower Commands  
-
-| Commands | Action                                                                   |
-|------------------|--------------------------------------------------------------------------|
-| `// trust debug`   | Will display a list of actions in the queue as well as basic debug info. |
-
 ## Remote Commands
 You can execute commands remotely on a player using Trust. This allows you to do things like add yourself to the player's party, even if they are AFK.
 
