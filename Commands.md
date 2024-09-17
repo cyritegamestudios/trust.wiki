@@ -44,14 +44,7 @@ N/A
 ### Windower Commands
 * [Follower](https://github.com/cyritegamestudios/trust/wiki/Follower#commands)
 * [Shortcuts](https://github.com/cyritegamestudios/trust/wiki/Shortcuts)
-
-## Settings
-### Menus
-See [Modes](https://github.com/cyritegamestudios/trust/wiki/Commands/#menus-1).
-
-### Windower Commands 
-See [Settings](https://github.com/cyritegamestudios/trust/wiki/Settings).                                                                                           
-
+                                                                                         
 ## Remote Commands
 You can execute commands remotely on a player using Trust. This allows you to do things like add yourself to the player's party, even if they are AFK.
 
