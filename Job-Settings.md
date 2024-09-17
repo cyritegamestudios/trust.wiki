@@ -1,5 +1,5 @@
 ## Overview
-Job settings control job-specific behavior like which buffs or debuffs are used when the Trusts's main job and sub job. They can be edited using the Trust [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
+Job settings control job-specific behavior like which buffs or debuffs are used. They can be edited using the Trust [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
 
 ## Overrides
 When loading Trust, a settings file will automatically be created at `addons/Trust/data/job_name_short_PlayerName.lua` (e.g. `addons/Trust/data/SAM_Jerry.lua`). Job settings will now reference this file instead while
