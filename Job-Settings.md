@@ -1,9 +1,5 @@
 ## Overview
-Job settings control job-specific behavior like which buffs or debuffs are used. They can be edited using the Trust [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
-
-## Overrides
-When loading Trust, a settings file will automatically be created at `addons/Trust/data/job_name_short_PlayerName.lua` (e.g. `addons/Trust/data/SAM_Jerry.lua`). Job settings will now reference this file instead while
-you are on that character and job. Refer to the job pages below for more info on settings for each job.
+Job settings control job-specific behavior like which buffs or debuffs are used. They can be edited using the Trust [menu](https://github.com/cyritegamestudios/trust/wiki/Menu). Refer to the job pages below for more info on settings for each job.
 
 ## Jobs
 * [**Bard**](https://github.com/cyritegamestudios/trust/wiki/Bard)
