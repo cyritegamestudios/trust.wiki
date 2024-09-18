@@ -26,7 +26,7 @@ Use **Full Break** when the enemy is not afflicted with **Defense Down**:
 
 
 ## Settings
-Gambits can be created or edited in the menu under **Settings → Gambits → Custom**. Default job-specific Gambits can be toggled On and Off in the menu under **Settings → Gambits → Job Name** but cannot be removed.
+Gambits can be created or edited in the menu under **Settings → Gambits → Custom**. Default job-specific Gambits can be toggled On and Off in the menu under **Settings → Gambits → Job Name** but cannot be removed because they provide core functionality to the Trust.
 
 ## Jobs
 * [BLM](https://github.com/cyritegamestudios/trust/wiki/Black-Mage)
