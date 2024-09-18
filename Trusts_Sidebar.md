@@ -6,6 +6,7 @@
 * [**How To**](https://github.com/cyritegamestudios/trust/wiki/How-To)
   * [Multi-Boxing](https://github.com/cyritegamestudios/trust/wiki/Multi-Boxing)
 * [**Settings**](https://github.com/cyritegamestudios/trust/wiki/Settings)
+    * [**Profiles**](https://github.com/cyritegamestudios/trust/wiki/Profiles)
     * [**Job Settings**](https://github.com/cyritegamestudios/trust/wiki/Job-Settings)
     * [**Gambits**](https://github.com/cyritegamestudios/trust/wiki/Gambiter)
     * [**Reactions**](https://github.com/cyritegamestudios/trust/wiki/React)
