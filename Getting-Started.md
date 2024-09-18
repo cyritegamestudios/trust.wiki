@@ -34,7 +34,7 @@ Trust also requires the following addons, which can be installed through [Window
 ## Post Install
 1. Double check that the `Windower/addons/trust` folder exists.
 2. Run `// lua r trust` and you're ready to get started!
-3. _**You can configure your Trust through the menu by pressing down Control and the Numpad+ buttons.**_
+3. _**You can configure your Trust through the menu using the Shift + Numpad+ buttons.**_
 
 ## 日本のゲームクライアント
 日本語クライントで、gearswapを日本語で使用している場合は
