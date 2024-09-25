@@ -13,26 +13,7 @@ The tier of the Cure spell is determined based on the amount of HP that is missi
 The priority of a Cure spell is automatically determined by the player's remaining HP. For example, if a player has [< 20% HP remaining](https://github.com/cyritegamestudios/trust/blob/ee4b2b45238f2dba355f8f32c4ae56b220b0baa6/addons/libs/cylibs/util/cure_util.lua#L110), the priority will be set to the highest so that it takes precedence over other actions. Conversely, if a player is only missing a [small fraction](https://github.com/cyritegamestudios/trust/blob/ee4b2b45238f2dba355f8f32c4ae56b220b0baa6/addons/libs/cylibs/util/cure_util.lua#L120) of their HP, the priority will be lower to yield to more urgent actions (e.g. removing Doom).
 
 ## Settings
-
-```
-CureSettings = {
-  Thresholds = {
-    ['Default'] = 78,
-    ['Emergency'] = 40,
-    ['Cure IV'] = 1500,
-    ['Cure III'] = 600,
-    ['Cure II'] = 0,
-    ['Curaga III'] = 900, (only available to WHM)
-    ['Curaga II'] = 600, (only available to WHM)
-    ['Curaga'] = 0 (only available to WHM)
-  },
-  Delay = 2,
-  StatusRemovals = {
-    Blacklist = L{
-    }
-  }
-}
-```
+Edit using the menu under Settings > Healing.
 
 ### Cures
 | Setting                           | Description                                                             |
