@@ -5,7 +5,7 @@ Pull mobs for the party to fight.
 | Value                  | Description                                                                                                                                                                                                        |
 |------------------------|-------------------------|
 | `Off`     | Do not pull mobs | 
-| `Auto`     | Enable the party to fight a single mob at a time, pulling it with the spell or job ability available on the current job  | 
+| `Auto`     | Pull mobs for the party to fight with spells or abilities available on the current job. If set on multiple party members, each will attempt to pull their own mob.  | 
 | `Party`     | Only pull mobs that are claimed by or aggressive to the party  |  
 | `All`     | Pull all mobs that are nearby  |  
 
