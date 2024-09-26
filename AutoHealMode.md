@@ -5,8 +5,8 @@ Heals party members.
 | Value                  | Description                                                                                                                                                                                                        |
 |------------------------|-------------------------|
 | `Off`     | Does not heal party members | 
-| `Auto`     | Heal party members using spells and job abilities available on the current job  |    
-| `Emergency`     | Heals party members only when HP falls below critical levels  |    
+| `Auto`     | Heals party members when HP falls below the **Cure Threshold** in **Healer** settings.  |    
+| `Emergency`     | Heals party members when HP falls below **Emergency Cure Threshold** in **Healer** settings.  |    
 
 ## Roles
 [Healer](https://github.com/cyritegamestudios/trust/wiki/Healer)
