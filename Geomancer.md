@@ -1,7 +1,7 @@
 ## Overview
 In addition to [common Trust behavior](https://github.com/cyritegamestudios/trust/wiki/Geomancer#roles), a **Geomancer** Trust also:
-* Uses [Indi-Acumen](https://www.bg-wiki.com/ffxi/Indi-Acumen)
-* Uses [Geo-Malaise](https://www.bg-wiki.com/ffxi/Geo-Malaise) on the party's target when `AutoGeoMode` is set to `Auto`
+* Uses [Indi-Fury](https://www.bg-wiki.com/ffxi/Indi-Fury)
+* Uses [Geo-Frailty](https://www.bg-wiki.com/ffxi/Geo-Frailty) on the party's target when `AutoGeoMode` is set to `Auto`
 * Uses [Blaze of Glory](https://www.bg-wiki.com/ffxi/Blaze_of_Glory) before casting a **Geo-Bubble**
 * Uses [Full Circle](https://www.bg-wiki.com/ffxi/Full_Circle) if the **Geo-Bubble** is more than 10 yalms away from the target
 * Uses [Entrust](https://www.bg-wiki.com/ffxi/Entrust) [Indi-STR](https://www.bg-wiki.com/ffxi/Indi-STR) on **Dark Knight**, **Monk**, **Samurai** and **Warrior**
