@@ -16,11 +16,28 @@
  
 ![image](https://github.com/user-attachments/assets/98d62723-ff6d-4acf-aab0-6ab9883f4996)
 
+**Share a profile**
+ 
+Whether you want to share profiles between your main and alt or help out a friend, sharing profiles lets you easily export your Trust settings into a single file that can imported by others. You can share a profile using the menu under **Profiles → Share**. Exported profiles will be saved to the `addons/trust/data/export/profiles` folder.
+
+Think you've got the perfect setup for Omen? Share it in the [#strategy](https://discord.com/channels/1069136494616399883/1290049758530113588) channel on the [Cyrite Game Studios Discord](https://discord.gg/CfPxDy759J)!
+  
+![image](https://github.com/user-attachments/assets/2978cefc-b7bf-4366-9b7b-1cd5fd13778d)
+
+**Import a profile**
+
+Import shared profiles by placing them in the `addons/trust/data/export/profiles` directory and importing them using the menu under **Profiles → Import**. You can only import profiles that were exported using a version of Trust the same as or older than the version you are running and match the job that you are on.
+
+Discover profiles other Trust users have shared in the [#strategy](https://discord.com/channels/1069136494616399883/1290049758530113588) channel on the [Cyrite Game Studios Discord](https://discord.gg/CfPxDy759J)!
+
+![image](https://github.com/user-attachments/assets/7842f7b4-7261-42bc-a842-816d22e6729a)
+
+
 ## Example
 Lorem ipsum dolor.
 
 ## Settings
-Lorem ipsum dolor.
+Profiles can be loaded, created, edited, imported or shared in the menu under **Profiles → Share**.
 
 ## Jobs
 * [BLM](https://github.com/cyritegamestudios/trust/wiki/Black-Mage)
