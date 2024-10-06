@@ -17,6 +17,7 @@ You can edit the default weapon skill to use when spamming using the UI under **
 | Command                           | Action                                                             |
 |-----------------------------------|--------------------------------------------------------------------|
 | `// trust sc spam [weaponskill_name] (optional)`                   | Automatically spam a single weapon skill. Optionally specify the weapon skill to spam (e.g. `// trust sc spam Savage Blade`, case sensitive), otherwise it will automatically be determined. If absent, toggles [`AutoSkillchainMode`](https://github.com/cyritegamestudios/trust/wiki/AutoSkillchainMode) between `Spam` and `Off`.    |
+| `// trust sc mintp`                   | Set the TP threshold when `AutoSkillchainMode` is set to `Spam`    |
 
 ## Jobs
 * [BLM](https://github.com/cyritegamestudios/trust/wiki/Black-Mage)
