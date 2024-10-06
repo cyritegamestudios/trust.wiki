@@ -37,7 +37,7 @@ Discover profiles other Trust users have shared in the [#strategy](https://disco
 You can find examples of profiles in the [#strategy](https://discord.com/channels/1069136494616399883/1290049758530113588) channel!
 
 ## Settings
-Profiles can be loaded, created, edited, imported or shared in the menu under **Profiles → Share**.
+Profiles can be loaded, created, edited, imported or shared in the menu under **Profiles**.
 
 ## Jobs
 * [BLM](https://github.com/cyritegamestudios/trust/wiki/Black-Mage)
@@ -63,4 +63,4 @@ Profiles can be loaded, created, edited, imported or shared in the menu under **
 * [WHM](https://github.com/cyritegamestudios/trust/wiki/White-Mage)
 
 ## Explore the code
-* https://github.com/cyritegamestudios/trust/blob/main/cylibs/trust/roles/gambiter.lua
+* N/A
