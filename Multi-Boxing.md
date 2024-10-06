@@ -65,4 +65,4 @@ Automatically assist a party member, only approach when the party member approac
 3. (optional) `// trust save` (to update the default value of `AutoEngageMode` in the settings file)
 
 ## Resources
-It's highly recommended you read up on configuring your Trust with [Job Settings](https://github.com/cyritegamestudios/trust/wiki/Job-Settings) and [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes).
+It's highly recommended you read up on configuring your Trust with [Profiles](https://github.com/cyritegamestudios/trust/wiki/Profiles), [Job Settings](https://github.com/cyritegamestudios/trust/wiki/Job-Settings) and [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes).
