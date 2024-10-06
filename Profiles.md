@@ -34,7 +34,7 @@ Discover profiles other Trust users have shared in the [#strategy](https://disco
 
 
 ## Example
-Lorem ipsum dolor.
+You can find examples of profiles in the [#strategy](https://discord.com/channels/1069136494616399883/1290049758530113588) channel!
 
 ## Settings
 Profiles can be loaded, created, edited, imported or shared in the menu under **Profiles → Share**.
