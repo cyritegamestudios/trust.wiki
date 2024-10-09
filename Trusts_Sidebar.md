@@ -49,6 +49,7 @@
   - [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)
   - [MagicBurstTargetMode](https://github.com/cyritegamestudios/trust/wiki/MagicBurstTargetMode)
   - [SkillchainAssistantMode](https://github.com/cyritegamestudios/trust/wiki/SkillchainAssistantMode)
+  - [SkillchainDelayMode](https://github.com/cyritegamestudios/trust/wiki/SkillchainDelayMode)
   - [SkillchainPropertyMode](https://github.com/cyritegamestudios/trust/wiki/SkillchainPropertyMode)
 * [**Trusts**](https://github.com/cyritegamestudios/trust/wiki/Trusts)
     * [Bard](https://github.com/cyritegamestudios/trust/wiki/Bard)
