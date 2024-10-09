@@ -12,7 +12,7 @@ Trust is a Windower 4 addon for FFXI that turns your character into a Trust. It 
 
 ## Getting Started
 
-To find out more about the different capabilities of a Trust, check out [Trusts](https://github.com/cyritegamestudios/trust/wiki/Trusts), [Roles](https://github.com/cyritegamestudios/trust/wiki/Roles#roles) and [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes).
+To download and install Trust, see [Getting Started](https://github.com/cyritegamestudios/trust/wiki/Getting-Started). To find out more about the different capabilities of a Trust, check out [Trusts](https://github.com/cyritegamestudios/trust/wiki/Trusts), [Roles](https://github.com/cyritegamestudios/trust/wiki/Roles#roles) and [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes).
 
 ## Why Use Trust
 **Trust** consolidates the functionality of over a dozen add-ons into one, allowing you to use fewer add-ons.
