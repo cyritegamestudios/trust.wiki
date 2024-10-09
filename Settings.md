@@ -1,8 +1,5 @@
 # Overview
-Settings determine the behavior of a Trust and can be configured in two different ways. They can be edited via the [Trust Menu](https://github.com/cyritegamestudios/trust/wiki/Menu#settings) or in a text editor.
+Settings control the behavior of your Trust, such as which buffs it casts, whether it should make skillchains or pull mobs for the party to fight. Settings can be changed via the [Menu](https://github.com/cyritegamestudios/trust/wiki/Menu#settings), which can be opened by pressing the **Control + Numpad+* buttons.
 
-# Job Settings
-Job settings control job-specific behavior of the Trust. See [Job Settings](https://github.com/cyritegamestudios/trust/wiki/Job-Settings).
-
-# Mode Settings
-Modes settings control common behaviors of the Trust. See [Mode Settings](https://github.com/cyritegamestudios/trust/wiki/Modes).
+# How it Works
+There are two categories of settings--job settings and mode settings. See [Job Settings](https://github.com/cyritegamestudios/trust/wiki/Job-Settings) and [Mode Settings](https://github.com/cyritegamestudios/trust/wiki/Modes) for more information.
