@@ -3,7 +3,7 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Uses [Indi-Fury](https://www.bg-wiki.com/ffxi/Indi-Fury)
 * Uses [Geo-Frailty](https://www.bg-wiki.com/ffxi/Geo-Frailty) on the party's target when `AutoGeoMode` is set to `Auto`
 * Uses [Blaze of Glory](https://www.bg-wiki.com/ffxi/Blaze_of_Glory) before casting a **Geo-Bubble**
-* Uses [Full Circle](https://www.bg-wiki.com/ffxi/Full_Circle) if the **Geo-Bubble** is more than 10 yalms away from the target
+* Uses [Full Circle](https://www.bg-wiki.com/ffxi/Full_Circle) if the **Geo-Bubble** is more than 6 yalms away from the target
 * Uses [Entrust](https://www.bg-wiki.com/ffxi/Entrust) [Indi-STR](https://www.bg-wiki.com/ffxi/Indi-STR) on **Dark Knight**, **Monk**, **Samurai** and **Warrior**
 * Uses [Entrust](https://www.bg-wiki.com/ffxi/Entrust) [Indi-Fury](https://www.bg-wiki.com/ffxi/Indi-STR) on **Rune Fencer**
 * Magic bursts after a skillchain with the highest tier nuke possible (see [MagicBurster](https://github.com/cyritegamestudios/trust/wiki/MagicBurster))
