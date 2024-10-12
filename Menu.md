@@ -1,5 +1,6 @@
 ## Overview
 The Trust menu allows you to configure the behavior of your Trust using a UI instead of Windower commands. There are separate menus for your main and sub job, which you can navigate to from the main menu. You can open the menu with the **Control + Numpad+** buttons or by clicking on the main or sub job in the Trust widget.
+ 
 ![image](https://github.com/cyritegamestudios/trust/assets/123847593/44707341-95cf-4df0-8e03-a6f36b3e0d70)  
 
 ## How it works
