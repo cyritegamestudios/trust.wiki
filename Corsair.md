@@ -4,6 +4,8 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Uses [Light Shot](https://www.bg-wiki.com/ffxi/Quick_Draw) after `Dia`
 * Uses [Wind Shot](https://www.bg-wiki.com/ffxi/Quick_Draw) after `Silence`
 * Dispels enemy buffs with [Dark Shot](https://www.bg-wiki.com/ffxi/Quick_Draw)
+* Uses ranged attack until 1000 TP when [`AutoShootMode`](https://github.com/cyritegamestudios/trust/wiki/AutoShootMode) is set to `Auto`
+* Uses [Triple Shot](https://www.bg-wiki.com/ffxi/Triple_Shot) when [`AutoShootMode`](https://github.com/cyritegamestudios/trust/wiki/AutoShootMode) is set to `Auto`
 
 ## Settings
 To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu).
