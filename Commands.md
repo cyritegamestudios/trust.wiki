@@ -1,5 +1,7 @@
-# Overview
-Windower add-on commands let you perform actions like starting and stopping Trust. Some of these commands can also be performed using the UI. **For a list of all commands, use `// trust commands` or start typing `// trust` to see the autocomplete menu.**
+## Overview
+Windower add-on commands let you perform actions like starting and stopping Trust. Some of these commands can also be performed using the UI. 
+
+⭐ **For a list of all commands, start typing `// trust` to see the autocomplete menu or use `// trust commands`.**
 
 ## General
 
@@ -14,7 +16,7 @@ Windower add-on commands let you perform actions like starting and stopping Trus
 | `// trust follow distance` | Follows at the specified distance in yalms, e.g. `// trust follow 6`. |
 | `// trust sendall windower_command` | Executes the specified command on all IPC enabled players, e.g. `// trust sendall trust start` (see [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)).  |
 | `// trust send player_name windower_command` | Executes the command on a specified IPC enabled player, e.g. `// trust send Nibbler trust start` (see [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)).  |
-| `// trust menu` | Opens the addon [Menu](https://github.com/cyritegamestudios/trust/wiki/Menu) (can also use the [hotkey](https://github.com/cyritegamestudios/trust/wiki/Menu#configuration), numpad+ by default).|
+| `// trust menu` | Opens the [Menu](https://github.com/cyritegamestudios/trust/wiki/Menu) (can also use the [hotkey](https://github.com/cyritegamestudios/trust/wiki/Menu#configuration), numpad+ by default).|
  
 See [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands#roles), [Shortcuts](https://github.com/cyritegamestudios/trust/wiki/Shortcuts) for more.
 
@@ -34,8 +36,6 @@ See [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes).
 | `// trust save mode_name`        | Saves a configuration of Modes values for the current job. If `mode_name` is specified, creates a new configuration. Otherwise, overrides the current trust mode set (value of `TrustMode`). |
 | `// trust cycle TrustMode`       | Cycles through all trust modes created with `// trust save mode_name` |
 | `// trust status`                   | Outputs a list of current Modes and their values.                                 |
-| `// trust set MainTrustSettingsMode mode_value` | Sets which job settings set should be used for the main job.       |
-| `// trust set SubTrustSettingsMode mode_value` | Sets which job settings set should be used for the sub job.       |
 
 ## Roles
 ### Menus
