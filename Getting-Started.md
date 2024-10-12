@@ -45,4 +45,4 @@ Config→LanguageのUse client language for actions をONにしSaveすること�
 
 
 ## Next
-Learn more about [Windower Commands](https://github.com/cyritegamestudios/trust/wiki/Commands), [Multi-Boxing](https://github.com/cyritegamestudios/trust/wiki/Multi-Boxing) and configuring your Trust with [Job Settings](https://github.com/cyritegamestudios/trust/wiki/Job-Settings), [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes) and [Gambits](https://github.com/cyritegamestudios/trust/wiki/Gambiter).
+Learn more about [Windower Commands](https://github.com/cyritegamestudios/trust/wiki/Commands), [Multi-Boxing](https://github.com/cyritegamestudios/trust/wiki/Multi-Boxing) and configuring your Trust with [Profiles](https://github.com/cyritegamestudios/trust/wiki/Profiles), [Job Settings](https://github.com/cyritegamestudios/trust/wiki/Job-Settings), [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes) and [Gambits](https://github.com/cyritegamestudios/trust/wiki/Gambiter).
