@@ -59,15 +59,15 @@ To send a remote command, send the player a tell with one of the following comma
 | Command                            | Action                                                      |
 |------------------------------------|-------------------------------------------------------------|
 | Any [Trust command](#overview) | E.g. `trust start`, `trust stop`.                           |
-| /pcmd add player_name              | Adds a player to the party, e.g. `/pcmd add Jerry`.         |
-| /pcmd remove player_name           | Removes a player from the party, e.g. `/pcmd remove Jerry`. |
-| /warp                              | Warps (requires Gearswap warp ring/cudgel shortcut).        |
-| /refa, /refa all                   | Dismisses a player's trusts.                                |
+| pcmd add player_name              | Adds a player to the party, e.g. `pcmd add Jerry`.         |
+| pcmd remove player_name           | Removes a player from the party, e.g. `pcmd remove Jerry`. |
+| warp                              | Warps (requires Gearswap warp ring/cudgel shortcut).        |
+| refa, refa all                   | Dismisses a player's trusts.                                |
 
 You can combine these commands to control another player's actions using Trust. For example, if you wanted to join a party, you would do:
 
 * `/t Ashylarry trust stop`
-* `/t Ashylarry /refa all`
-* `/t Ashylarry /pcmd add Jerry` (requires autojoin)
+* `/t Ashylarry refa all`
+* `/t Ashylarry pcmd add Jerry` (requires autojoin)
 * `/t Ashylarry trust start`
 
