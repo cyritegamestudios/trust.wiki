@@ -39,6 +39,7 @@
   - [AutoShootMode](https://github.com/cyritegamestudios/trust/wiki/AutoShootMode)
   - [AutoSilenceMode](https://github.com/cyritegamestudios/trust/wiki/AutoSilenceMode)
   - [AutoSkillchainMode](https://github.com/cyritegamestudios/trust/wiki/AutoSkillchainMode)
+  - [AutoSleepMode](https://github.com/cyritegamestudios/trust/wiki/AutoSleepMode)
   - [AutoSongMode](https://github.com/cyritegamestudios/trust/wiki/AutoSongMode)
   - [AutoStatusRemovalMode](https://github.com/cyritegamestudios/trust/wiki/AutoStatusRemovalMode)
   - [AutoTankMode](https://github.com/cyritegamestudios/trust/wiki/AutoTankMode)
