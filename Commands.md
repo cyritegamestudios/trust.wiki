@@ -11,7 +11,7 @@ A full list of commands can be found by opening the **Commands** [menu](https://
 ### Autocomplete
 To quickly browse possibly commands, start typing `// trust` to show matching commands in the autocomplete widget. For example, if you type `// trust mb` you will see all magic burst related commands. To focus on the autocomplete widget, press **Control + Up**. Use the **Up** and **Down** arrow keys to scroll and press **Enter** to copy the command into the chat input.
 
-![image](https://github.com/user-attachments/assets/96bc7887-2e3f-481f-9f7f-53a97403e0b6)
+![image](https://github.com/user-attachments/assets/5f7cb99c-a73b-4b1b-9692-d973e6c352eb)
 
 ## General
 See [Multi-Boxing](https://github.com/cyritegamestudios/trust/wiki/Multi-Boxing), [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes) and [Roles](https://github.com/cyritegamestudios/trust/wiki/Roles) for more.
