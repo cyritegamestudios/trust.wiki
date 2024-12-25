@@ -1,7 +1,6 @@
 * [**Getting Started**](https://github.com/cyritegamestudios/trust/wiki/Getting-Started)
     * [**Menu**](https://github.com/cyritegamestudios/trust/wiki/Menu)
     * [**Commands**](https://github.com/cyritegamestudios/trust/wiki/Commands)
-    * [**Shortcuts**](https://github.com/cyritegamestudios/trust/wiki/Shortcuts)
     * [**FAQs**](https://github.com/cyritegamestudios/trust/wiki/FAQs)
 * [**How To**](https://github.com/cyritegamestudios/trust/wiki/How-To)
   * [Multi-Boxing](https://github.com/cyritegamestudios/trust/wiki/Multi-Boxing)
