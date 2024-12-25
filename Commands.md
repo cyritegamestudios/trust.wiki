@@ -27,6 +27,8 @@ See [Multi-Boxing](https://github.com/cyritegamestudios/trust/wiki/Multi-Boxing)
 | `// trust follow party_member_name` | Follows the specified party member, e.g. `// trust follow Nibbler`. |
 | `// trust follow me` | Makes all party members follow the player. |
 | `// trust follow distance` | Follows at the specified distance in yalms, e.g. `// trust follow 6`. |
+| `// trust mount all` | Calls a mount on all party members. |
+| `// trust mount dismount all` | Dismounts all mounted party members. |
 | `// trust sendall windower_command` | Executes the specified command on all IPC enabled players, e.g. `// trust sendall trust start` (see [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)).  |
 | `// trust send player_name windower_command` | Executes the command on a specified IPC enabled player, e.g. `// trust send Nibbler trust start` (see [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)).  |
 | `// trust menu` | Opens the [Menu](https://github.com/cyritegamestudios/trust/wiki/Menu) (can also use the [hotkey](https://github.com/cyritegamestudios/trust/wiki/Menu#configuration), numpad+ by default).|
