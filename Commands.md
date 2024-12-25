@@ -1,9 +1,16 @@
 ## Overview
-Windower add-on commands let you perform actions like starting and stopping Trust. Some of these commands can also be performed using the UI. 
+Add-on commands let you perform actions like starting and stopping Trust. A full list of commands can be found in the **Commands** menu.
 
-⭐ **For a list of all commands, start typing `// trust` to see the autocomplete menu or use `// trust commands`.**
+![image](https://github.com/user-attachments/assets/1b7e9be3-f21c-46da-8d96-cf40def15fe6)
+
+## Autocomplete
+To quickly browse possibly commands, start typing `// trust` to show the autocomplete widget with matching commands. For example, if you type `// trust mb` you will see all magic burst related commands. To focus on the autocomplete widget, press **Control + Up**. Use the **Up** and **Down** arrow keys to scroll and press **Enter** to copy the command into the chat input.
+
+![image](https://github.com/user-attachments/assets/96bc7887-2e3f-481f-9f7f-53a97403e0b6)
+
 
 ## General
+The following are essential commands that allow you to start and stop Trust and more. For a list of useful multi-boxing commands, see [Multi-Boxing](https://github.com/cyritegamestudios/trust/wiki/Multi-Boxing).
 
 ### Windower Commands
 
@@ -12,7 +19,9 @@ Windower add-on commands let you perform actions like starting and stopping Trus
 | `// trust start`                    | Enables Trust.                                                     |
 | `// trust stop`                     | Disables Trust. The Trust will stop performing actions.            |
 | `// trust assist party_member_name` | Assists the specified party member, e.g. `// trust assist Nibbler`. |
+| `// trust assist me` | Makes all party members assist the player. |
 | `// trust follow party_member_name` | Follows the specified party member, e.g. `// trust follow Nibbler`. |
+| `// trust follow me` | Makes all party members follow the player. |
 | `// trust follow distance` | Follows at the specified distance in yalms, e.g. `// trust follow 6`. |
 | `// trust sendall windower_command` | Executes the specified command on all IPC enabled players, e.g. `// trust sendall trust start` (see [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)).  |
 | `// trust send player_name windower_command` | Executes the command on a specified IPC enabled player, e.g. `// trust send Nibbler trust start` (see [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)).  |
@@ -33,8 +42,6 @@ See [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes).
 |-----------------------------------|-----------------------------------------------------------------------------------|
 | `// trust cycle mode_name`          | Cycles through possible values for a Mode, e.g. `// trust cycle AutoManeuverMode` |
 | `// trust set mode_name mode_value` | Sets a Mode to a specific value, e.g. `// trust set AutoManeuverMode Auto`.       |
-| `// trust save mode_name`        | Saves a configuration of Modes values for the current job. If `mode_name` is specified, creates a new configuration. Otherwise, overrides the current trust mode set (value of `TrustMode`). |
-| `// trust cycle TrustMode`       | Cycles through all trust modes created with `// trust save mode_name` |
 | `// trust status`                   | Outputs a list of current Modes and their values.                                 |
 
 ## Roles
