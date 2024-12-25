@@ -28,7 +28,7 @@ Below are commonly used multi-boxing commands (see [Commands](https://github.com
 | `// trust follow stopall` | Stops following on all other players. |
 | `// trust follow party_member_name` | Follows the specified party member, e.g. `// trust follow Nibbler`. |
 | `// trust follow clear` | Stop following the party member currently being followed. |
-| `// trust follow distance` | Follows at the specified distance in yalms, e.g. `// trust follow 6`. |
+| `// trust follow distance` | Follows at the specified distance in yalms, e.g. `// trust follow distance 1`. |
 | `// trust sendall trust stop` | Sets Trust to `Off` on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
 | `// trust sendall trust start` | Sets Trust to `On` on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
 | `// trust sendall trust toggle` | Toggles Trust on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
