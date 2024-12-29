@@ -5,7 +5,7 @@ A **Sleeper** can automatically sleep groups of enemies pulled by the party.
 See [`AutoSleepMode`](https://github.com/cyritegamestudios/trust/wiki/AutoSleepMode)
 
 ## How it works
-A **Sleeper** automatically attempt to put groups of 4 or more enemies to asleep that are 1) aggressive to the party, 2) within 12 yalms of the **Sleeper** and 3) not already sleeping. It may avoid using sleep if any of the target mobs are immune to sleep.
+A **Sleeper** automatically attempt to put groups of 3 or more enemies to asleep that are 1) aggressive to the party, 2) within 15 yalms of the **Sleeper** and 3) not already sleeping. It may avoid using sleep if any of the target mobs are immune to sleep.
  
 ## Settings
 N/A
