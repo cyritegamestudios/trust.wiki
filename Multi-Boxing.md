@@ -52,7 +52,7 @@ If you are a multi-boxer, you are likely already using several add-ons and custo
 | AutoPUP | See [Puppetmaster](https://github.com/cyritegamestudios/trust/wiki/Puppetmaster). |
 
 ## Assisting
-A **Trust** must first have a target in order to perform actions like engaging, magic bursting or weapon skills. The target is determined in two ways. If the **Trust** is not assisting anyone, the target is the actual monster that the **Trust** is targeting with the in-game cursor. If the **Trust** is assisting a party member (set with `// trust assist player_name` or clicking the party member name in the party widget), the target is the monster that the party member is targeting with the in-game cursor. **Most of the time you should have all party member assisting one person using the `// trust assist me` command**.
+A **Trust** must first have a target in order to perform actions like engaging, magic bursting or weapon skills. The target is determined in two ways. If the **Trust** is not assisting anyone, the target is the actual monster that the **Trust** is targeting with the in-game cursor. If the **Trust** is assisting a party member (set with `// trust assist player_name` or clicking the party member name in the party widget), the target is the monster that the party member is targeting with the in-game cursor. **Most of the time you'll want all party members assisting one person using the `// trust assist me` command**.
 
 ## Tips
 Below are some common multi-box scenarios and how to accomplish them with **Trust**:
