@@ -53,17 +53,18 @@ If you are a multi-boxer, you are likely already using several add-ons and custo
 
 ## Tips
 Below are some common multi-box scenarios and how to accomplish them with **Trust**:
-### Battle
-Automatically assist a party member, engage and switch targets when the party member switches targets.
-1. `// trust assist party_member_name`
-2. `// trust set AutoEngageMode Mirror` (`// trust sendall trust set AutoEngageMode Mirror` to update for all **Trusts**)
-3. (optional) `// trust save` (to update the default value of `AutoEngageMode` in the settings file)
 
-### Combat Positioning
-Automatically assist a party member, only approach when the party member approaches and stand where the party member is standing in battle. Use this in situations like Dynamis, Omen or Sheol C where you want to avoid running into a pack of mobs inadvertently.
-1. `// trust assist party_member_name`
-3. `// trust set CombatMode Mirror` (`// trust sendall trust set CombatMode Mirror` to update for all **Trusts**)
-3. (optional) `// trust save` (to update the default value of `AutoEngageMode` in the settings file)
+⭐ **You can use the `// trust assist player_name true` to do everything below in one command.**
+
+### Battle
+Use this when you want your party to attack what you are attacking or in areas like Dynamis, Omen or Sheol C where you want to avoid running into a pack of mobs inadvertently.
+  * Assist a party member.
+  * Engage/disengage when they do.
+  * Switch targets when they do.
+  * Stand where they are standing in battle.
+
+1. `// trust assist party_member_name true` (or `// trust sendall trust assist party_member_name true to update for all **Trusts**).
+2. (optional) `// trust save` (to save changes to the current [profile](https://github.com/cyritegamestudios/trust/wiki/Profiles).
 
 ## Resources
 It's highly recommended you read up on configuring your Trust with [Profiles](https://github.com/cyritegamestudios/trust/wiki/Profiles), [Job Settings](https://github.com/cyritegamestudios/trust/wiki/Job-Settings) and [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes).
