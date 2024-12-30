@@ -54,6 +54,9 @@ If you are a multi-boxer, you are likely already using several add-ons and custo
 ## Tips
 Below are some common multi-box scenarios and how to accomplish them with **Trust**:
 
+## Assisting
+A **Trust** must first have a target in order to perform actions like engaging, debuffing or weapon skills. The target is determined in two ways: 1) the actual monster that the **Trust** is targeting with the in-game cursor or 2) the monster that the assist target is targeting (set with `// trust assist player_name`).
+
 ### Battle
 Use this when you want your party to attack what you are attacking or in areas like Dynamis, Omen or Sheol C where you want to avoid running into a pack of mobs inadvertently.
   * Assist a party member.
