@@ -8,7 +8,7 @@
   * `// lua r trust` to load **Trust**
   * `// trust set IpcMode All` (enables [IPC](https://github.com/cyritegamestudios/trust/wiki/IpcMode))
   * (optional) `// trust set AutoEnableMode Off` (if you want **Trust** to start `Off` when loading the add-on)
-  * `// trust save` (saves the settings above)
+  * `// trust save` (saves changes to your current [profile](https://github.com/cyritegamestudios/trust/wiki/Profiles))
 
 ### When loading **Trust**
 1. Run the following commands **only on your main**:
