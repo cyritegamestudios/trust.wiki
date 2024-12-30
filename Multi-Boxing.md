@@ -54,8 +54,6 @@ If you are a multi-boxer, you are likely already using several add-ons and custo
 ## Tips
 Below are some common multi-box scenarios and how to accomplish them with **Trust**:
 
-⭐ **You can use the `// trust assist player_name true` to do everything below in one command.**
-
 ### Battle
 Use this when you want your party to attack what you are attacking or in areas like Dynamis, Omen or Sheol C where you want to avoid running into a pack of mobs inadvertently.
   * Assist a party member.
