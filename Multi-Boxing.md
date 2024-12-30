@@ -13,7 +13,7 @@
 ### When loading **Trust**
 1. Run the following commands **only on your main**:
   * (optional) `// trust follow me` to make all nearby party members follow you
-  * (optional) `// trust assist me` to make all nearby party members assist you
+  * (optional) `// trust assist me` to make all nearby party members assist and follow you
   * (optional) `// trust sendall trust start` to enable **Trust** on all characters
   
 
