@@ -61,7 +61,7 @@ Use this when you want your party to attack what you are attacking or in areas l
   * Switch targets when they do.
   * Stand where they are standing in battle.
 
-1. `// trust assist party_member_name true` (or `// trust sendall trust assist party_member_name true to update for all **Trusts**).
+1. `// trust assist party_member_name true` (or `// trust sendall trust assist party_member_name true` to update for all **Trusts**).
 2. (optional) `// trust save` (to save changes to the current [profile](https://github.com/cyritegamestudios/trust/wiki/Profiles).
 
 ## Resources
