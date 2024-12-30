@@ -22,6 +22,7 @@
   - [AutoDetectAuraMode](https://github.com/cyritegamestudios/trust/wiki/AutoDetectAuraMode)
   - [AutoDispelMode](https://github.com/cyritegamestudios/trust/wiki/AutoDispelMode)
   - [AutoEnableMode](https://github.com/cyritegamestudios/trust/wiki/AutoEnableMode)
+  - [AutoEngageMode](https://github.com/cyritegamestudios/trust/wiki/AutoEngageMode)
   - [AutoFaceMobMode](https://github.com/cyritegamestudios/trust/wiki/AutoFaceMobMode)
   - [AutoFollowMode](https://github.com/cyritegamestudios/trust/wiki/AutoFollowMode)
   - [AutoFoodMode](https://github.com/cyritegamestudios/trust/wiki/AutoFoodMode)
