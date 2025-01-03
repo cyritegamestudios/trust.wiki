@@ -1,5 +1,5 @@
 ## Overview
-Maintain Aftermath. Currently, this only works for **Mythic**, **Relic**, **Aeonic** and **Empyrean** weapons.
+Maintain Aftermath for **Mythic**, **Relic**, **Aeonic** and **Empyrean** weapons.
 
 ## Values
 | Value                  | Description                                                                                                                                                                                                        |
