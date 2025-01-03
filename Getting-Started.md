@@ -25,11 +25,12 @@ You will need the latest version of [Trust](https://github.com/cyritegamestudios
 2. Run `git clone git@github.com:cyritegamestudios/trust.git .` in that folder.
 3. To update, do a `git pull`.
 
-## Dependencies
+## Optional
 
-Trust also requires the following addons, which can be installed through [Windower](https://docs.windower.net/addons/). **After installing all dependencies, run the `// lua list` command and ensure both appear in the list of loaded addons**:
-* [Shortcuts](https://docs.windower.net/addons/shortcuts/)
+While not required, it is strongly recommended that you use GearSwap to maximize the performance of Trust. GearSwap can be installed through Windower:
 * [Gearswap](https://docs.windower.net/addons/gearswap/) (vanilla or Selendrile)
+
+If you are not using GearSwap, you must set **Is GearSwap Enabled** to **OFF** under **Config -> GearSwap** in the menu.
 
 ## Post Install
 1. Double check that the `Windower/addons/trust` folder exists.
@@ -38,10 +39,6 @@ Trust also requires the following addons, which can be installed through [Window
 
 ## 日本のゲームクライアント
 日本語クライントで、gearswapを日本語で使用している場合は
-Config→LanguageのUse client language for actions をONにしSaveすることでtrustが正常に動作する可能性があります
-
-![image](https://github.com/user-attachments/assets/9048cb76-6ec7-4ca0-a37f-2078c69185a5)
-
 
 
 ## Next
