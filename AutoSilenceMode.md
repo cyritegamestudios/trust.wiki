@@ -1,5 +1,5 @@
 ## Overview
-Silence enemies that cast spells.
+Silence enemies that cast spells. **Note: this mode has been temporarily removed.**
 
 ## Values
 | Value                  | Description                                                                                                                                                                                                        |
