@@ -43,14 +43,19 @@ Remote commands are special types of commands that allow you to control another 
 ### Whitelist
 Before you are able to run remote commands on another player, they must first add you to their whitelist using the menu under **Config → Remote → Add**.
 
+![image](https://github.com/user-attachments/assets/ed57cf4c-a565-471e-b95e-ba4329dc48c0)
+
 ### Windower Commands 
 To send a remote command, send the player a tell with one of the following commands.
 
 | Command                            | Action                                                      |
 |------------------------------------|-------------------------------------------------------------|
 | Any [Trust command](#overview) | E.g. `trust start`, `trust stop`.                           |
-| pcmd add player_name              | Adds a player to the party, e.g. `pcmd add Jerry`.         |
-| pcmd remove player_name           | Removes a player from the party, e.g. `pcmd remove Jerry`. |
+| pcmd add, leader, kick, leave      | See [/pcmd](https://ffxiclopedia.fandom.com/wiki/Command/partycmd).         |
+| acmd add, leader, leave, kick, breakup           | See [/acmd](https://ffxiclopedia.fandom.com/wiki/Command/alliancecmd). |
+| attack, attackoff           | See [/attack](https://ffxiclopedia.fandom.com/wiki/Command/attack), [/attackoff](https://ffxiclopedia.fandom.com/wiki/Command/attackoff). |
+| jobability           | Uses a job ability, e.g. `jobability "Berserk" <me>`. |
+| magic | Uses a spell, e.g. `magic "Cure IV" <me>`. |
 | warp                              | Warps (requires Gearswap warp ring/cudgel shortcut).        |
 | refa, refa all                   | Dismisses a player's trusts.                                |
 
