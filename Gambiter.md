@@ -17,9 +17,9 @@ An Ability is a spell, job ability, pet command, or action that can be performed
 Conditions can check against the state of the game, for example the TP of an ally or the remaining HP of an enemy. Mix and match conditions to see what you can do! See [Conditions](https://github.com/cyritegamestudios/trust/wiki/Conditions) for more information.
 
 ## Example
-Use **Full Break** when the enemy is not afflicted with **Defense Down**:
+Cast **Aspir II** when the MP <= 40% and targeting a Locus Ghost Crab**:
  
-![image](https://github.com/user-attachments/assets/46e351d4-f8d3-4ab7-b1da-a464176ba103)
+![image](https://github.com/user-attachments/assets/2ff5ae41-c370-4f54-abf1-a1c790f7a668)
 
 
 ## Settings
