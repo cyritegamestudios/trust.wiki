@@ -13,9 +13,6 @@ There are 3 types of targets--**Self** (the player), **Ally** (party members) an
 ### Ability
 An Ability is a spell, job ability, pet command, or action that can be performed by/on the Ability Target. For **Ally**, since there are multiple potential targets, the ability will be performed on the first party member that meet's the Gambit's conditions.
 
-### Conditions Target
-Conditions will be checked against the Conditions Target. For instance, if the Gambit has the condition HP % >= 50% and the Conditions Target is set to **Ally**, a party member's HP will be checked against the condition. Conversely, if the Conditions Target is set to **Self** then the player's HP will be checked instead. All conditions must evaluate to true in order for an ability to be performed.
-
 ### Conditions
 Conditions can check against the state of the game, for example the TP of an ally or the remaining HP of an enemy. Mix and match conditions to see what you can do! See [Conditions](https://github.com/cyritegamestudios/trust/wiki/Conditions) for more information.
 
