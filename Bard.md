@@ -12,10 +12,12 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Re-sings songs that get dispelled using [Pianissimo](https://www.bg-wiki.com/ffxi/Pianissimo)
 
 ## Setup
-In order for a **Bard** Trust to work properly, you must have your GearSwap set up to correctly swap instruments when singing songs specified under **Settings → Songs**. In addition, ensure that your dummy songs are being sung in the **lowest song duration gear possible**. This ensures that dummy songs get overwritten first.
-
-In your GearSwap file, update your dummy song specified in **Settings → Songs** to equip your extra song instrument. For example, when singing the dummy song Scop's Operetta, you would add 
-`sets.midcast["Scop's Operetta"] = {range='Daurdabla',ammo=empty}` (or substitute Daurdabla for another instrument like [Terpander](https://www.bg-wiki.com/ffxi/Terpander) if you do not have Daurdabla).
+1. Update the maximum number of songs you can sing (*without* Clarion Call) using the menu under **Settings → Songs → Config**.
+2. Update your song duration (*with gear but without Troubadour*) using the menu under **Settings → Songs → Config**.
+3. Update your dummy song (if needed) using the menu under **Settings → Songs → Edit**. **You must choose a song you know.**
+4. Update your songs (if needed) using the menu under **Settings → Songs → Edit**. **You must choose songs you know.**
+5. Update your GearSwap to equip your "extra song" instrument or weapon **and** low duration gear when singing your dummy song.
+- e.g. `sets.midcast["Scop's Operetta"] = {range='Daurdabla',ammo=empty,head="Nyame Helm",body="Nyame Mail",hands="Nyame Gauntlets",legs="Nyame Flanchard",feet="Nyame Sollerets"}`. **If you do not sing your dummy song in low duration gear, singing will not work properly.** 
 
 ## Settings
 To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu) under **Settings → Songs**.
