@@ -12,11 +12,12 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Re-sings songs that get dispelled using [Pianissimo](https://www.bg-wiki.com/ffxi/Pianissimo)
 
 ## Setup
-1. Update the maximum number of songs you can sing (*without* Clarion Call) using the menu under **Settings → Songs → Config**.
-2. Update your song duration (*with gear but without Troubadour*) using the menu under **Settings → Songs → Config**.
-3. Update your dummy song (if needed) using the menu under **Settings → Songs → Edit**. **You must choose a song you know.**
-4. Update your songs (if needed) using the menu under **Settings → Songs → Edit**. **You must choose songs you know.**
-5. Update your GearSwap to equip your "extra song" instrument or weapon **and** low duration gear when singing your dummy song.
+1. Read through the [wiki](https://github.com/cyritegamestudios/trust/wiki/Singer).
+2. Update the maximum number of songs you can sing (*without* Clarion Call) using the menu under **Settings → Songs → Config**.
+3. Update your song duration (*with gear but without Troubadour*) using the menu under **Settings → Songs → Config**.
+4. Update your dummy song (if needed) using the menu under **Settings → Songs → Edit**. **You must choose a song you know.**
+5. Update your songs (if needed) using the menu under **Settings → Songs → Edit**. **You must choose songs you know.**
+6. Update your GearSwap to equip your "extra song" instrument or weapon **and** low duration gear when singing your dummy song.
 - e.g. `sets.midcast["Scop's Operetta"] = {range='Daurdabla',ammo=empty,head="Nyame Helm",body="Nyame Mail",hands="Nyame Gauntlets",legs="Nyame Flanchard",feet="Nyame Sollerets"}`. **If you do not sing your dummy song in low duration gear, singing will not work properly.** 
 
 ## Settings
