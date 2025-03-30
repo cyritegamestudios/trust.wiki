@@ -12,7 +12,7 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Re-sings songs that get dispelled using [Pianissimo](https://www.bg-wiki.com/ffxi/Pianissimo)
 
 ## Setup
-In order for a **Bard** Trust to work properly, you must have your GearSwap set up to correctly swap instruments when singing songs specified in the [job settings](https://github.com/cyritegamestudios/trust/wiki/Bard#settings) file. In addition, ensure that your dummy songs are being sung in the **lowest song duration gear possible**. This ensures that dummy songs get overwritten first.
+In order for a **Bard** Trust to work properly, you must have your GearSwap set up to correctly swap instruments when singing songs specified under **Settings → Songs**. In addition, ensure that your dummy songs are being sung in the **lowest song duration gear possible**. This ensures that dummy songs get overwritten first.
 
 In your GearSwap file, update your dummy song specified in **Settings → Songs** to equip your extra song instrument. For example, when singing the dummy song Scop's Operetta, you would add 
 `sets.midcast["Scop's Operetta"] = {range='Daurdabla',ammo=empty}` (or substitute Daurdabla for another instrument like [Terpander](https://www.bg-wiki.com/ffxi/Terpander) if you do not have Daurdabla).
