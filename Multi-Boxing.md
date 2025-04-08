@@ -30,8 +30,8 @@ Below are commonly used multi-boxing commands (see [Commands](https://github.com
 | `// trust follow clear` | Stop following the party member currently being followed. |
 | `// trust follow distance` | Follows at the specified distance in yalms, e.g. `// trust follow distance 1`. |
 | `// trust warp all` | Calls `/warp` on all party members (GearSwap required to handle warp). |
-| `// trust sendall trust stop` | Sets Trust to `Off` on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
-| `// trust sendall trust start` | Sets Trust to `On` on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
+| `// trust stopall` | Sets Trust to `Off` on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
+| `// trust startall` | Sets Trust to `On` on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
 | `// trust sendall trust toggle` | Toggles Trust on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
 | `// trust sendall windower_command` | Executes any [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands) on all IPC enabled players, e.g. `// trust sendall trust set AutoEngageMode Auto` (see [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)).  |
 
