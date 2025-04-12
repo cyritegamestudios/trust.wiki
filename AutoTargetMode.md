@@ -1,5 +1,5 @@
 ## Overview
-Automatically target mobs to fight after the party's current target is defeated.
+**Deprecated**. See [`AutoPullMode`](https://github.com/cyritegamestudios/trust/wiki/AutoPullMode) and [`PullActionMode`](https://github.com/cyritegamestudios/trust/wiki/PullActionMode).
 
 ## Values
 | Value                  | Description                                                                                                                                                                                                        |
