@@ -28,5 +28,4 @@ Roles define how Trusts behave inside and outside of battle. For example, a WHM 
 * [**Spammer**](https://github.com/cyritegamestudios/trust/wiki/Spammer)
 * [**StatusRemover**](https://github.com/cyritegamestudios/trust/wiki/StatusRemover)
 * [**Tank**](https://github.com/cyritegamestudios/trust/wiki/Tank)
-* [**Targeter**](https://github.com/cyritegamestudios/trust/wiki/Targeter)
 * [**Truster**](https://github.com/cyritegamestudios/trust/wiki/Truster)
