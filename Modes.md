@@ -48,6 +48,7 @@ Begin typing `// trust set` or `// trust cycle` and autocomplete will show you a
 - [FlankMode](https://github.com/cyritegamestudios/trust/wiki/FlankMode)
 - [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)
 - [MagicBurstTargetMode](https://github.com/cyritegamestudios/trust/wiki/MagicBurstTargetMode)
+- [PullActionMode](https://github.com/cyritegamestudios/trust/wiki/PullActionMode)
 - [SkillchainAssistantMode](https://github.com/cyritegamestudios/trust/wiki/SkillchainAssistantMode)
 - [SkillchainDelayMode](https://github.com/cyritegamestudios/trust/wiki/SkillchainDelayMode)
 - [SkillchainPropertyMode](https://github.com/cyritegamestudios/trust/wiki/SkillchainPropertyMode)
