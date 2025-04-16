@@ -12,10 +12,18 @@
 
 ### When loading **Trust**
 1. Run the following commands **only on your main**:
+  * **(required)** `// trust assist me` to make all nearby party members assist and follow you**
   * (optional) `// trust follow me` to make all nearby party members follow you
-  * (optional) `// trust assist me` to make all nearby party members assist and follow you
-  * (optional) `// trust sendall trust start` to enable **Trust** on all characters
-**If you do not run `// trust assist me` your alts will not attack, debuff or magic burst a mob.**
+  * (optional) `// trust startall` to enable **Trust** on all characters
+
+**without this command, your alts will not attack, debuff or magic burst.
+
+## Assisting
+A **Trust** must first have a target in order to perform actions like engaging, magic bursting or weapon skills. The target is determined in two ways:
+  1. If the **Trust** is not assisting anyone, the target is the actual monster that the **Trust** is targeting with the in-game cursor. 
+  2. If the **Trust** is assisting a party member (set with `// trust assist player_name` or by clicking the party member name in the party widget), the target is the monster that the party member is targeting with the in-game cursor. 
+
+**Most of the time you'll want all party members assisting one person using the `// trust assist me` command**.
 
 ## Commands
 Below are commonly used multi-boxing commands (see [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands) for all commands):
@@ -50,13 +58,6 @@ If you are a multi-boxer, you are likely already using several add-ons and custo
 | autoMB | See [Nuker](https://github.com/cyritegamestudios/trust/wiki/Nuker), [MagicBurster](https://github.com/cyritegamestudios/trust/wiki/MagicBurster). |
 | attackwithme | See [Attacker](https://github.com/cyritegamestudios/trust/wiki/Attacker). |
 | AutoPUP | See [Puppetmaster](https://github.com/cyritegamestudios/trust/wiki/Puppetmaster). |
-
-## Assisting
-A **Trust** must first have a target in order to perform actions like engaging, magic bursting or weapon skills. The target is determined in two ways:
-  1. If the **Trust** is not assisting anyone, the target is the actual monster that the **Trust** is targeting with the in-game cursor. 
-  2. If the **Trust** is assisting a party member (set with `// trust assist player_name` or by clicking the party member name in the party widget), the target is the monster that the party member is targeting with the in-game cursor. 
-
-**Most of the time you'll want all party members assisting one person using the `// trust assist me` command**.
 
 ## Tips
 Below are some common multi-box scenarios and how to accomplish them with **Trust**:
