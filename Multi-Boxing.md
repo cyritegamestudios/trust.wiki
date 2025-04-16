@@ -80,5 +80,5 @@ Use this when you want your party to attack what you are attacking or in areas l
 1. `// trust assist party_member_name true` (or `// trust sendall trust assist party_member_name true` to update for all **Trusts**).
 2. (optional) `// trust save` (to save changes to the current [profile](https://github.com/cyritegamestudios/trust/wiki/Profiles).
 
-## Resources
+## What's Next
 It's highly recommended you read up on configuring your Trust with [Profiles](https://github.com/cyritegamestudios/trust/wiki/Profiles), [Job Settings](https://github.com/cyritegamestudios/trust/wiki/Job-Settings) and [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes).
