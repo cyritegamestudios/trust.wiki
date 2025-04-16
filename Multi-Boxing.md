@@ -15,7 +15,7 @@
   * (optional) `// trust follow me` to make all nearby party members follow you
   * (optional) `// trust assist me` to make all nearby party members assist and follow you
   * (optional) `// trust sendall trust start` to enable **Trust** on all characters
-  
+**If you do not run `// trust assist me` your alts will not attack, debuff or magic burst a mob.**
 
 ## Commands
 Below are commonly used multi-boxing commands (see [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands) for all commands):
