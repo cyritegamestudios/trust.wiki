@@ -4,7 +4,7 @@
 ## Getting Started
 ⭐ **Please read this entire wiki page before you use Trust!**
 ### One-time Setup
-1. Follow the instructions in [Getting Started](https://github.com/cyritegamestudios/trust/wiki/Getting-Started) to download and install the latest [version](https://github.com/cyritegamestudios/trust/releases) of [**Trust**](https://github.com/cyritegamestudios/trust).
+1. Follow the instructions in [Getting Started](https://github.com/cyritegamestudios/trust/wiki/Getting-Started) to download and install the latest [version](https://github.com/cyritegamestudios/trust/releases) of [Trust](https://github.com/cyritegamestudios/trust).
 2. Run the following commands on **all of your characters**:
   * `// lua r trust` to load **Trust**
   * `// trust set IpcMode All` (enables [IPC](https://github.com/cyritegamestudios/trust/wiki/IpcMode))
