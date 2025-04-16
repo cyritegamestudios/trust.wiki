@@ -2,6 +2,7 @@
 **Trust** supports automation for all [22 jobs](https://github.com/cyritegamestudios/trust/wiki/Trusts), allowing you to easily multi-box 6 (or even more) characters with a single add-on. Get help or request a feature in the [Cyrite Game Studios Discord](https://discord.gg/CfPxDy759J).
 
 ## Getting Started
+⭐ **Please read this entire wiki page before you use Trust!**
 ### One-time Setup
 1. Follow the instructions in [Getting Started](https://github.com/cyritegamestudios/trust/wiki/Getting-Started) to download and install the latest [version](https://github.com/cyritegamestudios/trust/releases) of [**Trust**](https://github.com/cyritegamestudios/trust).
 2. Run the following commands on **all of your characters**:
