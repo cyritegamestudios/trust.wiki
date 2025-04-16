@@ -28,7 +28,7 @@ A **Trust** must first have a target in order to perform actions like engaging, 
 ![image](https://github.com/user-attachments/assets/bbbb2881-b6e8-4ddf-b442-107117f863d7)
 
 ## Commands
-Below are commonly used multi-boxing commands (see [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands) for all commands):
+Below are commonly used multi-boxing commands. See [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands) for all commands or by opening the **Commands** [menu](https://github.com/cyritegamestudios/trust/wiki/Menu) (Control + Numpad+).:
 
 | Command                           | Action                                                             |
 |-----------------------------------|--------------------------------------------------------------------|
