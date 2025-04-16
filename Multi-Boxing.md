@@ -21,9 +21,11 @@
 ## Assisting
 A **Trust** must first have a target in order to perform actions like engaging, magic bursting or weapon skills. The target is determined in two ways:
   1. If the **Trust** is not assisting anyone, the target is the actual monster that the **Trust** is targeting with the in-game cursor. 
-  2. If the **Trust** is assisting a party member (set with `// trust assist player_name` or by clicking the party member name in the party widget), the target is the monster that the party member is targeting with the in-game cursor. 
+  2. If the **Trust** is assisting a party member (set with `// trust assist player_name`, `// trust assist me` on your main, or by clicking the party member name in the party widget), the target is the monster that the party member is targeting with the in-game cursor. 
 
-**Most of the time you'll want all party members assisting one person using the `// trust assist me` command**.
+**If you do not see the target widget, your Trust will not perform any actions on it!**
+
+![image](https://github.com/user-attachments/assets/bbbb2881-b6e8-4ddf-b442-107117f863d7)
 
 ## Commands
 Below are commonly used multi-boxing commands (see [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands) for all commands):
