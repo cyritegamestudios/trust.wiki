@@ -28,7 +28,7 @@ A **Trust** must first have a target in order to perform actions like engaging, 
 ![image](https://github.com/user-attachments/assets/bbbb2881-b6e8-4ddf-b442-107117f863d7)
 
 ## Commands
-Below are commonly used multi-boxing commands. See [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands) for all commands or by opening the [Commands menu](https://github.com/cyritegamestudios/trust/wiki/Commands#menu) (Control + Numpad+).:
+Below are commonly used multi-boxing commands. See [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands) for all commands or by opening the [Commands menu](https://github.com/cyritegamestudios/trust/wiki/Commands#menu) (Control + Numpad+):
 
 | Command                           | Action                                                             |
 |-----------------------------------|--------------------------------------------------------------------|
@@ -44,10 +44,6 @@ Below are commonly used multi-boxing commands. See [Commands](https://github.com
 | `// trust startall` | Sets Trust to `On` on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
 | `// trust sendall trust toggle` | Toggles Trust on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
 | `// trust sendall windower_command` | Executes any [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands) on all IPC enabled players, e.g. `// trust sendall trust set AutoEngageMode Auto` (see [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)).  |
-
-![image](https://github.com/user-attachments/assets/1b7e9be3-f21c-46da-8d96-cf40def15fe6)
-
-![image](https://github.com/user-attachments/assets/8d891802-8821-4f03-b035-97b7afbf0eeb)
 
 ## Migrating to Trust
 If you are a multi-boxer, you are likely already using several add-ons and custom scripts for things like healing, following, singing, rolling, etc. **Trust** consolidates all of this functionality into a single addon-on, allowing you to use fewer add-ons. Below are the add-ons that you **no longer need to use**:
