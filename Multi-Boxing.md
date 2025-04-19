@@ -13,7 +13,7 @@
   * (optional) `// trust follow me` to make all nearby party members follow you
   * (optional) `// trust startall` to enable **Trust** on all characters
 
-**without this command, your alts will not attack, debuff or magic burst.
+**without this command, your alts will not perform any actions on the enemy.
 
 ## Assisting
 A **Trust** must first have a target in order to perform actions like engaging, magic bursting or weapon skills. The target is determined in two ways:
