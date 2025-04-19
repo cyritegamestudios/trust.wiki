@@ -6,7 +6,6 @@
 1. Follow the instructions in [Getting Started](https://github.com/cyritegamestudios/trust/wiki/Getting-Started) to download and install the latest [version](https://github.com/cyritegamestudios/trust/releases) of [Trust](https://github.com/cyritegamestudios/trust).
 2. Run the following commands on **all of your characters**:
   * `// lua r trust` to load **Trust**
-  * `// trust save` (saves changes to your current [profile](https://github.com/cyritegamestudios/trust/wiki/Profiles))
 
 ### When loading **Trust**
 1. Run the following commands **only on your main**:
