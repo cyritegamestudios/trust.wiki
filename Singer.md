@@ -28,7 +28,7 @@ A **Singer** can sing additional songs after the main songs have been sung using
 ## Settings
 Songs can be edited using the UI under **Settings → Songs**.
  
-![image](https://github.com/user-attachments/assets/fbc5b917-2787-49c0-8887-dc73a4d71624)
+![image](https://github.com/user-attachments/assets/d13bc8d8-a5d3-4318-a31a-f585feb892b3)
 
 ### Party buffs
 A list of songs to sing after the songs listed in `Songs` have been sung. Should always include [Pianissimo](https://www.bg-wiki.com/ffxi/Pianissimo). A new song can be created with the syntax `Spell.new(song_name, L{'Pianissimo'}, job_names)`.
