@@ -4,7 +4,6 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Uses [Carnage Elegy](https://www.bg-wiki.com/ffxi/Carnage_Elegy)
 * Sings [Honor March](https://www.bg-wiki.com/ffxi/Honor_March), [Valor Minuet III](https://www.bg-wiki.com/ffxi/Valor_Minuet_III), [Valor Minuet IV](https://www.bg-wiki.com/ffxi/Valor_Minuet_IV), [Valor Minuet V](https://www.bg-wiki.com/ffxi/Valor_Minuet_V) and [Blade Madrigal](https://www.bg-wiki.com/ffxi/Blade_Madrigal)
 * Sings dummy songs
-* Uses [Pianissimo](https://www.bg-wiki.com/ffxi/Pianissimo) to sing [Mage's Ballad III](https://www.bg-wiki.com/ffxi/Mage%27s_Ballad_III) on **Black Mage**, **Geomancer**, **Scholar** and **White Mage**
 * Uses [Marcato](https://www.bg-wiki.com/ffxi/Marcato) before [Honor March](https://www.bg-wiki.com/ffxi/Honor_March)
 * Uses [Nightingale](https://www.bg-wiki.com/ffxi/Nightingale) and [Troubadour](https://www.bg-wiki.com/ffxi/Troubadour) (Nitro) before singing songs
 * Uses [Clarion Call](https://www.bg-wiki.com/ffxi/Clarion_Call) before Nitro when [`AutoClarionCallMode`](https://github.com/cyritegamestudios/trust/wiki/AutoClarionCallMode) is set to `Auto`
