@@ -8,7 +8,7 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Uses [Nightingale](https://www.bg-wiki.com/ffxi/Nightingale) and [Troubadour](https://www.bg-wiki.com/ffxi/Troubadour) (Nitro) before singing songs
 * Uses [Clarion Call](https://www.bg-wiki.com/ffxi/Clarion_Call) before Nitro when [`AutoClarionCallMode`](https://github.com/cyritegamestudios/trust/wiki/AutoClarionCallMode) is set to `Auto`
 * Uses [Horde Lullaby](https://www.bg-wiki.com/ffxi/Horde_Lullaby) or [Horde Lullaby II](https://www.bg-wiki.com/ffxi/Horde_Lullaby_II) to put enemies to sleep when [`AutoSleepMode`](https://github.com/cyritegamestudios/trust/wiki/AutoSleepMode) is set to `Auto`
-* Re-sings songs that get dispelled using [Pianissimo](https://www.bg-wiki.com/ffxi/Pianissimo)
+* Re-sings songs that get dispelled using [Pianissimo](https://www.bg-wiki.com/ffxi/Pianissimo) is **Resing Missing Songs** is on
 
 ## Setup
 1. Read through the [wiki](https://github.com/cyritegamestudios/trust/wiki/Singer) and [this forum post](https://www.ffxiah.com/forum/topic/56762/confused-on-setting-up-songs/) about Bard.
