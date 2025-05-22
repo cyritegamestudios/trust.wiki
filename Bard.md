@@ -12,8 +12,6 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 
 ## Setup
 1. Read through the [wiki](https://github.com/cyritegamestudios/trust/wiki/Singer) and [this forum post](https://www.ffxiah.com/forum/topic/56762/confused-on-setting-up-songs/) about Bard.
-2. Update the maximum number of songs you can sing (*without* Clarion Call) using the menu under **Settings → Songs → Config**.
-3. Update your song duration (*with gear but without Troubadour*) using the menu under **Settings → Songs → Config**.
 4. Update your dummy song (if needed) using the menu under **Settings → Songs → Edit**. **You must choose a song you know.**
 5. Update your songs (if needed) using the menu under **Settings → Songs → Edit**. **You must choose songs you know.**
 6. Update your GearSwap to equip your "extra song" instrument or weapon **and** low duration gear when singing your dummy song.
