@@ -30,7 +30,7 @@ You will need the latest version of [Trust](https://github.com/cyritegamestudios
 While not required, it is strongly recommended that you use GearSwap to maximize the performance of Trust. GearSwap can be installed through Windower:
 * [Gearswap](https://docs.windower.net/addons/gearswap/) (vanilla or Selendrile)
 
-If you are not using GearSwap, you must set **Is GearSwap Enabled** to **OFF** under **Config -> GearSwap** in the menu.
+If you are not using GearSwap, you must set **Is GearSwap Enabled** to **OFF** under **Config → GearSwap** in the menu.
 
 ## Post Install
 1. Double check that the `Windower/addons/trust` folder exists.
