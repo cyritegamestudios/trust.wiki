@@ -25,6 +25,12 @@ Cast **Aspir II** when the MP <= 40% and targeting a Locus Ghost Crab**:
 ## Settings
 Gambits can be created or edited in the menu under **Settings → Gambits → Custom**. Default job-specific Gambits can be toggled On and Off in the menu under **Settings → Gambits → Job Name** but cannot be removed because they provide core functionality to the Trust.
 
+### Gambit Library
+The Gambit Library is stocked with an assortment of pre-configured Gambits and can be accessed under **Settings → Gambits → Custom → Add → Browse**.
+
+![image](https://github.com/user-attachments/assets/b4f74446-0b3a-472d-beb9-25353e712ddd)
+![image](https://github.com/user-attachments/assets/29452d55-95d6-47b6-892a-625e0b820a4e)
+
 ## Jobs
 * [BLM](https://github.com/cyritegamestudios/trust/wiki/Black-Mage)
 * [BLU](https://github.com/cyritegamestudios/trust/wiki/Blue-Mage)
