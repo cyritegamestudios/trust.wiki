@@ -25,7 +25,7 @@ A **Trust** must first have a target in order to perform actions like engaging, 
 ![image](https://github.com/user-attachments/assets/bbbb2881-b6e8-4ddf-b442-107117f863d7)
 
 ## Settings
-To customize your Trust, open the [menu](https://github.com/cyritegamestudios/trust/wiki/Commands#menu) by pressing **Control + Numpad+**.
+To customize your Trust, open the [menu](https://github.com/cyritegamestudios/trust/wiki/Commands#menu) by pressing **Control + Numpad+** or using the `// trust menu` command.
 
 ![image](https://github.com/user-attachments/assets/98b877ac-65bf-46cb-9426-d84f25f7c8f6)
 
