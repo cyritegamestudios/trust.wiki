@@ -24,14 +24,6 @@ Songs can be edited using the UI under **Settings → Songs**.
  
 ![image](https://github.com/user-attachments/assets/d13bc8d8-a5d3-4318-a31a-f585feb892b3)
 
-### Party buffs
-A list of songs to sing after the songs listed in `Songs` have been sung. Should always include [Pianissimo](https://www.bg-wiki.com/ffxi/Pianissimo). A new song can be created with the syntax `Spell.new(song_name, L{'Pianissimo'}, job_names)`.
-
-| Parameter                                       | Values | Description | Example                                              
-|-------------------------------------------------|--------|-------------------------------------------------------|--------|
-| song_name    | Any song name in `res/spells.lua` | Name of the song | `Valor Minuet IV` or `Blade Madrigal` |
-| job_names | `job_util.all_jobs()`, `job_util.melee_jobs()`, `L{JobShort1, JobShort2,..., JobShortN}` | The song will **only** be sung on these jobs | `L{'COR', 'RNG'}` or `job_util.all_jobs()` |                          
-
 ### Other
  
 General song settings can be configured using the UI under **Settings → Songs → Config**.
