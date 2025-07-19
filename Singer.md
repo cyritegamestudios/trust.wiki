@@ -13,12 +13,6 @@ When `AutoSongMode` is set to `Auto`, a **Singer** will automatically apply the 
 ### Dummy Songs
 A **Singer** will apply the list of dummy songs specified in the UI under **Settings → Songs** from top to bottom until it reaches the maximum number of songs. Dummy songs **cannot** share the same buff id as any of the real songs (e.g. if one of your real songs is **Valor Minuet IV** you cannot use **Valor Minuet II** as a dummy song).
 
-### Number of songs
-The number of songs a **Singer** can sing will vary depending upon their gear and which job abilities are active. With both [Daurdabla](https://www.bg-wiki.com/ffxi/Daurdabla_(Level_99_II)) and [Clarion Call](https://www.bg-wiki.com/ffxi/Clarion_Call) active, it can sing a maximum number of 5 songs. If you do not have access to both of these, you should override the value of `NumSongs` in the UI under **Settings → Songs → Config**. Note that this number is exclusive of Clarion Call, meaning the maximum value is currently 4.
-
-### Song duration
-A **Singer** keeps track of the remaining duration of songs. However, because the server does not provide this information to the client directly, it must infer it using a configured base song duration and whether [Troubadour](https://www.bg-wiki.com/ffxi/Troubadour) was active when a song was sung. The default song duration is `240`. If your song duration is more or less, you should override the value of `SongDuration` in the UI under **Settings → Songs → Config**.
-
 ### Keeping track of songs
 A **Singer** keeps track of which songs have been sung using the chat logs (e.g. `"Jerry casts Valor Minuet IV. Jerry gains the effect of Minuet"` will record Jerry as having **Valor Minuet IV** active instead of just **Minuet**). However, because the server does not distinguish between different tiers of a song (e.g. **Valor Minuet III** and **Valor Minuet IV** both share the same generic buff id for **Minuet**), it is impossible to know with 100% certainty which songs are active. This is especially problematic when songs are frequently being dispelled. Nonetheless, a **Singer** will do its best to intelligently determine which songs are missing on **each** party member and re-apply them with [Pianissimo](https://www.bg-wiki.com/ffxi/Pianissimo). Note that if you zone or re-load the Trust add-on, this information will be lost. Chat filters and [BattleMod](https://docs.windower.net/addons/battlemod/) may impede a **Singer's** ability to keep track of songs.
 
