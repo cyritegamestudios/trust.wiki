@@ -10,12 +10,6 @@ A **Roller** will buff the party with one or more [Phantom Rolls](https://www.bg
 ### Automatic rolls
 When `AutoRollMode` is set to `Auto`, the **Roller** will automatically apply the rolls specified in the Trust menu under **Settings → Rolls**. If a different roll is applied manually, the **Roller** will automatically override it when the cooldown for Phantom Roll is up. This mode will optimize for lucky and 11s.
 
-### Safe rolls
-When `AutoRollMode` is set to `Safe`, the **Roller** will automatically apply the rolls specified in the Trust menu under **Settings → Rolls**. If a different roll is applied manually, the **Roller** will automatically override it when the cooldown for Phantom Roll is up. This mode will optimize for not busting.
-
-### Manual rolls
-When `AutoRollMode` is set to `Manual`, the **Roller** will ignore the job settings and instead only [Double-Up](https://www.bg-wiki.com/ffxi/Double-Up) on any roll initiated manually. Use this when you want to change rolls frequently but don't want to manually Double-Up.
-
 ### Double-Up
 A **Roller** will Double-Up if any of the following conditions is satisfied:
 * [Snake Eye](https://www.bg-wiki.com/ffxi/Snake_Eye) is active
