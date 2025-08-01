@@ -12,7 +12,7 @@ A **Status Remover** will automatically remove any [debuffs](https://www.bg-wiki
 Status effects applied by an aura cannot be removed. A **Status Remover** will attempt to determine whether the party's target has an auras and avoid using status removal spells for that particular status effect. It does this by calculating the probability that an aura exists--every time a status removal fails, it increases the probability by 25%. Once it reaches 75%, it adds that status effect to a blacklist for the remainder of the fight. This can be used in Sheol Gaol fights like Bumba to prevent your healer from spamming Erase.
 
 ## Settings
-Songs can be edited using the UI under **Settings → Ailments**.
+Status removals can be edited using the UI under **Settings → Ailments**.
 
 ## Explore the code
 * https://github.com/cyritegamestudios/trust/blob/main/addons/libs/cylibs/trust/roles/status_remover.lua
