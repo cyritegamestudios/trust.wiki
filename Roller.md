@@ -36,21 +36,7 @@ If a **Roller** is on a [Winning Streak](https://www.bg-wiki.com/ffxi/Winning_St
 Currently, [Random Deal](https://www.bg-wiki.com/ffxi/Random_Deal) will not be used automatically to grant more control over when it is used.
 
 ## Settings
-Example settings in [`addons/Trust/data/COR.lua`](https://github.com/cyritegamestudios/trust/blob/main/addons/Trust/data/COR.lua):
-
-```
-Roll1=Roll.new("Chaos Roll", true),
-Roll2=Roll.new("Samurai Roll", false)
-```
-
-### Rolls
-The two rolls that should be applied. A new roll can be created with the syntax `Roll.new(roll_name, use_crooked_cards)`.
-
-
-| Parameter                                       | Values | Description | Example                                              
-|-------------------------------------------------|--------|-------------------------------------------------------|--------|
-| roll_name    | The name of any [Phantom Roll](https://www.bg-wiki.com/ffxi/Category:Phantom_Roll) | Name of the Phantom Roll | `Samurai Roll` or `Corsair's Roll` |
-| use_crooked_cards | `true` or `false` | Whether Crooked Cards should be used with this roll | `Roll.new("Chaos Roll", true)` |
+Rolls can be edited using the UI under **Settings → Rolls**.
 
 ## Jobs
 * ~~BLM~~
