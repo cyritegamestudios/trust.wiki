@@ -9,7 +9,7 @@ You will need the latest version of [Trust](https://github.com/cyritegamestudios
 2. If a Windows security popup appears, click "More Info" and "Run Anyway".
 3. **Unload Trust from all characters (`// lua unload trust` on each character).**
 4. Follow the instructions in the installer.
-5. To update, launch the installer again. **If Trust doesn't update, Run as Administrator.**
+5. To update, launch the installer again. **If Trust doesn't update, right click and Run as Administrator and try again.**
 
 ![image](https://github.com/user-attachments/assets/06b59159-b92e-483e-8f3e-7d9b5c32026d)
 
