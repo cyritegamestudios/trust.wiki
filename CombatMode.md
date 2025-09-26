@@ -7,17 +7,17 @@ See [`CombatMode`](https://github.com/cyritegamestudios/trust/wiki/AutoCombatMod
 ## How it works
 A **CombatMode** role specifies how the Trust positions itself relative to the party's target in battle.
 
-### Melee
-When `CombatMode` is set to `Melee`, the Trust will stay within melee distance of the target. Use `CombatMode` in conjunction with the [**Attacker**](https://github.com/cyritegamestudios/trust/wiki/Attacker) role for front line jobs like WAR, DRK or SAM.
+### Auto
+When `CombatMode` is set to `Auto`, the Trust will maintain the distance specified under **Settings → Combat → Config** from its current target. Use `CombatMode` in conjunction with the [**Attacker**](https://github.com/cyritegamestudios/trust/wiki/Attacker) role.
 
-### Ranged
-When `CombatMode` is set to `Ranged`, the Trust will maintain a larger distance from the target. Use in conjunction with the [**Shooter**](https://github.com/cyritegamestudios/trust/wiki/Shooter) and [**Attacker**](https://github.com/cyritegamestudios/trust/wiki/Attacker) roles for ranged combat, or use it by itself for jobs like WHM or SCH that don't need to engage. 
+### Mirror
+When `CombatMode` is set to `Mirror`, the Trust will mirror the position of the party member it's assisting. In order for this to work, the party member must be engaged to the mob, otherwise [`AutoFollowMode`](https://github.com/cyritegamestudios/trust/wiki/AutoFollowMode) will be used instead.
 
 ### Facing the mob
 If `AutoFaceMobMode` is set to `Auto`, the Trust will automatically face the party's target while in battle. Use this when `CombatMode` is set to `Melee` or `Ranged`.
 
 ## Settings
-N/A
+Use the menu under **Settings → Combat**.
 
 ## Jobs
 * BLM
