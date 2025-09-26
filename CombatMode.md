@@ -8,7 +8,7 @@ See [`CombatMode`](https://github.com/cyritegamestudios/trust/wiki/AutoCombatMod
 A **CombatMode** role specifies how the Trust positions itself relative to the party's target in battle.
 
 ### Auto
-When `CombatMode` is set to `Auto`, the Trust will maintain the distance specified under **Settings → Combat → Config** from its current target. Use `CombatMode` in conjunction with the [**Attacker**](https://github.com/cyritegamestudios/trust/wiki/Attacker) role.
+When `CombatMode` is set to `Auto`, the Trust will maintain the distance specified under **Settings → Combat → Config** from its current target. Note that when running towards the mob, the distance will automatically be adjusted for the mob's model size (e.g. even if you set a melee distance of 3 yalms, the actual distance may be 3.5 yalms). Use `CombatMode` in conjunction with the [**Attacker**](https://github.com/cyritegamestudios/trust/wiki/Attacker) role.
 
 ### Mirror
 When `CombatMode` is set to `Mirror`, the Trust will mirror the position of the party member it's assisting. In order for this to work, the party member must be engaged to the mob, otherwise [`AutoFollowMode`](https://github.com/cyritegamestudios/trust/wiki/AutoFollowMode) will be used instead.
