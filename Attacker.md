@@ -5,10 +5,12 @@ The **Attacker** role is responsible for determining how a Trust engages in batt
 See [`AutoEngageMode`](https://github.com/cyritegamestudios/trust/wiki/AutoEngageMode)
 
 ## How it works
-An **Attacker** is able to engage a target during battle. When `AutoEngageMode` is set to `Always`, the **Attacker** will engage the party's target, **only if the target is claimed by the party**. If an **Attacker** is engaged and the party changes its target, it will automatically switch targets. Use this primarily for melee jobs. When `AutoEngageMode` is set to `Assist`, it will lock onto the target but not draw its weapons. If an **Attacker** is not also the **Puller**, it's recommended to assist the puller using `// trust assist PullerName`, e.g. `// trust assist Avesta`.
+An **Attacker** is able to engage a target during battle. When `AutoEngageMode` is set to `Always`, the **Attacker** will engage the party's target if the target is <= a specified number of yalms. You can edit the **Engage Distance** under **Settings → Combat** (by default, 30 yalms). This can be useful if you do not want to engage until the mob pulled by the party gets back to camp (in this case, set **Engage Distance** to 10 yalms).
 
 ## Settings
-N/A
+Use the menu under **Settings → Combat**.
+
+<img width="394" height="62" alt="image" src="https://github.com/user-attachments/assets/82ffa62e-bf63-415d-b605-c623f0e94609" />
 
 ## Jobs
 * [BLM](https://github.com/cyritegamestudios/trust/wiki/Black-Mage)
