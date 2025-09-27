@@ -19,6 +19,8 @@ If `AutoFaceMobMode` is set to `Auto`, the Trust will automatically face the par
 ## Settings
 Use the menu under **Settings → Combat**.
 
+<img width="536" height="315" alt="image" src="https://github.com/user-attachments/assets/287e575a-87fe-4f04-b015-b8ca4b6dad22" />
+
 ## Jobs
 * BLM
 * BLU
