@@ -70,12 +70,13 @@ Below are some common multi-box scenarios and how to accomplish them with **Trus
 ### Battle
 Use this when you want your party to attack what you are attacking or in areas like Dynamis, Omen or Sheol C where you want to avoid running into a pack of mobs inadvertently.
   * Assist a party member.
-  * Engage/disengage when they do.
+  * Engage the party’s target.
   * Switch targets when they do.
   * Stand where they are standing in battle.
 
 1. `// trust assist party_member_name true` (or `// trust sendall trust assist party_member_name true` to update for all **Trusts**).
-2. (optional) `// trust save` (to save changes to the current [profile](https://github.com/cyritegamestudios/trust/wiki/Profiles).
+2. `// trust attack engage` (or `// trust sendall trust attack engage` to update for all **Trusts**).
+3. (optional) `// trust save` (to save changes to the current [profile](https://github.com/cyritegamestudios/trust/wiki/Profiles).
 
 ## What's Next
 It's highly recommended you read up on configuring your Trust with [Profiles](https://github.com/cyritegamestudios/trust/wiki/Profiles), [Job Settings](https://github.com/cyritegamestudios/trust/wiki/Job-Settings) and [Modes](https://github.com/cyritegamestudios/trust/wiki/Modes).
