@@ -36,17 +36,17 @@ Below are commonly used multi-boxing commands. See [Commands](https://github.com
 | Command                           | Action                                                             |
 |-----------------------------------|--------------------------------------------------------------------|
 | `// trust assist party_member_name` | Assists the specified party member, e.g. `// trust assist Nibbler`. |
-| `// trust assist me` | Makes all other players assist this player ([IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode) must be set to `All` or `Receive` on the receiver). |
-| `// trust follow me` | Makes all other players follow this player ([IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode) must be set to `All` or `Receive` on the receiver). |
+| `// trust assist me` | Makes all other players assist this player. |
+| `// trust follow me` | Makes all other players follow this player. |
 | `// trust follow stopall` | Stops following on all other players. |
 | `// trust follow party_member_name` | Follows the specified party member, e.g. `// trust follow Nibbler`. |
 | `// trust follow clear` | Stop following the party member currently being followed. |
 | `// trust follow distance` | Follows at the specified distance in yalms, e.g. `// trust follow distance 1`. |
 | `// trust warp all` | Calls `/warp` on all party members (GearSwap required to handle warp). |
-| `// trust stopall` | Sets Trust to `Off` on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
-| `// trust startall` | Sets Trust to `On` on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
-| `// trust sendall trust toggle` | Toggles Trust on all other **Trusts** with `IpcMode` set to `All` or `Receive`.  |
-| `// trust sendall windower_command` | Executes any [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands) on all IPC enabled players, e.g. `// trust sendall trust set AutoEngageMode Auto` (see [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)).  |
+| `// trust stopall` | Sets Trust to `Off` on all other **Trusts**.  |
+| `// trust startall` | Sets Trust to `On` on all other **Trusts**.  |
+| `// trust sendall trust toggle` | Toggles Trust on all other **Trusts**.  |
+| `// trust sendall windower_command` | Executes any [Commands](https://github.com/cyritegamestudios/trust/wiki/Commands) on all IPC enabled players, e.g. `// trust sendall trust set AutoEngageMode Auto`.  |
 
 ## Migrating to Trust
 If you are a multi-boxer, you are likely already using several add-ons and custom scripts for things like healing, following, singing, rolling, etc. **Trust** consolidates all of this functionality into a single addon-on, allowing you to use fewer add-ons. Below are the add-ons that you **no longer need to use**:
