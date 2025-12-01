@@ -14,7 +14,7 @@ When `CombatMode` is set to `Auto`, the Trust will maintain the distance specifi
 When `CombatMode` is set to `Mirror`, the Trust will maintain the distance specified under **Settings → Combat → Config** from the assist target. In order for this to work, the party member must be engaged to the mob, otherwise [`AutoFollowMode`](https://github.com/cyritegamestudios/trust/wiki/AutoFollowMode) will be used instead.
 
 ### Facing the mob
-If `AutoFaceMobMode` is set to `Auto`, the Trust will automatically face the party's target while in battle. Use this when `CombatMode` is set to `Melee` or `Ranged`.
+If `AutoFaceMobMode` is set to `Auto`, the Trust will automatically face the party's target while in battle.
 
 ## Settings
 Use the menu under **Settings → Combat**.
