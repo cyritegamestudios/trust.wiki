@@ -3,6 +3,8 @@ Automatically flank the party's target in battle.
 
 Currently this only work when `CombatMode` is set to `Melee`
 
+**NOTE: this is currently disabled and will be re-enabled in a future update.**
+
 ## Values
 | Value                  | Description                                                                                                                                                                                                        |
 |------------------------|-------------------------|
