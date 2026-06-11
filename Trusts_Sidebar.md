@@ -44,6 +44,7 @@
   - [AutoTankMode](https://github.com/cyritegamestudios/trust/wiki/AutoTankMode)
   - [AutoTargetMode](https://github.com/cyritegamestudios/trust/wiki/AutoTargetMode)
   - [AutoTrustsMode](https://github.com/cyritegamestudios/trust/wiki/AutoTrustsMode)
+  - [AutoZoneMode](https://github.com/cyritegamestudios/trust/wiki/AutoZoneMode)
   - [CombatMode](https://github.com/cyritegamestudios/trust/wiki/CombatMode)
   - [FlankMode](https://github.com/cyritegamestudios/trust/wiki/FlankMode)
   - [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)
