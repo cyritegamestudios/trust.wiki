@@ -44,6 +44,7 @@ Begin typing `// trust set` or `// trust cycle` and autocomplete will show you a
 - [AutoTankMode](https://github.com/cyritegamestudios/trust/wiki/AutoTankMode)
 - [AutoTargetMode](https://github.com/cyritegamestudios/trust/wiki/AutoTargetMode)
 - [AutoTrustsMode](https://github.com/cyritegamestudios/trust/wiki/AutoTrustsMode)
+- [AutoZoneMode](https://github.com/cyritegamestudios/trust/wiki/AutoZoneMode)
 - [CombatMode](https://github.com/cyritegamestudios/trust/wiki/AutoCombatMode)
 - [FlankMode](https://github.com/cyritegamestudios/trust/wiki/FlankMode)
 - [IpcMode](https://github.com/cyritegamestudios/trust/wiki/IpcMode)
