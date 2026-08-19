@@ -27,7 +27,7 @@ Songs can be edited using the UI under **Settings → Songs**.
 ### Other
  
 General song settings can be configured using the UI under **Settings → Songs → Config**.
-![image](https://github.com/user-attachments/assets/9e0def21-08e0-413c-8cbc-682bf43c873b)
+<img width="873" height="368" alt="Screenshot 2026-08-19 at 5 19 05 PM" src="https://github.com/user-attachments/assets/9d63fea4-e82f-47df-9b05-50ab0d138946" />
    
 
 ## Jobs
