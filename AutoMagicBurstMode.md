@@ -13,7 +13,8 @@ Magic burst after skillchains using offensive magic.
 | `Ice`     | Only magic burst with ice spells  | 
 | `Wind`     | Only magic burst with wind spells  | 
 | `Light`     | Only magic burst with light spells  | 
-| `Dark`     | Only magic burst with dark spells  |   
+| `Dark`     | Only magic burst with dark spells  |
+| `Mirror`     | Magic burst when the party member being assisted magic bursts |
 
 ## Roles
 [MagicBurster](https://github.com/cyritegamestudios/trust/wiki/MagicBurster)

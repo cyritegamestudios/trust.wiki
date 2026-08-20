@@ -8,7 +8,7 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 * Uses [Nightingale](https://www.bg-wiki.com/ffxi/Nightingale) and [Troubadour](https://www.bg-wiki.com/ffxi/Troubadour) (Nitro) before singing songs
 * Uses [Clarion Call](https://www.bg-wiki.com/ffxi/Clarion_Call) before Nitro when [`AutoClarionCallMode`](https://github.com/cyritegamestudios/trust/wiki/AutoClarionCallMode) is set to `Auto`
 * Uses [Horde Lullaby](https://www.bg-wiki.com/ffxi/Horde_Lullaby) or [Horde Lullaby II](https://www.bg-wiki.com/ffxi/Horde_Lullaby_II) to put enemies to sleep when [`AutoSleepMode`](https://github.com/cyritegamestudios/trust/wiki/AutoSleepMode) is set to `Auto`
-* Re-sings songs that get dispelled using [Pianissimo](https://www.bg-wiki.com/ffxi/Pianissimo) is **Resing Missing Songs** is on
+* Re-sings songs that get dispelled using [Pianissimo](https://www.bg-wiki.com/ffxi/Pianissimo) if **Resing Missing Songs** is on
 
 ## Setup
 1. Read through the [wiki](https://github.com/cyritegamestudios/trust/wiki/Singer) and [this forum post](https://www.ffxiah.com/forum/topic/56762/confused-on-setting-up-songs/) about Bard.
@@ -21,22 +21,75 @@ In addition to [common Trust behavior](https://github.com/cyritegamestudios/trus
 To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu) under **Settings → Songs**.
 
 
+### Default Modes
+
+The following active modes are loaded by default. Retired keys that may remain in generated settings files are not listed.
+
+| Mode | Default |
+|---|---|
+| [`MagicBurstTargetMode`](https://github.com/cyritegamestudios/trust/wiki/MagicBurstTargetMode) | `Single` |
+| [`AutoFoodMode`](https://github.com/cyritegamestudios/trust/wiki/AutoFoodMode) | `Auto` |
+| [`AutoAftermathMode`](https://github.com/cyritegamestudios/trust/wiki/AutoAftermathMode) | `Off` |
+| [`MainTrustSettingsMode`](https://github.com/cyritegamestudios/trust/wiki/MainTrustSettingsMode) | `Default` |
+| [`AutoFollowMode`](https://github.com/cyritegamestudios/trust/wiki/AutoFollowMode) | `Always` |
+| [`AutoGambitMode`](https://github.com/cyritegamestudios/trust/wiki/AutoGambitMode) | `Auto` |
+| [`AutoTrustsMode`](https://github.com/cyritegamestudios/trust/wiki/AutoTrustsMode) | `Auto` |
+| [`AutoBarSpellMode`](https://github.com/cyritegamestudios/trust/wiki/AutoBarspellMode) | `Off` |
+| [`WeaponSkillSettingsMode`](https://github.com/cyritegamestudios/trust/wiki/WeaponSkillSettingsMode) | `Default` |
+| [`AutoSongMode`](https://github.com/cyritegamestudios/trust/wiki/AutoSongMode) | `Auto` |
+| [`AutoUnloadOnDeathMode`](https://github.com/cyritegamestudios/trust/wiki/AutoUnloadOnDeathMode) | `Auto` |
+| [`AutoSilenceMode`](https://github.com/cyritegamestudios/trust/wiki/AutoSilenceMode) | `Off` |
+| [`AutoHealMode`](https://github.com/cyritegamestudios/trust/wiki/AutoHealMode) | `Emergency` |
+| [`AutoDetectAuraMode`](https://github.com/cyritegamestudios/trust/wiki/AutoDetectAuraMode) | `Off` |
+| [`SkillchainAssistantMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainAssistantMode) | `Auto` |
+| [`AutoDispelMode`](https://github.com/cyritegamestudios/trust/wiki/AutoDispelMode) | `Auto` |
+| [`AutoSkillchainMode`](https://github.com/cyritegamestudios/trust/wiki/AutoSkillchainMode) | `Auto` |
+| [`SubTrustSettingsMode`](https://github.com/cyritegamestudios/trust/wiki/SubTrustSettingsMode) | `Default` |
+| [`AutoMagicBurstMode`](https://github.com/cyritegamestudios/trust/wiki/AutoMagicBurstMode) | `Off` |
+| [`AutoEngageMode`](https://github.com/cyritegamestudios/trust/wiki/AutoEngageMode) | `Off` |
+| [`AutoEnableMode`](https://github.com/cyritegamestudios/trust/wiki/AutoEnableMode) | `Off` |
+| [`AutoDisableMode`](https://github.com/cyritegamestudios/trust/wiki/AutoDisableMode) | `Auto` |
+| [`IpcMode`](https://github.com/cyritegamestudios/trust/wiki/IpcMode) | `All` |
+| [`AutoPianissimoMode`](https://github.com/cyritegamestudios/trust/wiki/AutoPianissimoMode) | `Off` |
+| [`PartyChatMode`](https://github.com/cyritegamestudios/trust/wiki/PartyChatMode) | `Private` |
+| [`SkillchainDelayMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainDelayMode) | `Off` |
+| [`SkillchainPropertyMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainPropertyMode) | `Off` |
+| [`CombatMode`](https://github.com/cyritegamestudios/trust/wiki/CombatMode) | `Off` |
+| [`AutoFaceMobMode`](https://github.com/cyritegamestudios/trust/wiki/AutoFaceMobMode) | `Off` |
+| [`AutoRestoreManaMode`](https://github.com/cyritegamestudios/trust/wiki/AutoRestoreManaMode) | `Auto` |
+| [`AutoPullMode`](https://github.com/cyritegamestudios/trust/wiki/AutoPullMode) | `Off` |
+| [`AutoNitroMode`](https://github.com/cyritegamestudios/trust/wiki/AutoNitroMode) | `Auto` |
+| [`FlankMode`](https://github.com/cyritegamestudios/trust/wiki/FlankMode) | `Off` |
+| [`AutoStatusRemovalMode`](https://github.com/cyritegamestudios/trust/wiki/AutoStatusRemovalMode) | `Auto` |
+| [`AutoEnmityReductionMode`](https://github.com/cyritegamestudios/trust/wiki/AutoEnmityReductionMode) | `Off` |
+| [`AutoDebuffMode`](https://github.com/cyritegamestudios/trust/wiki/AutoDebuffMode) | `Auto` |
+| [`AutoClarionCallMode`](https://github.com/cyritegamestudios/trust/wiki/AutoClarionCallMode) | `Auto` |
+| [`AutoNukeMode`](https://github.com/cyritegamestudios/trust/wiki/AutoNukeMode) | `Off` |
+| [`AutoSleepMode`](https://github.com/cyritegamestudios/trust/wiki/AutoSleepMode) | `Off` |
+| [`AutoBuffMode`](https://github.com/cyritegamestudios/trust/wiki/AutoBuffMode) | `Off` |
+
+### Default Skillchains
+
+* **Steps:** Auto × 6
+* **Skills:** Dagger, Sword, Club, Staff
+
 ## Commands
 N/A
 
 ## Roles
-* [**Attacker**](https://github.com/cyritegamestudios/trust/wiki/Attacker)
-* [**Buffer**](https://github.com/cyritegamestudios/trust/wiki/Buffer)
-* [**CombatMode**](https://github.com/cyritegamestudios/trust/wiki/CombatMode)
 * [**Debuffer**](https://github.com/cyritegamestudios/trust/wiki/Debuffer)
-* [**Dispeler**](https://github.com/cyritegamestudios/trust/wiki/Dispeler)
-* [**Eater**](https://github.com/cyritegamestudios/trust/wiki/Eater)
-* [**Evader**](https://github.com/cyritegamestudios/trust/wiki/Evader)
-* [**Follower**](https://github.com/cyritegamestudios/trust/wiki/Follower)
-* [**Nuker**](https://github.com/cyritegamestudios/trust/wiki/Nuker)
-* [**Puller**](https://github.com/cyritegamestudios/trust/wiki/Puller)
 * [**Singer**](https://github.com/cyritegamestudios/trust/wiki/Singer)
-* [**Skillchainer**](https://github.com/cyritegamestudios/trust/wiki/Skillchainer)
+* [**Dispeler**](https://github.com/cyritegamestudios/trust/wiki/Dispeler)
+* [**Puller**](https://github.com/cyritegamestudios/trust/wiki/Puller)
 * [**Sleeper**](https://github.com/cyritegamestudios/trust/wiki/Sleeper)
-* [**Targeter**](https://github.com/cyritegamestudios/trust/wiki/Targeter)
+* [**Reacter**](https://github.com/cyritegamestudios/trust/wiki/React)
+* [**Gambiter**](https://github.com/cyritegamestudios/trust/wiki/Gambiter)
+* [**Attacker**](https://github.com/cyritegamestudios/trust/wiki/Attacker)
+* [**CombatMode**](https://github.com/cyritegamestudios/trust/wiki/CombatMode)
+* [**Follower**](https://github.com/cyritegamestudios/trust/wiki/Follower)
+* [**Pather**](https://github.com/cyritegamestudios/trust/wiki/Pather)
+* [**Skillchainer**](https://github.com/cyritegamestudios/trust/wiki/Skillchainer)
+* [**Spammer**](https://github.com/cyritegamestudios/trust/wiki/Spammer)
+* [**Cleaver**](https://github.com/cyritegamestudios/trust/wiki/Cleaver)
 * [**Truster**](https://github.com/cyritegamestudios/trust/wiki/Truster)
+* [**Aftermather**](https://github.com/cyritegamestudios/trust/wiki/Aftermather)

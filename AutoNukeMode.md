@@ -12,7 +12,9 @@ Free nuke with offensive magic, using the highest tier spell available that is n
 | `Ice`     | Free nuke with ice spells  | 
 | `Wind`     | Free nuke with wind spells  | 
 | `Light`     | Free nuke with light spells  | 
-| `Dark`     | Free nuke with dark spells  | 
+| `Dark`     | Free nuke with dark spells  |
+| `Cleave`     | Cleave monsters with spells of any element |
+| `Mirror`     | Mirror the nukes of the party member being assisted |
 
 ## Roles
 [Nuker](https://github.com/cyritegamestudios/trust/wiki/Nuker)

@@ -2,7 +2,7 @@
 The **CombatMode** role is responsible for determining a Trust's combat distance in battle. It does *not* control whether or not the Trust engages the target (see [`AutoEngageMode`](https://github.com/cyritegamestudios/trust/wiki/AutoEngageMode)).
 
 ## Modes
-See [`CombatMode`](https://github.com/cyritegamestudios/trust/wiki/AutoCombatMode), [`AutoFaceMobMode`](https://github.com/cyritegamestudios/trust/wiki/AutoFaceMobMode) and [`FlankMode`](https://github.com/cyritegamestudios/trust/wiki/FlankMode).
+See [`CombatMode`](https://github.com/cyritegamestudios/trust/wiki/CombatMode), [`AutoFaceMobMode`](https://github.com/cyritegamestudios/trust/wiki/AutoFaceMobMode) and [`FlankMode`](https://github.com/cyritegamestudios/trust/wiki/FlankMode).
 
 ## How it works
 A **CombatMode** role specifies how the Trust positions itself relative to the party's target in battle.

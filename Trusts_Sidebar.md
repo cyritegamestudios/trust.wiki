@@ -39,9 +39,7 @@
   - [AutoAftermathMode](https://github.com/cyritegamestudios/trust/wiki/AutoAftermathMode)
   - [AutoArtsMode](https://github.com/cyritegamestudios/trust/wiki/AutoArtsMode)
   - [AutoAssaultMode](https://github.com/cyritegamestudios/trust/wiki/AutoAssaultMode)
-  - [AutoAssistantMode](https://github.com/cyritegamestudios/trust/wiki/AutoAssistantMode)
   - [AutoAvatarMode](https://github.com/cyritegamestudios/trust/wiki/AutoAvatarMode)
-  - [AutoAvoidAggroMode](https://github.com/cyritegamestudios/trust/wiki/AutoAvoidAggroMode)
   - [AutoBarspellMode](https://github.com/cyritegamestudios/trust/wiki/AutoBarspellMode)
   - [AutoBuffMode](https://github.com/cyritegamestudios/trust/wiki/AutoBuffMode)
   - [AutoCampMode](https://github.com/cyritegamestudios/trust/wiki/AutoCampMode)
@@ -70,7 +68,6 @@
   - [AutoPetMode](https://github.com/cyritegamestudios/trust/wiki/AutoPetMode)
   - [AutoPianissimoMode](https://github.com/cyritegamestudios/trust/wiki/AutoPianissimoMode)
   - [AutoPullMode](https://github.com/cyritegamestudios/trust/wiki/AutoPullMode)
-  - [AutoRaiseMode](https://github.com/cyritegamestudios/trust/wiki/AutoRaiseMode)
   - [AutoReactMode](https://github.com/cyritegamestudios/trust/wiki/AutoReactMode)
   - [AutoRepairMode](https://github.com/cyritegamestudios/trust/wiki/AutoRepairMode)
   - [AutoRestoreManaMode](https://github.com/cyritegamestudios/trust/wiki/AutoRestoreManaMode)
@@ -153,4 +150,3 @@
     * [StatusRemover](https://github.com/cyritegamestudios/trust/wiki/StatusRemover)
     * [Tank](https://github.com/cyritegamestudios/trust/wiki/Tank)
     * [Truster](https://github.com/cyritegamestudios/trust/wiki/Truster)
-

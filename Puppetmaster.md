@@ -19,16 +19,64 @@ Before using the **Puppetmaster** Trust:
 ## Settings
 To override the default settings, use the [menu](https://github.com/cyritegamestudios/trust/wiki/Menu) under **Settings → Automaton**.
 
+### Default Modes
+
+The following active modes are loaded by default. Retired keys that may remain in generated settings files are not listed.
+
+| Mode | Default |
+|---|---|
+| [`AutoPetMode`](https://github.com/cyritegamestudios/trust/wiki/AutoPetMode) | `Auto` |
+| [`AutoTargetMode`](https://github.com/cyritegamestudios/trust/wiki/AutoTargetMode) | `Off` |
+| [`SkillchainAssistantMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainAssistantMode) | `Auto` |
+| [`MainTrustSettingsMode`](https://github.com/cyritegamestudios/trust/wiki/MainTrustSettingsMode) | `Default` |
+| [`WeaponSkillSettingsMode`](https://github.com/cyritegamestudios/trust/wiki/WeaponSkillSettingsMode) | `Default` |
+| [`AutoTrustsMode`](https://github.com/cyritegamestudios/trust/wiki/AutoTrustsMode) | `Off` |
+| [`AutoManeuverMode`](https://github.com/cyritegamestudios/trust/wiki/AutoManeuverMode) | `Auto` |
+| [`AutoEnableMode`](https://github.com/cyritegamestudios/trust/wiki/AutoEnableMode) | `Auto` |
+| [`AutoFoodMode`](https://github.com/cyritegamestudios/trust/wiki/AutoFoodMode) | `Auto` |
+| [`AutoFollowMode`](https://github.com/cyritegamestudios/trust/wiki/AutoFollowMode) | `Always` |
+| [`AutoFaceMobMode`](https://github.com/cyritegamestudios/trust/wiki/AutoFaceMobMode) | `Auto` |
+| [`SubTrustSettingsMode`](https://github.com/cyritegamestudios/trust/wiki/SubTrustSettingsMode) | `Default` |
+| [`AutoDisableMode`](https://github.com/cyritegamestudios/trust/wiki/AutoDisableMode) | `Auto` |
+| [`AutoEngageMode`](https://github.com/cyritegamestudios/trust/wiki/AutoEngageMode) | `Always` |
+| [`AutoPullMode`](https://github.com/cyritegamestudios/trust/wiki/AutoPullMode) | `Off` |
+| [`AutoGambitMode`](https://github.com/cyritegamestudios/trust/wiki/AutoGambitMode) | `Auto` |
+| [`CombatMode`](https://github.com/cyritegamestudios/trust/wiki/CombatMode) | `Off` |
+| [`SkillchainPropertyMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainPropertyMode) | `Off` |
+| [`AutoRepairMode`](https://github.com/cyritegamestudios/trust/wiki/AutoRepairMode) | `Auto` |
+| [`AutoUnloadOnDeathMode`](https://github.com/cyritegamestudios/trust/wiki/AutoUnloadOnDeathMode) | `Auto` |
+| [`AutoBuffMode`](https://github.com/cyritegamestudios/trust/wiki/AutoBuffMode) | `Auto` |
+| [`AutoSkillchainMode`](https://github.com/cyritegamestudios/trust/wiki/AutoSkillchainMode) | `Auto` |
+| [`AutoAssaultMode`](https://github.com/cyritegamestudios/trust/wiki/AutoAssaultMode) | `Auto` |
+| [`IpcMode`](https://github.com/cyritegamestudios/trust/wiki/IpcMode) | `All` |
+| [`SkillchainDelayMode`](https://github.com/cyritegamestudios/trust/wiki/SkillchainDelayMode) | `Off` |
+| [`FlankMode`](https://github.com/cyritegamestudios/trust/wiki/FlankMode) | `Off` |
+| [`AutoEnmityReductionMode`](https://github.com/cyritegamestudios/trust/wiki/AutoEnmityReductionMode) | `Auto` |
+| [`PartyChatMode`](https://github.com/cyritegamestudios/trust/wiki/PartyChatMode) | `Private` |
+| [`AutoAftermathMode`](https://github.com/cyritegamestudios/trust/wiki/AutoAftermathMode) | `Auto` |
+| [`ManeuverMode`](https://github.com/cyritegamestudios/trust/wiki/ManeuverMode) | `HybridRanged` |
+| [`AutoDispelMode`](https://github.com/cyritegamestudios/trust/wiki/AutoDispelMode) | `Auto` |
+
+### Default Skillchains
+
+* **Steps:** Auto × 6
+* **Skills:** Hand-to-Hand, Dagger, Club
+
 ## Commands
 N/A
 
 ## Roles
+* [**Buffer**](https://github.com/cyritegamestudios/trust/wiki/Buffer)
+* [**Puller**](https://github.com/cyritegamestudios/trust/wiki/Puller)
+* [**Dispeler**](https://github.com/cyritegamestudios/trust/wiki/Dispeler)
+* [**Reacter**](https://github.com/cyritegamestudios/trust/wiki/React)
+* [**Gambiter**](https://github.com/cyritegamestudios/trust/wiki/Gambiter)
 * [**Attacker**](https://github.com/cyritegamestudios/trust/wiki/Attacker)
 * [**CombatMode**](https://github.com/cyritegamestudios/trust/wiki/CombatMode)
-* [**Dispeler**](https://github.com/cyritegamestudios/trust/wiki/Dispeler)
-* [**Eater**](https://github.com/cyritegamestudios/trust/wiki/Eater)
-* [**Evader**](https://github.com/cyritegamestudios/trust/wiki/Evader)
 * [**Follower**](https://github.com/cyritegamestudios/trust/wiki/Follower)
+* [**Pather**](https://github.com/cyritegamestudios/trust/wiki/Pather)
 * [**Skillchainer**](https://github.com/cyritegamestudios/trust/wiki/Skillchainer)
-* [**Targeter**](https://github.com/cyritegamestudios/trust/wiki/Targeter)
+* [**Spammer**](https://github.com/cyritegamestudios/trust/wiki/Spammer)
+* [**Cleaver**](https://github.com/cyritegamestudios/trust/wiki/Cleaver)
 * [**Truster**](https://github.com/cyritegamestudios/trust/wiki/Truster)
+* [**Aftermather**](https://github.com/cyritegamestudios/trust/wiki/Aftermather)
