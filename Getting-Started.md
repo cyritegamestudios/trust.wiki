@@ -25,6 +25,12 @@ You will need the latest version of [Trust](https://github.com/cyritegamestudios
 2. Run `git clone git@github.com:cyritegamestudios/trust.git .` in that folder.
 3. To update, do a `git pull`.
 
+## Required
+
+The following plugs allow multiple instances of FFXI to use the same shared resources and are needed to multi-box agnostic of Trust. Without them, your client will crash intermittently.
+* [dgVoodoo](https://www.bg-wiki.com/ffxi/DgVoodoo_Setup_Guide)
+* [Sandbox](https://docs.windower.net/plugins/sandbox/)
+
 ## Optional
 
 While not required, it is strongly recommended that you use GearSwap to maximize the performance of Trust. GearSwap can be installed through Windower:
